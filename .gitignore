@@ -4,6 +4,7 @@
 # 英文原文与英文对照底稿：版权材料 / 校对中间产物
 review/en/OEBPS/
 review/en/*.en.md
+review/en/index_entries.json
 
 # Python 与构建产物
 __pycache__/
