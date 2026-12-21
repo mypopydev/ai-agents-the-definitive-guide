@@ -1,0 +1,7219 @@
+{
+  "dedication01.en": {
+    "e0001": [
+      "book-content",
+      "id177",
+      "sbo-rt-content"
+    ],
+    "e0002": [],
+    "e0003": [],
+    "e0004": [],
+    "e0005": [],
+    "e0006": [],
+    "e0007": [],
+    "e0008": [],
+    "e0009": [],
+    "e0010": []
+  },
+  "titlepage01.en": {
+    "e0001": [
+      "book-content",
+      "id178",
+      "sbo-rt-content"
+    ],
+    "e0002": [],
+    "e0003": []
+  },
+  "foreword01.en": {
+    "e0001": [
+      "book-content",
+      "foreword",
+      "sbo-rt-content"
+    ],
+    "e0002": [],
+    "e0003": [],
+    "e0004": [],
+    "e0005": [],
+    "e0006": [],
+    "e0007": [],
+    "e0008": [],
+    "e0009": [],
+    "e0010": [],
+    "e0011": [],
+    "e0012": [],
+    "e0013": [],
+    "e0014": [],
+    "e0015": []
+  },
+  "preface01.en": {
+    "e0001": [
+      "book-content",
+      "id182",
+      "sbo-rt-content"
+    ],
+    "e0002": [],
+    "e0003": [],
+    "e0004": [],
+    "e0005": [],
+    "e0006": [],
+    "e0007": [],
+    "e0008": [
+      "id186"
+    ],
+    "e0009": [],
+    "e0010": [],
+    "e0011": [],
+    "e0012": [],
+    "e0013": [],
+    "e0014": [],
+    "e0015": [
+      "id187"
+    ],
+    "e0016": [],
+    "e0017": [],
+    "e0018": [],
+    "e0019": [],
+    "e0020": [
+      "id188"
+    ],
+    "e0021": [],
+    "e0022": [],
+    "e0023": [],
+    "e0024": [],
+    "e0025": [],
+    "e0026": [
+      "id189"
+    ],
+    "e0027": [],
+    "e0028": [],
+    "e0029": [],
+    "e0030": [],
+    "e0031": [],
+    "e0032": [],
+    "e0033": [],
+    "e0034": [],
+    "e0035": [],
+    "e0036": [],
+    "e0037": [],
+    "e0038": [],
+    "e0039": [],
+    "e0040": [],
+    "e0041": [],
+    "e0042": [
+      "id190"
+    ],
+    "e0043": [],
+    "e0044": [],
+    "e0045": [],
+    "e0046": [],
+    "e0047": [],
+    "e0048": [],
+    "e0049": [],
+    "e0050": [],
+    "e0051": [],
+    "e0052": [],
+    "e0053": [],
+    "e0054": [
+      "id191"
+    ],
+    "e0055": [],
+    "e0056": [],
+    "e0057": [],
+    "e0058": [],
+    "e0059": [],
+    "e0060": [
+      "id192"
+    ],
+    "e0061": [],
+    "e0062": [],
+    "e0063": [],
+    "e0064": [],
+    "e0065": [
+      "id193"
+    ],
+    "e0066": [],
+    "e0067": [],
+    "e0068": [],
+    "e0069": [],
+    "e0070": [],
+    "e0071": [],
+    "e0072": [
+      "id194"
+    ],
+    "e0073": [],
+    "e0074": [],
+    "e0075": [],
+    "e0076": []
+  },
+  "ch01.en": {
+    "e0001": [
+      "book-content",
+      "chapter_1",
+      "sbo-rt-content"
+    ],
+    "e0002": [
+      "jc1.1",
+      "jc1.2"
+    ],
+    "e0003": [],
+    "e0004": [],
+    "e0005": [
+      "LLM_overview_flow"
+    ],
+    "e0006": [],
+    "e0007": [
+      "id209"
+    ],
+    "e0008": [],
+    "e0009": [
+      "id210",
+      "id211"
+    ],
+    "e0010": [],
+    "e0011": [],
+    "e0012": [],
+    "e0013": [],
+    "e0014": [
+      "id212",
+      "id213"
+    ],
+    "e0015": [
+      "id214"
+    ],
+    "e0016": [],
+    "e0017": [],
+    "e0018": [],
+    "e0019": [],
+    "e0020": [],
+    "e0021": [
+      "id215"
+    ],
+    "e0022": [],
+    "e0023": [],
+    "e0024": [
+      "id2"
+    ],
+    "e0025": [
+      "id216",
+      "id217",
+      "id218",
+      "jc1.3",
+      "jc1.5",
+      "jc1.6"
+    ],
+    "e0026": [
+      "jc1.10"
+    ],
+    "e0027": [
+      "id219"
+    ],
+    "e0028": [],
+    "e0029": [
+      "FSM"
+    ],
+    "e0030": [],
+    "e0031": [
+      "id220",
+      "id221",
+      "id222",
+      "id223"
+    ],
+    "e0032": [],
+    "e0033": [
+      "fsm_toolcall"
+    ],
+    "e0034": [
+      "id224"
+    ],
+    "e0035": [
+      "id225"
+    ],
+    "e0036": [],
+    "e0037": [
+      "id226",
+      "id227",
+      "id228",
+      "id229"
+    ],
+    "e0038": [
+      "id4"
+    ],
+    "e0039": [
+      "id230",
+      "jc1.14",
+      "jc1.15",
+      "jc1.16",
+      "jc1.17"
+    ],
+    "e0040": [
+      "id231",
+      "jc1.18"
+    ],
+    "e0041": [],
+    "e0042": [
+      "hsm_agent"
+    ],
+    "e0043": [],
+    "e0044": [
+      "id232",
+      "id233",
+      "id234"
+    ],
+    "e0045": [
+      "router_section"
+    ],
+    "e0046": [
+      "id235",
+      "jc1.19",
+      "jc1.20",
+      "jc1.21",
+      "jc1.23",
+      "jc1.24",
+      "jc1.25",
+      "jc1.map"
+    ],
+    "e0047": [
+      "callout_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO1-1",
+      "callout_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO1-2",
+      "callout_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO2-1",
+      "callout_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO3-1",
+      "callout_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO3-2",
+      "callout_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO3-3",
+      "callout_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO4-1",
+      "callout_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO4-2",
+      "callout_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO4-3",
+      "co_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO1-1",
+      "co_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO1-2",
+      "co_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO2-1",
+      "co_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO3-1",
+      "co_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO3-2",
+      "co_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO3-3",
+      "co_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO4-1",
+      "co_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO4-2",
+      "co_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO4-3",
+      "id236",
+      "id237",
+      "id238",
+      "id239",
+      "id240",
+      "id241",
+      "id242",
+      "id243",
+      "id244"
+    ],
+    "e0048": [
+      "callout_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO1-1",
+      "callout_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO1-2"
+    ],
+    "e0049": [
+      "co_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO2-1"
+    ],
+    "e0050": [
+      "callout_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO2-1"
+    ],
+    "e0051": [
+      "co_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO3-1",
+      "co_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO3-2",
+      "co_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO3-3"
+    ],
+    "e0052": [
+      "callout_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO3-1",
+      "callout_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO3-2",
+      "callout_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO3-3"
+    ],
+    "e0053": [
+      "co_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO4-1",
+      "co_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO4-2",
+      "co_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO4-3"
+    ],
+    "e0054": [
+      "callout_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO4-1",
+      "callout_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO4-2",
+      "callout_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO4-3"
+    ],
+    "e0055": [],
+    "e0056": [
+      "id245",
+      "id246",
+      "id247",
+      "id248",
+      "id249",
+      "id250"
+    ],
+    "e0057": [
+      "id6"
+    ],
+    "e0058": [
+      "id251",
+      "jc1.28",
+      "jc1.29"
+    ],
+    "e0059": [],
+    "e0060": [
+      "id252",
+      "id253"
+    ],
+    "e0061": [
+      "id254"
+    ],
+    "e0062": [
+      "trad_vs_agents"
+    ],
+    "e0063": [
+      "id255",
+      "id256",
+      "id257"
+    ],
+    "e0064": [
+      "agent_core_diagram"
+    ],
+    "e0065": [
+      "id258-marker",
+      "id259-marker",
+      "id260"
+    ],
+    "e0066": [
+      "id261",
+      "id262",
+      "id263"
+    ],
+    "e0067": [
+      "SimpleLLM"
+    ],
+    "e0068": [],
+    "e0069": [
+      "jc1.34"
+    ],
+    "e0070": [],
+    "e0071": [
+      "createTools"
+    ],
+    "e0072": [
+      "co_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO5-1",
+      "co_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO5-2",
+      "co_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO5-3"
+    ],
+    "e0073": [
+      "callout_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO5-1",
+      "callout_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO5-2",
+      "callout_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO5-3",
+      "id264",
+      "id265",
+      "id266"
+    ],
+    "e0074": [],
+    "e0075": [
+      "id267"
+    ],
+    "e0076": [
+      "bindTools"
+    ],
+    "e0077": [
+      "co_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO6-1"
+    ],
+    "e0078": [
+      "callout_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO6-1"
+    ],
+    "e0079": [
+      "id268",
+      "id269"
+    ],
+    "e0080": [],
+    "e0081": [],
+    "e0082": [
+      "id270",
+      "id271"
+    ],
+    "e0083": [
+      "statelessRun"
+    ],
+    "e0084": [
+      "co_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO7-1",
+      "co_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO7-2",
+      "co_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO7-3",
+      "co_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO7-4",
+      "co_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO7-5",
+      "co_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO7-6"
+    ],
+    "e0085": [
+      "callout_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO7-1",
+      "callout_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO7-2",
+      "callout_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO7-3",
+      "callout_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO7-4",
+      "callout_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO7-5",
+      "callout_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO7-6",
+      "id272",
+      "id273",
+      "id274",
+      "id275",
+      "id276",
+      "id277"
+    ],
+    "e0086": [
+      "id7"
+    ],
+    "e0087": [
+      "id278",
+      "id279",
+      "jc1.38",
+      "jc1.39"
+    ],
+    "e0088": [
+      "stateful_vs_stateless"
+    ],
+    "e0089": [
+      "id280",
+      "id281",
+      "id282",
+      "id283",
+      "id284"
+    ],
+    "e0090": [
+      "id285",
+      "id286",
+      "id287",
+      "id288"
+    ],
+    "e0091": [
+      "id289"
+    ],
+    "e0092": [],
+    "e0093": [
+      "id290",
+      "id291",
+      "id292"
+    ],
+    "e0094": [
+      "id293",
+      "id294",
+      "id295",
+      "jc1.47"
+    ],
+    "e0095": [
+      "stateGraphSetup"
+    ],
+    "e0096": [
+      "co_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO8-1",
+      "co_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO8-2",
+      "co_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO8-3",
+      "co_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO8-4",
+      "co_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO8-5"
+    ],
+    "e0097": [
+      "callout_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO8-1",
+      "callout_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO8-2",
+      "callout_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO8-3",
+      "callout_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO8-4",
+      "callout_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO8-5"
+    ],
+    "e0098": [
+      "id296",
+      "id297",
+      "id298",
+      "id299",
+      "id300"
+    ],
+    "e0099": [
+      "compileGraph"
+    ],
+    "e0100": [
+      "co_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO9-1",
+      "co_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO9-2",
+      "co_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO9-3"
+    ],
+    "e0101": [
+      "callout_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO9-1",
+      "callout_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO9-2",
+      "callout_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO9-3"
+    ],
+    "e0102": [
+      "jc1.48"
+    ],
+    "e0103": [
+      "inspectState"
+    ],
+    "e0104": [
+      "co_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO10-1"
+    ],
+    "e0105": [
+      "callout_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO10-1"
+    ],
+    "e0106": [
+      "id301",
+      "jc1.49"
+    ],
+    "e0107": [
+      "print_state_snapshot"
+    ],
+    "e0108": [
+      "co_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO11-1",
+      "co_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO11-2",
+      "co_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO11-3"
+    ],
+    "e0109": [
+      "callout_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO11-1",
+      "callout_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO11-2",
+      "callout_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO11-3"
+    ],
+    "e0110": [
+      "id302",
+      "id303",
+      "id304"
+    ],
+    "e0111": [
+      "run_with_tracing"
+    ],
+    "e0112": [
+      "co_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO12-1",
+      "co_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO12-2",
+      "co_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO12-3"
+    ],
+    "e0113": [
+      "callout_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO12-1",
+      "callout_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO12-2",
+      "callout_from_llms_to_agents____span_class__keep_together__the_foundational_blueprint__span__CO12-3"
+    ],
+    "e0114": [
+      "id305"
+    ],
+    "e0115": [
+      "firstTurn"
+    ],
+    "e0116": [],
+    "e0117": [],
+    "e0118": [],
+    "e0119": [],
+    "e0120": [
+      "secondTurn"
+    ],
+    "e0121": [],
+    "e0122": [],
+    "e0123": [],
+    "e0124": [
+      "id306",
+      "id307",
+      "id308",
+      "id309",
+      "id310"
+    ],
+    "e0125": [
+      "branchThread"
+    ],
+    "e0126": [],
+    "e0127": [
+      "id311"
+    ],
+    "e0128": [
+      "memoryViews"
+    ],
+    "e0129": [],
+    "e0130": [
+      "id312",
+      "id313",
+      "id314"
+    ],
+    "e0131": [
+      "id8"
+    ],
+    "e0132": [
+      "id315",
+      "id316",
+      "id317",
+      "id318",
+      "jc1.52"
+    ],
+    "e0133": [
+      "jc1.53",
+      "jc1.55",
+      "jc1.56"
+    ],
+    "e0134": [
+      "id319",
+      "id320",
+      "id321"
+    ],
+    "e0135": [
+      "autonomy_limits"
+    ],
+    "e0136": [],
+    "e0137": [
+      "router_vs_autonomy"
+    ],
+    "e0138": [
+      "id322"
+    ],
+    "e0139": [
+      "id323"
+    ],
+    "e0140": [
+      "id324-marker",
+      "id325"
+    ],
+    "e0141": [],
+    "e0142": [],
+    "e0143": [
+      "id326",
+      "id327",
+      "id328"
+    ],
+    "e0144": [
+      "id195"
+    ],
+    "e0145": [],
+    "e0146": [],
+    "e0147": [],
+    "e0148": [],
+    "e0149": [
+      "id258"
+    ],
+    "e0150": [
+      "id259"
+    ],
+    "e0151": [
+      "id324"
+    ]
+  },
+  "ch02.en": {
+    "e0001": [
+      "book-content",
+      "chapter_2",
+      "sbo-rt-content"
+    ],
+    "e0002": [
+      "jc2.1",
+      "jc2.2",
+      "jc2.3"
+    ],
+    "e0003": [
+      "id329"
+    ],
+    "e0004": [
+      "single_vs_multi_step"
+    ],
+    "e0005": [
+      "single_vs_multi_step_table"
+    ],
+    "e0006": [
+      "id330",
+      "id331",
+      "id332"
+    ],
+    "e0007": [
+      "id10"
+    ],
+    "e0008": [
+      "id333",
+      "id334"
+    ],
+    "e0009": [],
+    "e0010": [
+      "id11"
+    ],
+    "e0011": [
+      "id335-marker",
+      "id336",
+      "id337",
+      "jc2.4",
+      "jc2.5",
+      "jc2.6",
+      "jc2.7"
+    ],
+    "e0012": [
+      "cot_prompt_examples"
+    ],
+    "e0013": [
+      "jc2.8"
+    ],
+    "e0014": [],
+    "e0015": [
+      "CoTPrompt"
+    ],
+    "e0016": [],
+    "e0017": [
+      "id338",
+      "id339",
+      "id340",
+      "id341",
+      "id342"
+    ],
+    "e0018": [
+      "PyodideSandboxTool"
+    ],
+    "e0019": [],
+    "e0020": [],
+    "e0021": [
+      "CoTAgent"
+    ],
+    "e0022": [],
+    "e0023": [],
+    "e0024": [
+      "id343",
+      "id344",
+      "id345",
+      "id346",
+      "id347",
+      "id348"
+    ],
+    "e0025": [
+      "id12"
+    ],
+    "e0026": [
+      "id349-marker",
+      "jc2.10",
+      "jc2.11",
+      "jc2.9"
+    ],
+    "e0027": [
+      "id350"
+    ],
+    "e0028": [
+      "id351",
+      "id352"
+    ],
+    "e0029": [],
+    "e0030": [],
+    "e0031": [
+      "id353",
+      "id354",
+      "id355"
+    ],
+    "e0032": [
+      "thought_generation"
+    ],
+    "e0033": [],
+    "e0034": [
+      "id356",
+      "id357",
+      "id358"
+    ],
+    "e0035": [
+      "pruning_node"
+    ],
+    "e0036": [],
+    "e0037": [
+      "id359",
+      "id360",
+      "id361"
+    ],
+    "e0038": [
+      "ToTGraph"
+    ],
+    "e0039": [
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO1-1",
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO1-2",
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO1-3",
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO1-4"
+    ],
+    "e0040": [
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO1-1",
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO1-2",
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO1-3",
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO1-4"
+    ],
+    "e0041": [],
+    "e0042": [
+      "id362",
+      "id363",
+      "id364"
+    ],
+    "e0043": [
+      "cot_tot_examples_compared"
+    ],
+    "e0044": [
+      "id365",
+      "id366",
+      "id367"
+    ],
+    "e0045": [
+      "React_section"
+    ],
+    "e0046": [
+      "id368-marker",
+      "jc2.15",
+      "jc2.16"
+    ],
+    "e0047": [
+      "id369",
+      "id370",
+      "jc2.18"
+    ],
+    "e0048": [],
+    "e0049": [],
+    "e0050": [
+      "id371"
+    ],
+    "e0051": [],
+    "e0052": [],
+    "e0053": [
+      "diagramReAct"
+    ],
+    "e0054": [],
+    "e0055": [],
+    "e0056": [],
+    "e0057": [
+      "id372"
+    ],
+    "e0058": [],
+    "e0059": [
+      "id373",
+      "jc2.19"
+    ],
+    "e0060": [
+      "reactstate"
+    ],
+    "e0061": [
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO2-1",
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO2-2"
+    ],
+    "e0062": [
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO2-1",
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO2-2"
+    ],
+    "e0063": [
+      "jc2.21"
+    ],
+    "e0064": [
+      "initReactModel"
+    ],
+    "e0065": [
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO3-1"
+    ],
+    "e0066": [
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO3-1"
+    ],
+    "e0067": [
+      "id374",
+      "id375",
+      "jc2.20"
+    ],
+    "e0068": [
+      "CallingModel"
+    ],
+    "e0069": [
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO4-1",
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO4-2"
+    ],
+    "e0070": [
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO4-1",
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO4-2"
+    ],
+    "e0071": [],
+    "e0072": [
+      "tool_calls"
+    ],
+    "e0073": [
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO5-1",
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO5-2"
+    ],
+    "e0074": [
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO5-1",
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO5-2"
+    ],
+    "e0075": [
+      "id376",
+      "id377"
+    ],
+    "e0076": [
+      "tot_halting"
+    ],
+    "e0077": [
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO6-1"
+    ],
+    "e0078": [
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO6-1"
+    ],
+    "e0079": [
+      "id378",
+      "id379",
+      "id380",
+      "id381",
+      "id382"
+    ],
+    "e0080": [
+      "Build_ToT_graph"
+    ],
+    "e0081": [],
+    "e0082": [],
+    "e0083": [
+      "id383"
+    ],
+    "e0084": [],
+    "e0085": [],
+    "e0086": [],
+    "e0087": [
+      "pattern_summary_reasoning"
+    ],
+    "e0088": [
+      "id384",
+      "id385",
+      "id386",
+      "id387",
+      "id388",
+      "id389"
+    ],
+    "e0089": [
+      "id92"
+    ],
+    "e0090": [
+      "id390",
+      "id391"
+    ],
+    "e0091": [],
+    "e0092": [
+      "HITL_section"
+    ],
+    "e0093": [
+      "id392",
+      "jc2.24",
+      "jc2.25"
+    ],
+    "e0094": [
+      "id393",
+      "id394",
+      "id395",
+      "id396"
+    ],
+    "e0095": [],
+    "e0096": [
+      "main_choice"
+    ],
+    "e0097": [],
+    "e0098": [],
+    "e0099": [
+      "id397",
+      "id398"
+    ],
+    "e0100": [],
+    "e0101": [],
+    "e0102": [
+      "jc2.26"
+    ],
+    "e0103": [],
+    "e0104": [
+      "b_propose"
+    ],
+    "e0105": [
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO7-1",
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO7-2",
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO7-3",
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO7-4"
+    ],
+    "e0106": [
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO7-1",
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO7-2",
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO7-3",
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO7-4"
+    ],
+    "e0107": [
+      "id399",
+      "jc2.28"
+    ],
+    "e0108": [
+      "b_gate"
+    ],
+    "e0109": [
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO8-1",
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO8-2",
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO8-3",
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO8-4",
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO8-5"
+    ],
+    "e0110": [
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO8-1",
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO8-2",
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO8-3",
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO8-4",
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO8-5"
+    ],
+    "e0111": [
+      "jc2.29"
+    ],
+    "e0112": [
+      "id400"
+    ],
+    "e0113": [
+      "b_call"
+    ],
+    "e0114": [
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO9-1",
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO9-2"
+    ],
+    "e0115": [
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO9-1",
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO9-2"
+    ],
+    "e0116": [],
+    "e0117": [
+      "c_write"
+    ],
+    "e0118": [
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO10-1",
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO10-2"
+    ],
+    "e0119": [
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO10-1",
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO10-2"
+    ],
+    "e0120": [
+      "id401"
+    ],
+    "e0121": [
+      "c_edit"
+    ],
+    "e0122": [
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO11-1",
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO11-2",
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO11-3",
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO11-4"
+    ],
+    "e0123": [
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO11-1",
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO11-2",
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO11-3",
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO11-4"
+    ],
+    "e0124": [
+      "id402",
+      "id403",
+      "id404"
+    ],
+    "e0125": [
+      "id405",
+      "jc2.30"
+    ],
+    "e0126": [
+      "add_hitl"
+    ],
+    "e0127": [
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO12-1",
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO12-2",
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO12-3",
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO12-4",
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO12-5",
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO12-6",
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO12-7"
+    ],
+    "e0128": [
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO12-1",
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO12-2",
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO12-3",
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO12-4",
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO12-5",
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO12-6",
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO12-7"
+    ],
+    "e0129": [],
+    "e0130": [],
+    "e0131": [
+      "id406"
+    ],
+    "e0132": [
+      "id407"
+    ],
+    "e0133": [],
+    "e0134": [],
+    "e0135": [
+      "id408",
+      "id409",
+      "id410"
+    ],
+    "e0136": [
+      "parallel_interrupts"
+    ],
+    "e0137": [
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO13-1",
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO13-2",
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO13-3",
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO13-4",
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO13-5",
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO13-6",
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO13-7"
+    ],
+    "e0138": [
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO13-1",
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO13-2",
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO13-3",
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO13-4",
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO13-5",
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO13-6",
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO13-7"
+    ],
+    "e0139": [],
+    "e0140": [
+      "wait_for_interrupt_and_prompt"
+    ],
+    "e0141": [
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO14-1",
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO14-2",
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO14-3",
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO14-4",
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO14-5",
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO14-6",
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO14-7"
+    ],
+    "e0142": [
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO14-1",
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO14-2",
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO14-3",
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO14-4",
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO14-5",
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO14-6",
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO14-7"
+    ],
+    "e0143": [
+      "id411",
+      "id412"
+    ],
+    "e0144": [
+      "id15"
+    ],
+    "e0145": [
+      "id413",
+      "id414",
+      "id415",
+      "id416",
+      "id417"
+    ],
+    "e0146": [
+      "id418",
+      "id419"
+    ],
+    "e0147": [
+      "single_vs_supervisor_vs_hierarchical"
+    ],
+    "e0148": [
+      "id420",
+      "id421"
+    ],
+    "e0149": [
+      "id16"
+    ],
+    "e0150": [
+      "id422",
+      "id423",
+      "id424",
+      "id425",
+      "id426",
+      "id427",
+      "jc2.38",
+      "jc2.39",
+      "jc2.40",
+      "jc2.41"
+    ],
+    "e0151": [
+      "hierarchical_architecture_graph"
+    ],
+    "e0152": [],
+    "e0153": [
+      "Flow_diagram_research_team"
+    ],
+    "e0154": [],
+    "e0155": [
+      "id428",
+      "jc2.42"
+    ],
+    "e0156": [
+      "helper_supervisor"
+    ],
+    "e0157": [
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO15-1",
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO15-2",
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO15-3",
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO15-4",
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO15-5"
+    ],
+    "e0158": [
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO15-1",
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO15-2",
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO15-3",
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO15-4",
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO15-5"
+    ],
+    "e0159": [
+      "id429",
+      "id430",
+      "jc2.43",
+      "jc2.44"
+    ],
+    "e0160": [
+      "helper_node_creation"
+    ],
+    "e0161": [
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO16-1",
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO16-2",
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO16-3"
+    ],
+    "e0162": [
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO16-1",
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO16-2",
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO16-3"
+    ],
+    "e0163": [
+      "id431",
+      "id432",
+      "jc2.45"
+    ],
+    "e0164": [
+      "roles_research_agents"
+    ],
+    "e0165": [],
+    "e0166": [],
+    "e0167": [
+      "create_research_agents"
+    ],
+    "e0168": [
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO17-1",
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO17-2"
+    ],
+    "e0169": [
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO17-1",
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO17-2"
+    ],
+    "e0170": [],
+    "e0171": [
+      "research_supervisor_node"
+    ],
+    "e0172": [
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO18-1"
+    ],
+    "e0173": [
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO18-1"
+    ],
+    "e0174": [
+      "id433",
+      "id434"
+    ],
+    "e0175": [
+      "research_team_graph"
+    ],
+    "e0176": [
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO19-1",
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO19-2",
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO19-3"
+    ],
+    "e0177": [
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO19-1",
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO19-2",
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO19-3"
+    ],
+    "e0178": [
+      "id435"
+    ],
+    "e0179": [
+      "run_research_team_prompt"
+    ],
+    "e0180": [
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO20-1"
+    ],
+    "e0181": [
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO20-1"
+    ],
+    "e0182": [
+      "id436",
+      "id437"
+    ],
+    "e0183": [],
+    "e0184": [],
+    "e0185": [
+      "writing_team_flow_diagram"
+    ],
+    "e0186": [
+      "id438"
+    ],
+    "e0187": [
+      "id439",
+      "id440"
+    ],
+    "e0188": [
+      "hierarchical_structure"
+    ],
+    "e0189": [],
+    "e0190": [],
+    "e0191": [
+      "hierarchical_MAS_run"
+    ],
+    "e0192": [],
+    "e0193": [],
+    "e0194": [],
+    "e0195": [
+      "id441",
+      "id442",
+      "id443",
+      "id444"
+    ],
+    "e0196": [
+      "id17"
+    ],
+    "e0197": [
+      "id445",
+      "jc2.46",
+      "jc2.47",
+      "jc2.48",
+      "jc2.49",
+      "jc2.50",
+      "jc2.51"
+    ],
+    "e0198": [
+      "agent_swarm"
+    ],
+    "e0199": [
+      "id446"
+    ],
+    "e0200": [
+      "id447"
+    ],
+    "e0201": [
+      "id448"
+    ],
+    "e0202": [
+      "handoff_helper"
+    ],
+    "e0203": [
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO21-1",
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO21-2"
+    ],
+    "e0204": [
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO21-1",
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO21-2"
+    ],
+    "e0205": [
+      "id449"
+    ],
+    "e0206": [
+      "roles_research_writer"
+    ],
+    "e0207": [
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO22-1",
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO22-2",
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO22-3",
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO22-4"
+    ],
+    "e0208": [
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO22-1",
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO22-2",
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO22-3",
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO22-4"
+    ],
+    "e0209": [
+      "id450"
+    ],
+    "e0210": [
+      "research_writer_swarm"
+    ],
+    "e0211": [],
+    "e0212": [],
+    "e0213": [
+      "research_writer_run"
+    ],
+    "e0214": [
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO23-1",
+      "co_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO23-2"
+    ],
+    "e0215": [
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO23-1",
+      "callout_architectures_and_patterns__planning__reactivity__and_multi_agent_systems_CO23-2"
+    ],
+    "e0216": [
+      "id451"
+    ],
+    "e0217": [],
+    "e0218": [
+      "pattern_summary_coordination"
+    ],
+    "e0219": [
+      "id452",
+      "id453",
+      "id454",
+      "id455",
+      "id456"
+    ],
+    "e0220": [
+      "id196"
+    ],
+    "e0221": [],
+    "e0222": [],
+    "e0223": [],
+    "e0224": [],
+    "e0225": [
+      "id335"
+    ],
+    "e0226": [
+      "id349"
+    ],
+    "e0227": [
+      "id368"
+    ]
+  },
+  "ch03.en": {
+    "e0001": [
+      "book-content",
+      "chapter_3",
+      "sbo-rt-content"
+    ],
+    "e0002": [
+      "id457"
+    ],
+    "e0003": [
+      "id458-marker"
+    ],
+    "e0004": [
+      "jc3.1"
+    ],
+    "e0005": [],
+    "e0006": [
+      "id459",
+      "id460"
+    ],
+    "e0007": [
+      "id461"
+    ],
+    "e0008": [
+      "id19"
+    ],
+    "e0009": [
+      "jc3.2",
+      "jc3.3"
+    ],
+    "e0010": [
+      "id462",
+      "id463",
+      "id464",
+      "id465",
+      "id466",
+      "id467"
+    ],
+    "e0011": [
+      "rl_learning_modes"
+    ],
+    "e0012": [
+      "id468",
+      "id469"
+    ],
+    "e0013": [
+      "rollout_timeline"
+    ],
+    "e0014": [
+      "rl_feedback_loop"
+    ],
+    "e0015": [],
+    "e0016": [
+      "concepts_overview"
+    ],
+    "e0017": [
+      "id470",
+      "id471"
+    ],
+    "e0018": [
+      "id472",
+      "id473"
+    ],
+    "e0019": [],
+    "e0020": [],
+    "e0021": [],
+    "e0022": [
+      "id474",
+      "id475",
+      "id476"
+    ],
+    "e0023": [
+      "id20"
+    ],
+    "e0024": [
+      "jc3.5",
+      "jc3.6",
+      "jc3.7",
+      "jc3.8",
+      "jc3.9"
+    ],
+    "e0025": [],
+    "e0026": [],
+    "e0027": [
+      "KL_leash"
+    ],
+    "e0028": [],
+    "e0029": [
+      "id477"
+    ],
+    "e0030": [],
+    "e0031": [],
+    "e0032": [
+      "id478-marker",
+      "id479-marker",
+      "id480",
+      "id481",
+      "id482",
+      "id483"
+    ],
+    "e0033": [
+      "id93"
+    ],
+    "e0034": [],
+    "e0035": [
+      "id484"
+    ],
+    "e0036": [
+      "id21"
+    ],
+    "e0037": [
+      "jc3.10",
+      "jc3.11",
+      "jc3.12",
+      "jc3.13",
+      "jc3.14",
+      "jc3.15",
+      "jc3.16",
+      "jc3.19"
+    ],
+    "e0038": [
+      "GRPO_mechanics"
+    ],
+    "e0039": [],
+    "e0040": [
+      "who_is_who_rl"
+    ],
+    "e0041": [
+      "id485",
+      "id486",
+      "id487",
+      "id488",
+      "id489",
+      "id490",
+      "jc3.20"
+    ],
+    "e0042": [
+      "who_is_who_rl_table"
+    ],
+    "e0043": [
+      "id491"
+    ],
+    "e0044": [
+      "id492",
+      "id493"
+    ],
+    "e0045": [],
+    "e0046": [],
+    "e0047": [
+      "id494"
+    ],
+    "e0048": [],
+    "e0049": [
+      "id495"
+    ],
+    "e0050": [],
+    "e0051": [
+      "id496"
+    ],
+    "e0052": [],
+    "e0053": [],
+    "e0054": [],
+    "e0055": [],
+    "e0056": [
+      "grpo_core_intuition"
+    ],
+    "e0057": [],
+    "e0058": [],
+    "e0059": [
+      "id497",
+      "id498",
+      "id499",
+      "id500",
+      "id501",
+      "id502",
+      "id503",
+      "id504"
+    ],
+    "e0060": [
+      "id22"
+    ],
+    "e0061": [
+      "jc3.21",
+      "jc3.22",
+      "jc3.23",
+      "jc3.24",
+      "jc3.25",
+      "jc3.26",
+      "jc3.27"
+    ],
+    "e0062": [
+      "GSPO_overview"
+    ],
+    "e0063": [],
+    "e0064": [
+      "id505",
+      "id506",
+      "jc3.impr"
+    ],
+    "e0065": [],
+    "e0066": [
+      "id507"
+    ],
+    "e0067": [],
+    "e0068": [],
+    "e0069": [],
+    "e0070": [],
+    "e0071": [],
+    "e0072": [
+      "id508"
+    ],
+    "e0073": [
+      "gspo_core_intuition"
+    ],
+    "e0074": [],
+    "e0075": [
+      "id509",
+      "id510",
+      "id511",
+      "id512",
+      "id513"
+    ],
+    "e0076": [
+      "grpo_vs_gspo"
+    ],
+    "e0077": [
+      "id514",
+      "id515",
+      "id516",
+      "id517",
+      "id518",
+      "id519",
+      "id520",
+      "id521",
+      "id522"
+    ],
+    "e0078": [
+      "ART_RULER"
+    ],
+    "e0079": [],
+    "e0080": [],
+    "e0081": [
+      "id523"
+    ],
+    "e0082": [],
+    "e0083": [
+      "RULER_section"
+    ],
+    "e0084": [
+      "id524",
+      "jc3.31",
+      "jc3.32",
+      "jc3.33",
+      "jc3.34"
+    ],
+    "e0085": [
+      "id525",
+      "id526",
+      "id527"
+    ],
+    "e0086": [
+      "RULER_overview"
+    ],
+    "e0087": [],
+    "e0088": [
+      "messages_init_RULER"
+    ],
+    "e0089": [],
+    "e0090": [],
+    "e0091": [
+      "mocked_trajectories"
+    ],
+    "e0092": [],
+    "e0093": [],
+    "e0094": [
+      "Score_RULER"
+    ],
+    "e0095": [],
+    "e0096": [],
+    "e0097": [
+      "show_ranking"
+    ],
+    "e0098": [],
+    "e0099": [],
+    "e0100": [],
+    "e0101": [],
+    "e0102": [],
+    "e0103": [],
+    "e0104": [],
+    "e0105": [
+      "id528",
+      "id529"
+    ],
+    "e0106": [
+      "id530",
+      "id531"
+    ],
+    "e0107": [],
+    "e0108": [
+      "id532",
+      "id533",
+      "id534",
+      "id535"
+    ],
+    "e0109": [
+      "ART_RL"
+    ],
+    "e0110": [
+      "id536",
+      "id537",
+      "jc3.38",
+      "jc3.39",
+      "jc3.40"
+    ],
+    "e0111": [],
+    "e0112": [],
+    "e0113": [],
+    "e0114": [],
+    "e0115": [
+      "model_setup"
+    ],
+    "e0116": [],
+    "e0117": [
+      "backend_setup"
+    ],
+    "e0118": [],
+    "e0119": [],
+    "e0120": [],
+    "e0121": [
+      "deterministic_judge"
+    ],
+    "e0122": [
+      "co_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO1-1",
+      "co_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO1-2"
+    ],
+    "e0123": [
+      "callout_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO1-1",
+      "callout_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO1-2"
+    ],
+    "e0124": [
+      "id538"
+    ],
+    "e0125": [
+      "scenario_setup"
+    ],
+    "e0126": [],
+    "e0127": [
+      "id539",
+      "id540",
+      "jc3.41"
+    ],
+    "e0128": [
+      "rollout_core"
+    ],
+    "e0129": [
+      "co_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO2-1",
+      "co_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO2-2",
+      "co_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO2-3",
+      "co_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO2-4",
+      "co_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO2-5",
+      "co_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO2-6",
+      "co_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO2-7",
+      "co_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO2-8"
+    ],
+    "e0130": [
+      "callout_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO2-1",
+      "callout_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO2-2",
+      "callout_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO2-3",
+      "callout_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO2-4",
+      "callout_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO2-5",
+      "callout_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO2-6",
+      "callout_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO2-7",
+      "callout_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO2-8"
+    ],
+    "e0131": [
+      "id541",
+      "id542",
+      "id543",
+      "id544",
+      "id545"
+    ],
+    "e0132": [
+      "ruler_rewward_math"
+    ],
+    "e0133": [
+      "co_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO3-1",
+      "co_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO3-2"
+    ],
+    "e0134": [
+      "callout_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO3-1",
+      "callout_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO3-2"
+    ],
+    "e0135": [
+      "id546",
+      "jc3.42"
+    ],
+    "e0136": [
+      "hybrid_gate"
+    ],
+    "e0137": [
+      "co_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO4-1",
+      "co_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO4-2",
+      "co_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO4-3",
+      "co_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO4-4",
+      "co_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO4-5",
+      "co_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO4-6",
+      "co_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO4-7",
+      "co_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO4-8"
+    ],
+    "e0138": [
+      "callout_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO4-1",
+      "callout_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO4-2",
+      "callout_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO4-3",
+      "callout_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO4-4",
+      "callout_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO4-5",
+      "callout_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO4-6",
+      "callout_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO4-7",
+      "callout_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO4-8"
+    ],
+    "e0139": [
+      "id547",
+      "id548",
+      "jc3.43"
+    ],
+    "e0140": [
+      "model_train_loop"
+    ],
+    "e0141": [
+      "co_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO5-1",
+      "co_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO5-2",
+      "co_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO5-3",
+      "co_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO5-4",
+      "co_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO5-5",
+      "co_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO5-6",
+      "co_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO5-7"
+    ],
+    "e0142": [
+      "callout_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO5-1",
+      "callout_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO5-2",
+      "callout_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO5-3",
+      "callout_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO5-4",
+      "callout_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO5-5",
+      "callout_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO5-6",
+      "callout_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO5-7"
+    ],
+    "e0143": [
+      "id549",
+      "id550"
+    ],
+    "e0144": [
+      "inference_check"
+    ],
+    "e0145": [
+      "co_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO6-1",
+      "co_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO6-2",
+      "co_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO6-3"
+    ],
+    "e0146": [
+      "callout_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO6-1",
+      "callout_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO6-2",
+      "callout_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO6-3"
+    ],
+    "e0147": [],
+    "e0148": [],
+    "e0149": [
+      "id551",
+      "id552",
+      "id553"
+    ],
+    "e0150": [
+      "test_time_compute"
+    ],
+    "e0151": [
+      "id554"
+    ],
+    "e0152": [],
+    "e0153": [],
+    "e0154": [
+      "id555"
+    ],
+    "e0155": [
+      "jc3.46",
+      "jc3.47",
+      "jc3.48"
+    ],
+    "e0156": [
+      "id26"
+    ],
+    "e0157": [
+      "id556",
+      "id557",
+      "jc3.45",
+      "jc3.49",
+      "jc3.50",
+      "jc3.51",
+      "jc3.52",
+      "jc3.53",
+      "jc3.54"
+    ],
+    "e0158": [
+      "flat_sampling"
+    ],
+    "e0159": [
+      "id558",
+      "id559"
+    ],
+    "e0160": [],
+    "e0161": [],
+    "e0162": [
+      "UCT_implementation"
+    ],
+    "e0163": [],
+    "e0164": [
+      "id560"
+    ],
+    "e0165": [
+      "MCTS_overview"
+    ],
+    "e0166": [
+      "id561",
+      "id562",
+      "id563",
+      "id564",
+      "id565",
+      "id566",
+      "id567",
+      "id568",
+      "id569"
+    ],
+    "e0167": [
+      "id27"
+    ],
+    "e0168": [
+      "id570",
+      "id571-marker",
+      "id572",
+      "jc3.57",
+      "jc3.58",
+      "jc3.59",
+      "jc3.60",
+      "jc3.61",
+      "jc3.62",
+      "jc3.63"
+    ],
+    "e0169": [
+      "id573",
+      "id574"
+    ],
+    "e0170": [
+      "tree_quest"
+    ],
+    "e0171": [
+      "id575",
+      "id576",
+      "jc3.65"
+    ],
+    "e0172": [
+      "id577",
+      "id578"
+    ],
+    "e0173": [
+      "AB_MCTS_M"
+    ],
+    "e0174": [
+      "id579",
+      "id580",
+      "id581",
+      "id582",
+      "id583",
+      "id584"
+    ],
+    "e0175": [
+      "AB_MCTS_A"
+    ],
+    "e0176": [
+      "id585",
+      "id586"
+    ],
+    "e0177": [
+      "jc3.68"
+    ],
+    "e0178": [
+      "jc3.67"
+    ],
+    "e0179": [
+      "initial_generation"
+    ],
+    "e0180": [
+      "co_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO7-1",
+      "co_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO7-2",
+      "co_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO7-3"
+    ],
+    "e0181": [
+      "callout_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO7-1",
+      "callout_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO7-2",
+      "callout_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO7-3"
+    ],
+    "e0182": [],
+    "e0183": [
+      "refine_answer"
+    ],
+    "e0184": [
+      "co_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO8-1",
+      "co_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO8-2"
+    ],
+    "e0185": [
+      "callout_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO8-1",
+      "callout_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO8-2"
+    ],
+    "e0186": [],
+    "e0187": [
+      "evaluate_answer"
+    ],
+    "e0188": [
+      "co_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO9-1",
+      "co_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO9-2"
+    ],
+    "e0189": [
+      "callout_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO9-1",
+      "callout_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO9-2"
+    ],
+    "e0190": [
+      "id587",
+      "id588"
+    ],
+    "e0191": [
+      "generate_treequest"
+    ],
+    "e0192": [
+      "co_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO10-1",
+      "co_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO10-2"
+    ],
+    "e0193": [
+      "callout_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO10-1",
+      "callout_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO10-2"
+    ],
+    "e0194": [
+      "id589"
+    ],
+    "e0195": [
+      "TreeQuest_loop"
+    ],
+    "e0196": [
+      "co_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO11-1",
+      "co_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO11-2",
+      "co_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO11-3"
+    ],
+    "e0197": [
+      "callout_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO11-1",
+      "callout_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO11-2",
+      "callout_advanced_planning__reasoning____span_class__keep_together__and_scalable_execution_in_agents__span__CO11-3"
+    ],
+    "e0198": [],
+    "e0199": [],
+    "e0200": [
+      "id590",
+      "id591",
+      "id592",
+      "id593",
+      "id594",
+      "id595",
+      "id596",
+      "id597",
+      "id598"
+    ],
+    "e0201": [
+      "rLLM_section"
+    ],
+    "e0202": [
+      "id599",
+      "jc3.69",
+      "jc3.71",
+      "jc3.72",
+      "jc3.73",
+      "jc3.74",
+      "jc3.75",
+      "jc3.77",
+      "jc3.78",
+      "jc3.79"
+    ],
+    "e0203": [],
+    "e0204": [
+      "id600",
+      "id601"
+    ],
+    "e0205": [
+      "framework_comparison"
+    ],
+    "e0206": [
+      "id602",
+      "id603",
+      "id604"
+    ],
+    "e0207": [
+      "id605"
+    ],
+    "e0208": [
+      "id606",
+      "id607"
+    ],
+    "e0209": [
+      "id608"
+    ],
+    "e0210": [
+      "id609"
+    ],
+    "e0211": [
+      "id610",
+      "id611",
+      "id612",
+      "id613",
+      "id614",
+      "id615",
+      "id616",
+      "id617"
+    ],
+    "e0212": [
+      "id197"
+    ],
+    "e0213": [],
+    "e0214": [],
+    "e0215": [],
+    "e0216": [],
+    "e0217": [],
+    "e0218": [
+      "id458"
+    ],
+    "e0219": [
+      "id478"
+    ],
+    "e0220": [
+      "id479"
+    ],
+    "e0221": [
+      "id571"
+    ]
+  },
+  "ch04.en": {
+    "e0001": [
+      "book-content",
+      "chapter_4",
+      "sbo-rt-content"
+    ],
+    "e0002": [],
+    "e0003": [
+      "id618"
+    ],
+    "e0004": [],
+    "e0005": [],
+    "e0006": [],
+    "e0007": [],
+    "e0008": [
+      "id30"
+    ],
+    "e0009": [
+      "id619",
+      "id620",
+      "id621",
+      "id622",
+      "id623"
+    ],
+    "e0010": [
+      "architecture_overview"
+    ],
+    "e0011": [],
+    "e0012": [
+      "Decoder_only_models_section"
+    ],
+    "e0013": [
+      "jc4.3",
+      "jc4.4",
+      "jc4.5"
+    ],
+    "e0014": [],
+    "e0015": [
+      "decoder_only"
+    ],
+    "e0016": [
+      "id624",
+      "id625"
+    ],
+    "e0017": [],
+    "e0018": [],
+    "e0019": [
+      "id32"
+    ],
+    "e0020": [
+      "id626",
+      "id627",
+      "id628",
+      "jc4.9"
+    ],
+    "e0021": [],
+    "e0022": [],
+    "e0023": [
+      "gqa_config"
+    ],
+    "e0024": [],
+    "e0025": [
+      "id629"
+    ],
+    "e0026": [
+      "id630",
+      "id631",
+      "id632",
+      "id633",
+      "id634-marker"
+    ],
+    "e0027": [
+      "id635",
+      "id636",
+      "id637"
+    ],
+    "e0028": [
+      "haystackProblem",
+      "id638",
+      "id639"
+    ],
+    "e0029": [],
+    "e0030": [],
+    "e0031": [
+      "id640",
+      "id641",
+      "id642",
+      "id643",
+      "id644",
+      "id645",
+      "id646",
+      "id647",
+      "id648",
+      "id649",
+      "id650",
+      "jc4.11",
+      "jc4.13"
+    ],
+    "e0032": [
+      "vllm_cache_management"
+    ],
+    "e0033": [
+      "id651"
+    ],
+    "e0034": [
+      "id652"
+    ],
+    "e0035": [
+      "id653"
+    ],
+    "e0036": [
+      "id654",
+      "id655",
+      "id656",
+      "id657",
+      "id658",
+      "id659"
+    ],
+    "e0037": [
+      "id33"
+    ],
+    "e0038": [
+      "id660",
+      "id661",
+      "jc4.18",
+      "jc4.19"
+    ],
+    "e0039": [
+      "id662",
+      "id663-marker",
+      "id664-marker",
+      "id665",
+      "id666",
+      "jc4.15",
+      "jc4.16",
+      "jc4.17"
+    ],
+    "e0040": [
+      "id667",
+      "id668"
+    ],
+    "e0041": [
+      "encoder_only"
+    ],
+    "e0042": [
+      "id669"
+    ],
+    "e0043": [
+      "id670",
+      "id671",
+      "id672",
+      "id673",
+      "jc4.20"
+    ],
+    "e0044": [
+      "encoder_models_comparison"
+    ],
+    "e0045": [
+      "id674-marker"
+    ],
+    "e0046": [
+      "model_throughput"
+    ],
+    "e0047": [
+      "id675-marker",
+      "id676",
+      "id677",
+      "id678",
+      "id679",
+      "id680"
+    ],
+    "e0048": [
+      "RoPE_explained"
+    ],
+    "e0049": [
+      "id681-marker",
+      "jc4.23"
+    ],
+    "e0050": [],
+    "e0051": [],
+    "e0052": [
+      "rope_illu"
+    ],
+    "e0053": [
+      "id682",
+      "id683"
+    ],
+    "e0054": [],
+    "e0055": [],
+    "e0056": [
+      "id684"
+    ],
+    "e0057": [
+      "id685",
+      "id686",
+      "id687"
+    ],
+    "e0058": [
+      "id34"
+    ],
+    "e0059": [
+      "jc4.24",
+      "jc4.25",
+      "jc4.26",
+      "jc4.27",
+      "jc4.28",
+      "jc4.30"
+    ],
+    "e0060": [
+      "id688",
+      "id689",
+      "id690",
+      "id691"
+    ],
+    "e0061": [
+      "id692"
+    ],
+    "e0062": [
+      "MoE_archi"
+    ],
+    "e0063": [
+      "id693",
+      "id694",
+      "id695"
+    ],
+    "e0064": [
+      "id696",
+      "id697",
+      "id698",
+      "id699",
+      "id700",
+      "id701"
+    ],
+    "e0065": [
+      "id35"
+    ],
+    "e0066": [
+      "id702",
+      "jc4.36",
+      "jc4.37",
+      "jc4.38"
+    ],
+    "e0067": [],
+    "e0068": [
+      "id703"
+    ],
+    "e0069": [
+      "jc4.35"
+    ],
+    "e0070": [],
+    "e0071": [
+      "id36"
+    ],
+    "e0072": [
+      "id704",
+      "id705",
+      "id706"
+    ],
+    "e0073": [
+      "ThnkingSwitchHF"
+    ],
+    "e0074": [
+      "co_models_behind_the_agents____span_class__keep_together__capabilities_and_optimization__span__CO1-1"
+    ],
+    "e0075": [
+      "callout_models_behind_the_agents____span_class__keep_together__capabilities_and_optimization__span__CO1-1"
+    ],
+    "e0076": [
+      "id707"
+    ],
+    "e0077": [
+      "ThnkingSwitchvLLM"
+    ],
+    "e0078": [
+      "co_models_behind_the_agents____span_class__keep_together__capabilities_and_optimization__span__CO2-1"
+    ],
+    "e0079": [
+      "callout_models_behind_the_agents____span_class__keep_together__capabilities_and_optimization__span__CO2-1"
+    ],
+    "e0080": [],
+    "e0081": [],
+    "e0082": [
+      "id37"
+    ],
+    "e0083": [
+      "id708",
+      "jc4.39"
+    ],
+    "e0084": [
+      "Set_thinking_budet"
+    ],
+    "e0085": [
+      "co_models_behind_the_agents____span_class__keep_together__capabilities_and_optimization__span__CO3-1",
+      "co_models_behind_the_agents____span_class__keep_together__capabilities_and_optimization__span__CO3-2",
+      "co_models_behind_the_agents____span_class__keep_together__capabilities_and_optimization__span__CO3-3"
+    ],
+    "e0086": [
+      "callout_models_behind_the_agents____span_class__keep_together__capabilities_and_optimization__span__CO3-1",
+      "callout_models_behind_the_agents____span_class__keep_together__capabilities_and_optimization__span__CO3-2",
+      "callout_models_behind_the_agents____span_class__keep_together__capabilities_and_optimization__span__CO3-3"
+    ],
+    "e0087": [],
+    "e0088": [],
+    "e0089": [],
+    "e0090": [
+      "id709",
+      "id710",
+      "id711",
+      "id712",
+      "id713"
+    ],
+    "e0091": [
+      "id38"
+    ],
+    "e0092": [
+      "jc4.40",
+      "jc4.41",
+      "jc4.42",
+      "jc4.43"
+    ],
+    "e0093": [
+      "agent_team_roster"
+    ],
+    "e0094": [],
+    "e0095": [
+      "showcase_MAS"
+    ],
+    "e0096": [],
+    "e0097": [],
+    "e0098": [
+      "model_prompts"
+    ],
+    "e0099": [],
+    "e0100": [],
+    "e0101": [
+      "model_nebius"
+    ],
+    "e0102": [],
+    "e0103": [],
+    "e0104": [
+      "make_react_worker_node"
+    ],
+    "e0105": [],
+    "e0106": [],
+    "e0107": [
+      "create_agents"
+    ],
+    "e0108": [],
+    "e0109": [
+      "id714"
+    ],
+    "e0110": [],
+    "e0111": [],
+    "e0112": [
+      "id715",
+      "id716",
+      "id717",
+      "id718",
+      "id719"
+    ],
+    "e0113": [
+      "open_vs_closed"
+    ],
+    "e0114": [
+      "jc4.45",
+      "jc4.46",
+      "jc4.47"
+    ],
+    "e0115": [
+      "id720",
+      "id721",
+      "id722",
+      "id723",
+      "id724",
+      "id725",
+      "id726",
+      "id727",
+      "id728",
+      "id729"
+    ],
+    "e0116": [
+      "id730",
+      "id731",
+      "id732"
+    ],
+    "e0117": [
+      "id733",
+      "id734"
+    ],
+    "e0118": [
+      "id735"
+    ],
+    "e0119": [
+      "id40"
+    ],
+    "e0120": [],
+    "e0121": [
+      "id736",
+      "id737"
+    ],
+    "e0122": [],
+    "e0123": [
+      "id41"
+    ],
+    "e0124": [
+      "id738-marker",
+      "id739",
+      "id740",
+      "id741",
+      "id742",
+      "id743"
+    ],
+    "e0125": [
+      "id744",
+      "id745"
+    ],
+    "e0126": [
+      "id746"
+    ],
+    "e0127": [
+      "id747",
+      "id748",
+      "id749"
+    ],
+    "e0128": [
+      "id42"
+    ],
+    "e0129": [
+      "id750",
+      "id751",
+      "id752"
+    ],
+    "e0130": [],
+    "e0131": [
+      "id198"
+    ],
+    "e0132": [],
+    "e0133": [],
+    "e0134": [],
+    "e0135": [],
+    "e0136": [],
+    "e0137": [],
+    "e0138": [],
+    "e0139": [
+      "id634"
+    ],
+    "e0140": [
+      "id663"
+    ],
+    "e0141": [
+      "id664"
+    ],
+    "e0142": [
+      "id674"
+    ],
+    "e0143": [
+      "id675"
+    ],
+    "e0144": [
+      "id681"
+    ],
+    "e0145": [
+      "id738"
+    ]
+  },
+  "ch05.en": {
+    "e0001": [
+      "book-content",
+      "chapter_5",
+      "sbo-rt-content"
+    ],
+    "e0002": [],
+    "e0003": [
+      "id753"
+    ],
+    "e0004": [
+      "jc5.1",
+      "jc5.2"
+    ],
+    "e0005": [
+      "id754"
+    ],
+    "e0006": [
+      "id755",
+      "id756",
+      "jc5.3"
+    ],
+    "e0007": [
+      "sequence_diagram_flow"
+    ],
+    "e0008": [
+      "id757",
+      "id758",
+      "id759",
+      "id760",
+      "id761"
+    ],
+    "e0009": [
+      "agent_corporate_benefits"
+    ],
+    "e0010": [
+      "id762",
+      "id763"
+    ],
+    "e0011": [
+      "Pydantic_schema"
+    ],
+    "e0012": [
+      "jc5.11",
+      "jc5.12",
+      "jc5.4",
+      "jc5.5",
+      "jc5.6"
+    ],
+    "e0013": [
+      "id764"
+    ],
+    "e0014": [
+      "id765",
+      "id766",
+      "id767",
+      "id768"
+    ],
+    "e0015": [],
+    "e0016": [],
+    "e0017": [],
+    "e0018": [],
+    "e0019": [
+      "id769"
+    ],
+    "e0020": [
+      "agent_reliability_table"
+    ],
+    "e0021": [
+      "id770",
+      "id771"
+    ],
+    "e0022": [
+      "id772",
+      "id773",
+      "id774",
+      "id775",
+      "id776"
+    ],
+    "e0023": [
+      "id45"
+    ],
+    "e0024": [
+      "id777",
+      "jc5.13",
+      "jc5.14",
+      "jc5.15",
+      "jc5.16",
+      "jc5.17",
+      "jc5.18",
+      "jc5.19",
+      "jc5.20",
+      "jc5.21",
+      "jc5.22",
+      "jc5.23"
+    ],
+    "e0025": [],
+    "e0026": [
+      "id778"
+    ],
+    "e0027": [
+      "failure_mode"
+    ],
+    "e0028": [
+      "co_from_prototypes_to_production____span_class__keep_together__contracts__tools__and_reliable_execution__span__CO1-1",
+      "co_from_prototypes_to_production____span_class__keep_together__contracts__tools__and_reliable_execution__span__CO1-2",
+      "co_from_prototypes_to_production____span_class__keep_together__contracts__tools__and_reliable_execution__span__CO1-3"
+    ],
+    "e0029": [
+      "callout_from_prototypes_to_production____span_class__keep_together__contracts__tools__and_reliable_execution__span__CO1-1",
+      "callout_from_prototypes_to_production____span_class__keep_together__contracts__tools__and_reliable_execution__span__CO1-2",
+      "callout_from_prototypes_to_production____span_class__keep_together__contracts__tools__and_reliable_execution__span__CO1-3"
+    ],
+    "e0030": [],
+    "e0031": [
+      "boundary_fix"
+    ],
+    "e0032": [
+      "co_from_prototypes_to_production____span_class__keep_together__contracts__tools__and_reliable_execution__span__CO2-1"
+    ],
+    "e0033": [
+      "callout_from_prototypes_to_production____span_class__keep_together__contracts__tools__and_reliable_execution__span__CO2-1"
+    ],
+    "e0034": [],
+    "e0035": [
+      "id779"
+    ],
+    "e0036": [
+      "id780",
+      "id781",
+      "id782"
+    ],
+    "e0037": [
+      "governance_setup"
+    ],
+    "e0038": [
+      "co_from_prototypes_to_production____span_class__keep_together__contracts__tools__and_reliable_execution__span__CO3-1",
+      "co_from_prototypes_to_production____span_class__keep_together__contracts__tools__and_reliable_execution__span__CO3-2",
+      "co_from_prototypes_to_production____span_class__keep_together__contracts__tools__and_reliable_execution__span__CO3-3"
+    ],
+    "e0039": [
+      "callout_from_prototypes_to_production____span_class__keep_together__contracts__tools__and_reliable_execution__span__CO3-1",
+      "callout_from_prototypes_to_production____span_class__keep_together__contracts__tools__and_reliable_execution__span__CO3-2",
+      "callout_from_prototypes_to_production____span_class__keep_together__contracts__tools__and_reliable_execution__span__CO3-3"
+    ],
+    "e0040": [
+      "id783",
+      "id784"
+    ],
+    "e0041": [
+      "model_factory"
+    ],
+    "e0042": [
+      "co_from_prototypes_to_production____span_class__keep_together__contracts__tools__and_reliable_execution__span__CO4-1",
+      "co_from_prototypes_to_production____span_class__keep_together__contracts__tools__and_reliable_execution__span__CO4-2"
+    ],
+    "e0043": [
+      "callout_from_prototypes_to_production____span_class__keep_together__contracts__tools__and_reliable_execution__span__CO4-1",
+      "callout_from_prototypes_to_production____span_class__keep_together__contracts__tools__and_reliable_execution__span__CO4-2"
+    ],
+    "e0044": [
+      "id785",
+      "id786",
+      "id787",
+      "id788",
+      "id789",
+      "id790"
+    ],
+    "e0045": [
+      "policy_pinning"
+    ],
+    "e0046": [
+      "co_from_prototypes_to_production____span_class__keep_together__contracts__tools__and_reliable_execution__span__CO5-1",
+      "co_from_prototypes_to_production____span_class__keep_together__contracts__tools__and_reliable_execution__span__CO5-2",
+      "co_from_prototypes_to_production____span_class__keep_together__contracts__tools__and_reliable_execution__span__CO5-3",
+      "co_from_prototypes_to_production____span_class__keep_together__contracts__tools__and_reliable_execution__span__CO5-4",
+      "co_from_prototypes_to_production____span_class__keep_together__contracts__tools__and_reliable_execution__span__CO5-5",
+      "co_from_prototypes_to_production____span_class__keep_together__contracts__tools__and_reliable_execution__span__CO5-6",
+      "co_from_prototypes_to_production____span_class__keep_together__contracts__tools__and_reliable_execution__span__CO5-7",
+      "co_from_prototypes_to_production____span_class__keep_together__contracts__tools__and_reliable_execution__span__CO5-8"
+    ],
+    "e0047": [
+      "callout_from_prototypes_to_production____span_class__keep_together__contracts__tools__and_reliable_execution__span__CO5-1",
+      "callout_from_prototypes_to_production____span_class__keep_together__contracts__tools__and_reliable_execution__span__CO5-2",
+      "callout_from_prototypes_to_production____span_class__keep_together__contracts__tools__and_reliable_execution__span__CO5-3",
+      "callout_from_prototypes_to_production____span_class__keep_together__contracts__tools__and_reliable_execution__span__CO5-4",
+      "callout_from_prototypes_to_production____span_class__keep_together__contracts__tools__and_reliable_execution__span__CO5-5",
+      "callout_from_prototypes_to_production____span_class__keep_together__contracts__tools__and_reliable_execution__span__CO5-6",
+      "callout_from_prototypes_to_production____span_class__keep_together__contracts__tools__and_reliable_execution__span__CO5-7",
+      "callout_from_prototypes_to_production____span_class__keep_together__contracts__tools__and_reliable_execution__span__CO5-8"
+    ],
+    "e0048": [
+      "id791",
+      "id792",
+      "id793",
+      "jc5.27"
+    ],
+    "e0049": [
+      "validation_gate"
+    ],
+    "e0050": [
+      "co_from_prototypes_to_production____span_class__keep_together__contracts__tools__and_reliable_execution__span__CO6-1",
+      "co_from_prototypes_to_production____span_class__keep_together__contracts__tools__and_reliable_execution__span__CO6-2",
+      "co_from_prototypes_to_production____span_class__keep_together__contracts__tools__and_reliable_execution__span__CO6-3",
+      "co_from_prototypes_to_production____span_class__keep_together__contracts__tools__and_reliable_execution__span__CO6-4",
+      "co_from_prototypes_to_production____span_class__keep_together__contracts__tools__and_reliable_execution__span__CO6-5"
+    ],
+    "e0051": [
+      "callout_from_prototypes_to_production____span_class__keep_together__contracts__tools__and_reliable_execution__span__CO6-1",
+      "callout_from_prototypes_to_production____span_class__keep_together__contracts__tools__and_reliable_execution__span__CO6-2",
+      "callout_from_prototypes_to_production____span_class__keep_together__contracts__tools__and_reliable_execution__span__CO6-3",
+      "callout_from_prototypes_to_production____span_class__keep_together__contracts__tools__and_reliable_execution__span__CO6-4",
+      "callout_from_prototypes_to_production____span_class__keep_together__contracts__tools__and_reliable_execution__span__CO6-5"
+    ],
+    "e0052": [
+      "id794"
+    ],
+    "e0053": [
+      "id795",
+      "id796",
+      "id797"
+    ],
+    "e0054": [
+      "checkpointer_setup"
+    ],
+    "e0055": [
+      "co_from_prototypes_to_production____span_class__keep_together__contracts__tools__and_reliable_execution__span__CO7-1",
+      "co_from_prototypes_to_production____span_class__keep_together__contracts__tools__and_reliable_execution__span__CO7-2",
+      "co_from_prototypes_to_production____span_class__keep_together__contracts__tools__and_reliable_execution__span__CO7-3"
+    ],
+    "e0056": [
+      "callout_from_prototypes_to_production____span_class__keep_together__contracts__tools__and_reliable_execution__span__CO7-1",
+      "callout_from_prototypes_to_production____span_class__keep_together__contracts__tools__and_reliable_execution__span__CO7-2",
+      "callout_from_prototypes_to_production____span_class__keep_together__contracts__tools__and_reliable_execution__span__CO7-3"
+    ],
+    "e0057": [
+      "id798",
+      "id799",
+      "id800"
+    ],
+    "e0058": [
+      "resume_logic"
+    ],
+    "e0059": [
+      "co_from_prototypes_to_production____span_class__keep_together__contracts__tools__and_reliable_execution__span__CO8-1",
+      "co_from_prototypes_to_production____span_class__keep_together__contracts__tools__and_reliable_execution__span__CO8-2"
+    ],
+    "e0060": [
+      "callout_from_prototypes_to_production____span_class__keep_together__contracts__tools__and_reliable_execution__span__CO8-1",
+      "callout_from_prototypes_to_production____span_class__keep_together__contracts__tools__and_reliable_execution__span__CO8-2"
+    ],
+    "e0061": [],
+    "e0062": [
+      "id801",
+      "id802",
+      "id803"
+    ],
+    "e0063": [
+      "id804",
+      "id805",
+      "id806",
+      "id807",
+      "id808",
+      "id809",
+      "id810",
+      "id811",
+      "id812",
+      "id813",
+      "id814"
+    ],
+    "e0064": [
+      "Instructor_fallback"
+    ],
+    "e0065": [
+      "id815",
+      "id816",
+      "jc5.30",
+      "jc5.32",
+      "jc5.33",
+      "jc5.34",
+      "jc5.35",
+      "jc5.36",
+      "jc5.37",
+      "jc5.38",
+      "jc5.39",
+      "jc5.40",
+      "jc5.41"
+    ],
+    "e0066": [],
+    "e0067": [
+      "jc5.31"
+    ],
+    "e0068": [
+      "Instructor_client"
+    ],
+    "e0069": [],
+    "e0070": [],
+    "e0071": [
+      "Instructor_internal_val"
+    ],
+    "e0072": [
+      "co_from_prototypes_to_production____span_class__keep_together__contracts__tools__and_reliable_execution__span__CO9-1",
+      "co_from_prototypes_to_production____span_class__keep_together__contracts__tools__and_reliable_execution__span__CO9-2"
+    ],
+    "e0073": [
+      "callout_from_prototypes_to_production____span_class__keep_together__contracts__tools__and_reliable_execution__span__CO9-1",
+      "callout_from_prototypes_to_production____span_class__keep_together__contracts__tools__and_reliable_execution__span__CO9-2"
+    ],
+    "e0074": [
+      "id817",
+      "id818"
+    ],
+    "e0075": [
+      "id819",
+      "id820",
+      "id821"
+    ],
+    "e0076": [],
+    "e0077": [],
+    "e0078": [
+      "retry_layers_comparison"
+    ],
+    "e0079": [
+      "id822"
+    ],
+    "e0080": [
+      "id823",
+      "id824"
+    ],
+    "e0081": [
+      "Flow_Pydantic_Instructor"
+    ],
+    "e0082": [],
+    "e0083": [],
+    "e0084": [],
+    "e0085": [
+      "id825",
+      "id826",
+      "id827",
+      "id828",
+      "id829",
+      "id830",
+      "id831",
+      "id832",
+      "id833",
+      "id834"
+    ],
+    "e0086": [
+      "id47"
+    ],
+    "e0087": [
+      "id835",
+      "id836",
+      "id837",
+      "id838",
+      "jc5.43",
+      "jc5.44",
+      "jc5.45"
+    ],
+    "e0088": [
+      "id839",
+      "id840",
+      "id841"
+    ],
+    "e0089": [],
+    "e0090": [],
+    "e0091": [
+      "id842"
+    ],
+    "e0092": [
+      "id843",
+      "id844",
+      "id845",
+      "id846",
+      "id847",
+      "id848",
+      "id849"
+    ],
+    "e0093": [
+      "id850",
+      "id851",
+      "id852"
+    ],
+    "e0094": [
+      "id48"
+    ],
+    "e0095": [
+      "id853",
+      "jc5.50",
+      "jc5.51",
+      "jc5.52",
+      "jc5.53",
+      "jc5.54"
+    ],
+    "e0096": [
+      "Pydantic_models_MCP"
+    ],
+    "e0097": [],
+    "e0098": [],
+    "e0099": [
+      "id854"
+    ],
+    "e0100": [],
+    "e0101": [],
+    "e0102": [
+      "implement_tools_MCP"
+    ],
+    "e0103": [
+      "co_from_prototypes_to_production____span_class__keep_together__contracts__tools__and_reliable_execution__span__CO10-1"
+    ],
+    "e0104": [
+      "callout_from_prototypes_to_production____span_class__keep_together__contracts__tools__and_reliable_execution__span__CO10-1"
+    ],
+    "e0105": [
+      "id855",
+      "id856",
+      "id857",
+      "id858",
+      "id859"
+    ],
+    "e0106": [
+      "connect_mcp_server_langgraph"
+    ],
+    "e0107": [
+      "id860",
+      "jc5.55",
+      "jc5.56",
+      "jc5.57",
+      "jc5.58",
+      "jc5.59",
+      "jc5.60"
+    ],
+    "e0108": [
+      "create_MCP_client"
+    ],
+    "e0109": [],
+    "e0110": [],
+    "e0111": [
+      "bind_build_MCP_agent"
+    ],
+    "e0112": [],
+    "e0113": [],
+    "e0114": [
+      "test_agent_MCP"
+    ],
+    "e0115": [],
+    "e0116": [],
+    "e0117": [
+      "display_MCP_result"
+    ],
+    "e0118": [],
+    "e0119": [],
+    "e0120": [],
+    "e0121": [
+      "id861",
+      "id862",
+      "id863",
+      "id864",
+      "id865",
+      "id866",
+      "id867",
+      "id868",
+      "id869",
+      "id870"
+    ],
+    "e0122": [
+      "letting_agents_discover_mcp_servers"
+    ],
+    "e0123": [
+      "jc5.61",
+      "jc5.62",
+      "jc5.63",
+      "jc5.64",
+      "jc5.65",
+      "jc5.66"
+    ],
+    "e0124": [
+      "id871",
+      "id872",
+      "jc5.67"
+    ],
+    "e0125": [
+      "composio_illu_MCP"
+    ],
+    "e0126": [],
+    "e0127": [
+      "composio_client_setup"
+    ],
+    "e0128": [],
+    "e0129": [],
+    "e0130": [
+      "composio_tool_discovery"
+    ],
+    "e0131": [
+      "co_from_prototypes_to_production____span_class__keep_together__contracts__tools__and_reliable_execution__span__CO11-1"
+    ],
+    "e0132": [
+      "callout_from_prototypes_to_production____span_class__keep_together__contracts__tools__and_reliable_execution__span__CO11-1"
+    ],
+    "e0133": [],
+    "e0134": [
+      "list_composio_tools"
+    ],
+    "e0135": [
+      "co_from_prototypes_to_production____span_class__keep_together__contracts__tools__and_reliable_execution__span__CO12-1"
+    ],
+    "e0136": [
+      "callout_from_prototypes_to_production____span_class__keep_together__contracts__tools__and_reliable_execution__span__CO12-1"
+    ],
+    "e0137": [],
+    "e0138": [
+      "tool_discovery"
+    ],
+    "e0139": [
+      "co_from_prototypes_to_production____span_class__keep_together__contracts__tools__and_reliable_execution__span__CO13-1"
+    ],
+    "e0140": [
+      "callout_from_prototypes_to_production____span_class__keep_together__contracts__tools__and_reliable_execution__span__CO13-1"
+    ],
+    "e0141": [],
+    "e0142": [],
+    "e0143": [],
+    "e0144": [
+      "id873",
+      "id874",
+      "id875",
+      "id876",
+      "id877",
+      "id878",
+      "id879",
+      "id880"
+    ],
+    "e0145": [
+      "deep_agents_section"
+    ],
+    "e0146": [
+      "jc5.68",
+      "jc5.69",
+      "jc5.70",
+      "jc5.71",
+      "jc5.72",
+      "jc5.73"
+    ],
+    "e0147": [],
+    "e0148": [],
+    "e0149": [],
+    "e0150": [],
+    "e0151": [
+      "id881",
+      "jc5.74"
+    ],
+    "e0152": [
+      "agent_corporate_benefits2"
+    ],
+    "e0153": [],
+    "e0154": [
+      "overview_deep_agent"
+    ],
+    "e0155": [],
+    "e0156": [
+      "overview_deep_agent_subagent"
+    ],
+    "e0157": [],
+    "e0158": [
+      "id882",
+      "id883",
+      "id884",
+      "id885",
+      "id886",
+      "id887",
+      "id888",
+      "id889"
+    ],
+    "e0159": [],
+    "e0160": [
+      "id890",
+      "id891",
+      "id892",
+      "id893",
+      "id894",
+      "id895"
+    ],
+    "e0161": [
+      "id199"
+    ],
+    "e0162": [],
+    "e0163": [],
+    "e0164": [],
+    "e0165": [],
+    "e0166": []
+  },
+  "ch06.en": {
+    "e0001": [
+      "book-content",
+      "chapter_6",
+      "sbo-rt-content"
+    ],
+    "e0002": [],
+    "e0003": [],
+    "e0004": [
+      "id896",
+      "id897"
+    ],
+    "e0005": [],
+    "e0006": [
+      "id898"
+    ],
+    "e0007": [
+      "tool_governance"
+    ],
+    "e0008": [
+      "jc6.2",
+      "jc6.3",
+      "jc6.4"
+    ],
+    "e0009": [],
+    "e0010": [
+      "id899",
+      "id900",
+      "id901"
+    ],
+    "e0011": [
+      "agent_a2a_benefits"
+    ],
+    "e0012": [
+      "id902",
+      "id903",
+      "id904",
+      "id905"
+    ],
+    "e0013": [
+      "id906"
+    ],
+    "e0014": [
+      "id907",
+      "id908"
+    ],
+    "e0015": [
+      "id909",
+      "id910"
+    ],
+    "e0016": [],
+    "e0017": [],
+    "e0018": [
+      "id911"
+    ],
+    "e0019": [
+      "tool_goverance_graph"
+    ],
+    "e0020": [
+      "id912"
+    ],
+    "e0021": [
+      "id913",
+      "id914",
+      "id915",
+      "jc6.6",
+      "jc6.7",
+      "jc6.8"
+    ],
+    "e0022": [
+      "governance_policy_def"
+    ],
+    "e0023": [
+      "co_secure_execution_and_tool_governance_CO1-1",
+      "co_secure_execution_and_tool_governance_CO1-2",
+      "co_secure_execution_and_tool_governance_CO1-3",
+      "co_secure_execution_and_tool_governance_CO1-4",
+      "co_secure_execution_and_tool_governance_CO1-5"
+    ],
+    "e0024": [
+      "callout_secure_execution_and_tool_governance_CO1-1",
+      "callout_secure_execution_and_tool_governance_CO1-2",
+      "callout_secure_execution_and_tool_governance_CO1-3",
+      "callout_secure_execution_and_tool_governance_CO1-4",
+      "callout_secure_execution_and_tool_governance_CO1-5",
+      "id916",
+      "id917",
+      "id918",
+      "jc6.10"
+    ],
+    "e0025": [
+      "id919",
+      "id920",
+      "id921",
+      "jc6.9"
+    ],
+    "e0026": [
+      "budget_tracker_logic"
+    ],
+    "e0027": [
+      "co_secure_execution_and_tool_governance_CO2-1",
+      "co_secure_execution_and_tool_governance_CO2-2",
+      "co_secure_execution_and_tool_governance_CO2-3",
+      "co_secure_execution_and_tool_governance_CO2-4"
+    ],
+    "e0028": [
+      "callout_secure_execution_and_tool_governance_CO2-1",
+      "callout_secure_execution_and_tool_governance_CO2-2",
+      "callout_secure_execution_and_tool_governance_CO2-3",
+      "callout_secure_execution_and_tool_governance_CO2-4",
+      "id922",
+      "id923"
+    ],
+    "e0029": [
+      "id924",
+      "id925",
+      "jc6.11",
+      "jc6.12",
+      "jc6.13"
+    ],
+    "e0030": [
+      "governed_call_bottleneck"
+    ],
+    "e0031": [
+      "co_secure_execution_and_tool_governance_CO3-1",
+      "co_secure_execution_and_tool_governance_CO3-2",
+      "co_secure_execution_and_tool_governance_CO3-3",
+      "co_secure_execution_and_tool_governance_CO3-4"
+    ],
+    "e0032": [
+      "callout_secure_execution_and_tool_governance_CO3-1",
+      "callout_secure_execution_and_tool_governance_CO3-2",
+      "callout_secure_execution_and_tool_governance_CO3-3",
+      "callout_secure_execution_and_tool_governance_CO3-4"
+    ],
+    "e0033": [
+      "id926",
+      "id927",
+      "id928",
+      "id929",
+      "id930",
+      "id931",
+      "id932",
+      "id933"
+    ],
+    "e0034": [
+      "approval_node"
+    ],
+    "e0035": [
+      "co_secure_execution_and_tool_governance_CO4-1",
+      "co_secure_execution_and_tool_governance_CO4-2",
+      "co_secure_execution_and_tool_governance_CO4-3",
+      "co_secure_execution_and_tool_governance_CO4-4",
+      "co_secure_execution_and_tool_governance_CO4-5",
+      "co_secure_execution_and_tool_governance_CO4-6"
+    ],
+    "e0036": [
+      "callout_secure_execution_and_tool_governance_CO4-1",
+      "callout_secure_execution_and_tool_governance_CO4-2",
+      "callout_secure_execution_and_tool_governance_CO4-3",
+      "callout_secure_execution_and_tool_governance_CO4-4",
+      "callout_secure_execution_and_tool_governance_CO4-5",
+      "callout_secure_execution_and_tool_governance_CO4-6"
+    ],
+    "e0037": [
+      "id934",
+      "id935",
+      "id936",
+      "id937"
+    ],
+    "e0038": [
+      "id54"
+    ],
+    "e0039": [
+      "id938",
+      "id939",
+      "id940",
+      "id941",
+      "id942"
+    ],
+    "e0040": [
+      "id943",
+      "id944",
+      "jc6.20"
+    ],
+    "e0041": [],
+    "e0042": [
+      "streamlit_fastapi"
+    ],
+    "e0043": [
+      "id945",
+      "jc6.23",
+      "jc6.24",
+      "jc6.25",
+      "jc6.26"
+    ],
+    "e0044": [
+      "id946"
+    ],
+    "e0045": [
+      "example_Dockerfile"
+    ],
+    "e0046": [
+      "co_secure_execution_and_tool_governance_CO5-1",
+      "co_secure_execution_and_tool_governance_CO5-2",
+      "co_secure_execution_and_tool_governance_CO5-3",
+      "co_secure_execution_and_tool_governance_CO5-4",
+      "co_secure_execution_and_tool_governance_CO5-5",
+      "co_secure_execution_and_tool_governance_CO5-6",
+      "co_secure_execution_and_tool_governance_CO5-7",
+      "co_secure_execution_and_tool_governance_CO5-8"
+    ],
+    "e0047": [
+      "callout_secure_execution_and_tool_governance_CO5-1",
+      "callout_secure_execution_and_tool_governance_CO5-2",
+      "callout_secure_execution_and_tool_governance_CO5-3",
+      "callout_secure_execution_and_tool_governance_CO5-4",
+      "callout_secure_execution_and_tool_governance_CO5-5",
+      "callout_secure_execution_and_tool_governance_CO5-6",
+      "callout_secure_execution_and_tool_governance_CO5-7",
+      "callout_secure_execution_and_tool_governance_CO5-8"
+    ],
+    "e0048": [],
+    "e0049": [
+      "id947",
+      "id948"
+    ],
+    "e0050": [],
+    "e0051": [],
+    "e0052": [],
+    "e0053": [
+      "id949"
+    ],
+    "e0054": [
+      "work_path"
+    ],
+    "e0055": [
+      "co_secure_execution_and_tool_governance_CO6-1"
+    ],
+    "e0056": [
+      "callout_secure_execution_and_tool_governance_CO6-1"
+    ],
+    "e0057": [],
+    "e0058": [
+      "path_protection"
+    ],
+    "e0059": [],
+    "e0060": [
+      "path_validation_flow"
+    ],
+    "e0061": [
+      "id950",
+      "id951",
+      "id952"
+    ],
+    "e0062": [
+      "id953",
+      "jc6.29"
+    ],
+    "e0063": [],
+    "e0064": [],
+    "e0065": [],
+    "e0066": [
+      "streamlit_fastAPI"
+    ],
+    "e0067": [
+      "id954"
+    ],
+    "e0068": [
+      "id955"
+    ],
+    "e0069": [],
+    "e0070": [
+      "id956"
+    ],
+    "e0071": [
+      "id957"
+    ],
+    "e0072": [
+      "id958"
+    ],
+    "e0073": [
+      "id959",
+      "id960"
+    ],
+    "e0074": [
+      "filesystem_security_practices"
+    ],
+    "e0075": [
+      "id961",
+      "id962",
+      "id963",
+      "id964",
+      "id965",
+      "id966",
+      "id967",
+      "id968"
+    ],
+    "e0076": [
+      "id56"
+    ],
+    "e0077": [
+      "jc6.35",
+      "jc6.36",
+      "jc6.37",
+      "jc6.38",
+      "jc6.39"
+    ],
+    "e0078": [
+      "id969",
+      "id970"
+    ],
+    "e0079": [
+      "jc6.40"
+    ],
+    "e0080": [],
+    "e0081": [],
+    "e0082": [],
+    "e0083": [],
+    "e0084": [
+      "create_sandbox_tool"
+    ],
+    "e0085": [],
+    "e0086": [],
+    "e0087": [
+      "Example_single_agent"
+    ],
+    "e0088": [],
+    "e0089": [
+      "id971"
+    ],
+    "e0090": [
+      "pause_sandbox"
+    ],
+    "e0091": [],
+    "e0092": [
+      "pause_resume_sandbox"
+    ],
+    "e0093": [],
+    "e0094": [],
+    "e0095": [
+      "id972",
+      "id973",
+      "id974",
+      "id975",
+      "id976",
+      "id977",
+      "id978"
+    ],
+    "e0096": [
+      "id57"
+    ],
+    "e0097": [
+      "jc6.41",
+      "jc6.43",
+      "jc6.44"
+    ],
+    "e0098": [
+      "id979",
+      "id980",
+      "jc6.42"
+    ],
+    "e0099": [],
+    "e0100": [],
+    "e0101": [
+      "id981"
+    ],
+    "e0102": [
+      "id982"
+    ],
+    "e0103": [],
+    "e0104": [],
+    "e0105": [],
+    "e0106": [],
+    "e0107": [
+      "id983",
+      "id984"
+    ],
+    "e0108": [
+      "id985",
+      "jc6.46"
+    ],
+    "e0109": [
+      "id986",
+      "id987"
+    ],
+    "e0110": [
+      "id988",
+      "id989"
+    ],
+    "e0111": [],
+    "e0112": [],
+    "e0113": [],
+    "e0114": [
+      "id990",
+      "id991"
+    ],
+    "e0115": [
+      "codemode_injection"
+    ],
+    "e0116": [
+      "co_secure_execution_and_tool_governance_CO7-1",
+      "co_secure_execution_and_tool_governance_CO7-2"
+    ],
+    "e0117": [
+      "callout_secure_execution_and_tool_governance_CO7-1",
+      "callout_secure_execution_and_tool_governance_CO7-2"
+    ],
+    "e0118": [
+      "id992"
+    ],
+    "e0119": [],
+    "e0120": [
+      "id993"
+    ],
+    "e0121": [
+      "id994"
+    ],
+    "e0122": [
+      "codemode_generate"
+    ],
+    "e0123": [
+      "co_secure_execution_and_tool_governance_CO8-1",
+      "co_secure_execution_and_tool_governance_CO8-2",
+      "co_secure_execution_and_tool_governance_CO8-3",
+      "co_secure_execution_and_tool_governance_CO8-4"
+    ],
+    "e0124": [
+      "callout_secure_execution_and_tool_governance_CO8-1",
+      "callout_secure_execution_and_tool_governance_CO8-2",
+      "callout_secure_execution_and_tool_governance_CO8-3",
+      "callout_secure_execution_and_tool_governance_CO8-4",
+      "id995"
+    ],
+    "e0125": [
+      "id996"
+    ],
+    "e0126": [
+      "codemode_execute"
+    ],
+    "e0127": [
+      "co_secure_execution_and_tool_governance_CO9-1"
+    ],
+    "e0128": [
+      "callout_secure_execution_and_tool_governance_CO9-1"
+    ],
+    "e0129": [
+      "id1000",
+      "id1001",
+      "id997",
+      "id998",
+      "id999"
+    ],
+    "e0130": [
+      "codemode_governed"
+    ],
+    "e0131": [
+      "co_secure_execution_and_tool_governance_CO10-1",
+      "co_secure_execution_and_tool_governance_CO10-2",
+      "co_secure_execution_and_tool_governance_CO10-3",
+      "co_secure_execution_and_tool_governance_CO10-4",
+      "co_secure_execution_and_tool_governance_CO10-5"
+    ],
+    "e0132": [
+      "callout_secure_execution_and_tool_governance_CO10-1",
+      "callout_secure_execution_and_tool_governance_CO10-2",
+      "callout_secure_execution_and_tool_governance_CO10-3",
+      "callout_secure_execution_and_tool_governance_CO10-4",
+      "callout_secure_execution_and_tool_governance_CO10-5"
+    ],
+    "e0133": [
+      "id1002"
+    ],
+    "e0134": [
+      "id1003"
+    ],
+    "e0135": [
+      "id1004",
+      "id1005",
+      "id1006",
+      "id1007",
+      "id1008"
+    ],
+    "e0136": [
+      "isolation_layers"
+    ],
+    "e0137": [],
+    "e0138": [
+      "id1009",
+      "id1010"
+    ],
+    "e0139": [
+      "id200"
+    ],
+    "e0140": [],
+    "e0141": [],
+    "e0142": [],
+    "e0143": []
+  },
+  "ch07.en": {
+    "e0001": [
+      "book-content",
+      "chapter_7",
+      "sbo-rt-content"
+    ],
+    "e0002": [
+      "jc7.1"
+    ],
+    "e0003": [],
+    "e0004": [
+      "id1011"
+    ],
+    "e0005": [
+      "id1012"
+    ],
+    "e0006": [
+      "jc7.2"
+    ],
+    "e0007": [
+      "MVP_to_production"
+    ],
+    "e0008": [],
+    "e0009": [
+      "deployment_maturity"
+    ],
+    "e0010": [
+      "id1013",
+      "id1014"
+    ],
+    "e0011": [
+      "id1015",
+      "id1016"
+    ],
+    "e0012": [
+      "id201"
+    ],
+    "e0013": [],
+    "e0014": [
+      "id59"
+    ],
+    "e0015": [
+      "id1017",
+      "id1018",
+      "id1019",
+      "id1020",
+      "id1021",
+      "id1022"
+    ],
+    "e0016": [
+      "id1023",
+      "id1024"
+    ],
+    "e0017": [
+      "id1025",
+      "id1026"
+    ],
+    "e0018": [
+      "diagnostic_loop"
+    ],
+    "e0019": [
+      "id1027",
+      "jc7.10",
+      "jc7.9"
+    ],
+    "e0020": [
+      "id60"
+    ],
+    "e0021": [
+      "id1028",
+      "id1029",
+      "jc7.11",
+      "jc7.12",
+      "jc7.13",
+      "jc7.14"
+    ],
+    "e0022": [
+      "monitoring_agent_behavior"
+    ],
+    "e0023": [
+      "id1030",
+      "id1031"
+    ],
+    "e0024": [
+      "monitoring_loop"
+    ],
+    "e0025": [],
+    "e0026": [
+      "id1032"
+    ],
+    "e0027": [
+      "id1033",
+      "id1034"
+    ],
+    "e0028": [
+      "id1035",
+      "id1036"
+    ],
+    "e0029": [],
+    "e0030": [
+      "id1037",
+      "id1038",
+      "id1039",
+      "id1040",
+      "id1041"
+    ],
+    "e0031": [
+      "id61"
+    ],
+    "e0032": [
+      "jc7.16",
+      "jc7.17",
+      "jc7.18",
+      "jc7.19",
+      "jc7.20"
+    ],
+    "e0033": [],
+    "e0034": [
+      "id1042",
+      "id1043"
+    ],
+    "e0035": [],
+    "e0036": [],
+    "e0037": [
+      "id1044",
+      "id1045",
+      "id1046",
+      "id1047",
+      "id1048",
+      "id1049"
+    ],
+    "e0038": [
+      "infra_hardening_strategies"
+    ],
+    "e0039": [
+      "id1050",
+      "id1051",
+      "jc7.15"
+    ],
+    "e0040": [
+      "id1052"
+    ],
+    "e0041": [
+      "AgentSession"
+    ],
+    "e0042": [
+      "co_deploying_agents_in_real_products_CO1-1",
+      "co_deploying_agents_in_real_products_CO1-2",
+      "co_deploying_agents_in_real_products_CO1-3",
+      "co_deploying_agents_in_real_products_CO1-4",
+      "co_deploying_agents_in_real_products_CO1-5",
+      "co_deploying_agents_in_real_products_CO1-6",
+      "co_deploying_agents_in_real_products_CO1-7"
+    ],
+    "e0043": [
+      "callout_deploying_agents_in_real_products_CO1-1",
+      "callout_deploying_agents_in_real_products_CO1-2",
+      "callout_deploying_agents_in_real_products_CO1-3",
+      "callout_deploying_agents_in_real_products_CO1-4",
+      "callout_deploying_agents_in_real_products_CO1-5",
+      "callout_deploying_agents_in_real_products_CO1-6",
+      "callout_deploying_agents_in_real_products_CO1-7"
+    ],
+    "e0044": [
+      "id1053",
+      "jc7.22",
+      "jc7.23",
+      "jc7.24"
+    ],
+    "e0045": [
+      "context_janitor"
+    ],
+    "e0046": [
+      "co_deploying_agents_in_real_products_CO2-1",
+      "co_deploying_agents_in_real_products_CO2-2",
+      "co_deploying_agents_in_real_products_CO2-3",
+      "co_deploying_agents_in_real_products_CO2-4",
+      "co_deploying_agents_in_real_products_CO2-5",
+      "co_deploying_agents_in_real_products_CO2-6",
+      "co_deploying_agents_in_real_products_CO2-7"
+    ],
+    "e0047": [
+      "callout_deploying_agents_in_real_products_CO2-1",
+      "callout_deploying_agents_in_real_products_CO2-2",
+      "callout_deploying_agents_in_real_products_CO2-3",
+      "callout_deploying_agents_in_real_products_CO2-4",
+      "callout_deploying_agents_in_real_products_CO2-5",
+      "callout_deploying_agents_in_real_products_CO2-6",
+      "callout_deploying_agents_in_real_products_CO2-7",
+      "id1054"
+    ],
+    "e0048": [
+      "id1055",
+      "id1056",
+      "id1057",
+      "id1058"
+    ],
+    "e0049": [
+      "context_pruning_diagram"
+    ],
+    "e0050": [
+      "id1059",
+      "jc7.26"
+    ],
+    "e0051": [
+      "id1060"
+    ],
+    "e0052": [
+      "CircuitBreaker"
+    ],
+    "e0053": [
+      "co_deploying_agents_in_real_products_CO3-1",
+      "co_deploying_agents_in_real_products_CO3-2",
+      "co_deploying_agents_in_real_products_CO3-3",
+      "co_deploying_agents_in_real_products_CO3-4"
+    ],
+    "e0054": [
+      "callout_deploying_agents_in_real_products_CO3-1",
+      "callout_deploying_agents_in_real_products_CO3-2",
+      "callout_deploying_agents_in_real_products_CO3-3",
+      "callout_deploying_agents_in_real_products_CO3-4"
+    ],
+    "e0055": [
+      "jc7.27"
+    ],
+    "e0056": [
+      "Checkpointing"
+    ],
+    "e0057": [
+      "co_deploying_agents_in_real_products_CO4-1",
+      "co_deploying_agents_in_real_products_CO4-2",
+      "co_deploying_agents_in_real_products_CO4-3"
+    ],
+    "e0058": [
+      "callout_deploying_agents_in_real_products_CO4-1",
+      "callout_deploying_agents_in_real_products_CO4-2",
+      "callout_deploying_agents_in_real_products_CO4-3"
+    ],
+    "e0059": [],
+    "e0060": [],
+    "e0061": [
+      "id1061",
+      "id1062",
+      "id1063"
+    ],
+    "e0062": [
+      "infra_hardening_showcase"
+    ],
+    "e0063": [
+      "id1064",
+      "id1065",
+      "id1066",
+      "id1067",
+      "id1068",
+      "id1069"
+    ],
+    "e0064": [
+      "id62"
+    ],
+    "e0065": [
+      "id1070",
+      "jc7.28",
+      "jc7.29"
+    ],
+    "e0066": [
+      "id1071"
+    ],
+    "e0067": [
+      "id1072",
+      "id1073",
+      "id1074",
+      "id1075",
+      "id1076",
+      "id1077",
+      "id1078",
+      "id1079",
+      "id1080",
+      "id1081"
+    ],
+    "e0068": [
+      "structured_output_tiers"
+    ],
+    "e0069": [],
+    "e0070": [
+      "escalation_plan"
+    ],
+    "e0071": [
+      "id1082",
+      "id1083",
+      "id1084",
+      "id1085"
+    ],
+    "e0072": [
+      "norm_maps"
+    ],
+    "e0073": [
+      "co_deploying_agents_in_real_products_CO5-1",
+      "co_deploying_agents_in_real_products_CO5-2",
+      "co_deploying_agents_in_real_products_CO5-3"
+    ],
+    "e0074": [
+      "callout_deploying_agents_in_real_products_CO5-1",
+      "callout_deploying_agents_in_real_products_CO5-2",
+      "callout_deploying_agents_in_real_products_CO5-3"
+    ],
+    "e0075": [],
+    "e0076": [
+      "id1086",
+      "id1087",
+      "id1088",
+      "id1089",
+      "jc7.32",
+      "jc7.33"
+    ],
+    "e0077": [
+      "support_ticket_schema"
+    ],
+    "e0078": [],
+    "e0079": [
+      "id1090"
+    ],
+    "e0080": [
+      "support_ticket_pydantic"
+    ],
+    "e0081": [
+      "co_deploying_agents_in_real_products_CO6-1",
+      "co_deploying_agents_in_real_products_CO6-2",
+      "co_deploying_agents_in_real_products_CO6-3"
+    ],
+    "e0082": [
+      "callout_deploying_agents_in_real_products_CO6-1",
+      "callout_deploying_agents_in_real_products_CO6-2",
+      "callout_deploying_agents_in_real_products_CO6-3"
+    ],
+    "e0083": [
+      "id1091",
+      "id1092",
+      "id1093",
+      "id1094",
+      "id1095",
+      "id1096"
+    ],
+    "e0084": [
+      "Instructor_client_setup"
+    ],
+    "e0085": [
+      "co_deploying_agents_in_real_products_CO7-1"
+    ],
+    "e0086": [
+      "callout_deploying_agents_in_real_products_CO7-1"
+    ],
+    "e0087": [],
+    "e0088": [
+      "user_prompt"
+    ],
+    "e0089": [],
+    "e0090": [
+      "id1097"
+    ],
+    "e0091": [
+      "call_openrouter"
+    ],
+    "e0092": [],
+    "e0093": [
+      "jc7.35",
+      "jc7.fall",
+      "jc7.json"
+    ],
+    "e0094": [
+      "Strict_JSON_schema"
+    ],
+    "e0095": [
+      "co_deploying_agents_in_real_products_CO8-1",
+      "co_deploying_agents_in_real_products_CO8-2"
+    ],
+    "e0096": [
+      "callout_deploying_agents_in_real_products_CO8-1",
+      "callout_deploying_agents_in_real_products_CO8-2",
+      "id1098"
+    ],
+    "e0097": [
+      "id1099"
+    ],
+    "e0098": [],
+    "e0099": [
+      "id1100",
+      "id1101",
+      "id1102",
+      "id1103"
+    ],
+    "e0100": [],
+    "e0101": [
+      "id1104",
+      "id1105",
+      "id1106"
+    ],
+    "e0102": [
+      "id1107",
+      "id1108"
+    ],
+    "e0103": [
+      "run_instructor"
+    ],
+    "e0104": [
+      "co_deploying_agents_in_real_products_CO9-1",
+      "co_deploying_agents_in_real_products_CO9-2",
+      "co_deploying_agents_in_real_products_CO9-3"
+    ],
+    "e0105": [
+      "callout_deploying_agents_in_real_products_CO9-1",
+      "callout_deploying_agents_in_real_products_CO9-2",
+      "callout_deploying_agents_in_real_products_CO9-3"
+    ],
+    "e0106": [
+      "id1109",
+      "id1110"
+    ],
+    "e0107": [
+      "run_degraded"
+    ],
+    "e0108": [
+      "co_deploying_agents_in_real_products_CO10-1"
+    ],
+    "e0109": [
+      "callout_deploying_agents_in_real_products_CO10-1"
+    ],
+    "e0110": [
+      "id1111",
+      "id1112",
+      "id1113"
+    ],
+    "e0111": [
+      "canonicalize"
+    ],
+    "e0112": [
+      "co_deploying_agents_in_real_products_CO11-1",
+      "co_deploying_agents_in_real_products_CO11-2",
+      "co_deploying_agents_in_real_products_CO11-3",
+      "co_deploying_agents_in_real_products_CO11-4"
+    ],
+    "e0113": [
+      "callout_deploying_agents_in_real_products_CO11-1",
+      "callout_deploying_agents_in_real_products_CO11-2",
+      "callout_deploying_agents_in_real_products_CO11-3",
+      "callout_deploying_agents_in_real_products_CO11-4"
+    ],
+    "e0114": [
+      "id1114",
+      "id1115"
+    ],
+    "e0115": [],
+    "e0116": [],
+    "e0117": [
+      "models_choosen"
+    ],
+    "e0118": [],
+    "e0119": [
+      "jc7.41",
+      "jc7.42",
+      "jc7.43"
+    ],
+    "e0120": [
+      "structured_output_benchmark"
+    ],
+    "e0121": [
+      "id1116"
+    ],
+    "e0122": [
+      "triage_matrix"
+    ],
+    "e0123": [],
+    "e0124": [
+      "id1117",
+      "id1118",
+      "id1119"
+    ],
+    "e0125": [],
+    "e0126": [],
+    "e0127": [
+      "id1120",
+      "id1121",
+      "id1122"
+    ],
+    "e0128": [
+      "id63"
+    ],
+    "e0129": [
+      "id1123",
+      "id1124",
+      "jc7.46",
+      "jc7.47",
+      "jc7.48"
+    ],
+    "e0130": [
+      "id1125",
+      "id1126",
+      "id1127",
+      "id1128",
+      "id1129",
+      "id1130",
+      "id1131"
+    ],
+    "e0131": [
+      "deployment_physics"
+    ],
+    "e0132": [
+      "id1132",
+      "jc7.49",
+      "jc7.50"
+    ],
+    "e0133": [
+      "id1133"
+    ],
+    "e0134": [
+      "id1134",
+      "id1135",
+      "id1136",
+      "id1137"
+    ],
+    "e0135": [],
+    "e0136": [
+      "id1138"
+    ],
+    "e0137": [
+      "id1139",
+      "id1140"
+    ],
+    "e0138": [
+      "id1141",
+      "id1142-marker",
+      "id1143",
+      "id1144",
+      "id1145",
+      "id1146"
+    ],
+    "e0139": [
+      "id1147"
+    ],
+    "e0140": [
+      "id1148"
+    ],
+    "e0141": [
+      "id1149",
+      "id1150"
+    ],
+    "e0142": [],
+    "e0143": [
+      "id1151",
+      "id1152",
+      "id1153"
+    ],
+    "e0144": [
+      "Backend_configurations"
+    ],
+    "e0145": [],
+    "e0146": [
+      "id1154",
+      "id1155"
+    ],
+    "e0147": [
+      "vLLM_engine_argument_def"
+    ],
+    "e0148": [
+      "co_deploying_agents_in_real_products_CO12-1",
+      "co_deploying_agents_in_real_products_CO12-2",
+      "co_deploying_agents_in_real_products_CO12-3",
+      "co_deploying_agents_in_real_products_CO12-4",
+      "co_deploying_agents_in_real_products_CO12-5",
+      "co_deploying_agents_in_real_products_CO12-6",
+      "co_deploying_agents_in_real_products_CO12-7"
+    ],
+    "e0149": [
+      "callout_deploying_agents_in_real_products_CO12-1",
+      "callout_deploying_agents_in_real_products_CO12-2",
+      "callout_deploying_agents_in_real_products_CO12-3",
+      "callout_deploying_agents_in_real_products_CO12-4",
+      "callout_deploying_agents_in_real_products_CO12-5",
+      "callout_deploying_agents_in_real_products_CO12-6",
+      "callout_deploying_agents_in_real_products_CO12-7"
+    ],
+    "e0150": [],
+    "e0151": [
+      "vLLM_engine_argument_func"
+    ],
+    "e0152": [
+      "co_deploying_agents_in_real_products_CO13-1",
+      "co_deploying_agents_in_real_products_CO13-2"
+    ],
+    "e0153": [
+      "callout_deploying_agents_in_real_products_CO13-1",
+      "callout_deploying_agents_in_real_products_CO13-2"
+    ],
+    "e0154": [],
+    "e0155": [
+      "start_vllm_server"
+    ],
+    "e0156": [],
+    "e0157": [
+      "id1156",
+      "id1157",
+      "id1158"
+    ],
+    "e0158": [
+      "id1159"
+    ],
+    "e0159": [
+      "id1160",
+      "id1161"
+    ],
+    "e0160": [],
+    "e0161": [],
+    "e0162": [],
+    "e0163": [],
+    "e0164": [
+      "inference_lifecycle"
+    ],
+    "e0165": [
+      "id1162",
+      "id1163"
+    ],
+    "e0166": [],
+    "e0167": [
+      "id1164",
+      "id1165",
+      "id1166"
+    ],
+    "e0168": [
+      "prefix_caching"
+    ],
+    "e0169": [
+      "id1167"
+    ],
+    "e0170": [
+      "id1168",
+      "id1169"
+    ],
+    "e0171": [
+      "id1170",
+      "id1171",
+      "id1172"
+    ],
+    "e0172": [
+      "id202"
+    ],
+    "e0173": [],
+    "e0174": [],
+    "e0175": [],
+    "e0176": [],
+    "e0177": [
+      "id1142"
+    ]
+  },
+  "ch08.en": {
+    "e0001": [
+      "book-content",
+      "chapter_8",
+      "sbo-rt-content"
+    ],
+    "e0002": [],
+    "e0003": [],
+    "e0004": [
+      "id1173",
+      "id1174"
+    ],
+    "e0005": [
+      "intro_eval_benchmark"
+    ],
+    "e0006": [
+      "id1175"
+    ],
+    "e0007": [
+      "jc8.3"
+    ],
+    "e0008": [],
+    "e0009": [
+      "id65"
+    ],
+    "e0010": [
+      "jc8.10",
+      "jc8.6",
+      "jc8.7",
+      "jc8.8",
+      "jc8.9"
+    ],
+    "e0011": [],
+    "e0012": [
+      "id1176",
+      "id1177"
+    ],
+    "e0013": [],
+    "e0014": [],
+    "e0015": [
+      "id1178",
+      "id1179",
+      "id1180"
+    ],
+    "e0016": [
+      "id1181",
+      "id1182",
+      "id1183",
+      "jc8.11"
+    ],
+    "e0017": [
+      "early_agent_evaluation"
+    ],
+    "e0018": [],
+    "e0019": [
+      "vulnerability_tester_eval"
+    ],
+    "e0020": [
+      "id1184",
+      "id1185",
+      "id1186",
+      "id1187",
+      "id1188",
+      "id1189"
+    ],
+    "e0021": [
+      "id66"
+    ],
+    "e0022": [
+      "id1190",
+      "id1191",
+      "jc8.12",
+      "jc8.13",
+      "jc8.14",
+      "jc8.15",
+      "jc8.16",
+      "jc8.17",
+      "jc8.18"
+    ],
+    "e0023": [
+      "id1192"
+    ],
+    "e0024": [
+      "id1193"
+    ],
+    "e0025": [
+      "id1194",
+      "id1195"
+    ],
+    "e0026": [],
+    "e0027": [
+      "stress_testing"
+    ],
+    "e0028": [
+      "id1196"
+    ],
+    "e0029": [
+      "example_eval_dashboard"
+    ],
+    "e0030": [
+      "id1197",
+      "id1198",
+      "jc8.eval"
+    ],
+    "e0031": [
+      "id1199"
+    ],
+    "e0032": [],
+    "e0033": [
+      "id1200"
+    ],
+    "e0034": [
+      "id1201",
+      "jc8.21"
+    ],
+    "e0035": [
+      "stress_test_table"
+    ],
+    "e0036": [
+      "id1202"
+    ],
+    "e0037": [
+      "id1203"
+    ],
+    "e0038": [],
+    "e0039": [
+      "id1204",
+      "id1205"
+    ],
+    "e0040": [
+      "TicketSchemas"
+    ],
+    "e0041": [
+      "co_foundational_evaluation_and_operational_observation_of_agentic_systems_CO1-1",
+      "co_foundational_evaluation_and_operational_observation_of_agentic_systems_CO1-2"
+    ],
+    "e0042": [
+      "callout_foundational_evaluation_and_operational_observation_of_agentic_systems_CO1-1",
+      "callout_foundational_evaluation_and_operational_observation_of_agentic_systems_CO1-2"
+    ],
+    "e0043": [
+      "id1206",
+      "jc8.22",
+      "jc8.23"
+    ],
+    "e0044": [
+      "stress_dimension_violation"
+    ],
+    "e0045": [
+      "co_foundational_evaluation_and_operational_observation_of_agentic_systems_CO2-1",
+      "co_foundational_evaluation_and_operational_observation_of_agentic_systems_CO2-2",
+      "co_foundational_evaluation_and_operational_observation_of_agentic_systems_CO2-3",
+      "co_foundational_evaluation_and_operational_observation_of_agentic_systems_CO2-4",
+      "co_foundational_evaluation_and_operational_observation_of_agentic_systems_CO2-5"
+    ],
+    "e0046": [
+      "callout_foundational_evaluation_and_operational_observation_of_agentic_systems_CO2-1",
+      "callout_foundational_evaluation_and_operational_observation_of_agentic_systems_CO2-2",
+      "callout_foundational_evaluation_and_operational_observation_of_agentic_systems_CO2-3",
+      "callout_foundational_evaluation_and_operational_observation_of_agentic_systems_CO2-4",
+      "callout_foundational_evaluation_and_operational_observation_of_agentic_systems_CO2-5",
+      "id1207"
+    ],
+    "e0047": [
+      "id1208",
+      "id1209",
+      "id1210",
+      "id1211",
+      "jc8.24",
+      "jc8.25"
+    ],
+    "e0048": [
+      "generate_one_func"
+    ],
+    "e0049": [
+      "co_foundational_evaluation_and_operational_observation_of_agentic_systems_CO3-1",
+      "co_foundational_evaluation_and_operational_observation_of_agentic_systems_CO3-2",
+      "co_foundational_evaluation_and_operational_observation_of_agentic_systems_CO3-3",
+      "co_foundational_evaluation_and_operational_observation_of_agentic_systems_CO3-4"
+    ],
+    "e0050": [
+      "callout_foundational_evaluation_and_operational_observation_of_agentic_systems_CO3-1",
+      "callout_foundational_evaluation_and_operational_observation_of_agentic_systems_CO3-2",
+      "callout_foundational_evaluation_and_operational_observation_of_agentic_systems_CO3-3",
+      "callout_foundational_evaluation_and_operational_observation_of_agentic_systems_CO3-4"
+    ],
+    "e0051": [
+      "id1212",
+      "id1213",
+      "id1214",
+      "id1215"
+    ],
+    "e0052": [
+      "run_eval_async"
+    ],
+    "e0053": [
+      "co_foundational_evaluation_and_operational_observation_of_agentic_systems_CO4-1",
+      "co_foundational_evaluation_and_operational_observation_of_agentic_systems_CO4-2",
+      "co_foundational_evaluation_and_operational_observation_of_agentic_systems_CO4-3",
+      "co_foundational_evaluation_and_operational_observation_of_agentic_systems_CO4-4",
+      "co_foundational_evaluation_and_operational_observation_of_agentic_systems_CO4-5",
+      "co_foundational_evaluation_and_operational_observation_of_agentic_systems_CO4-6",
+      "co_foundational_evaluation_and_operational_observation_of_agentic_systems_CO4-7"
+    ],
+    "e0054": [
+      "callout_foundational_evaluation_and_operational_observation_of_agentic_systems_CO4-1",
+      "callout_foundational_evaluation_and_operational_observation_of_agentic_systems_CO4-2",
+      "callout_foundational_evaluation_and_operational_observation_of_agentic_systems_CO4-3",
+      "callout_foundational_evaluation_and_operational_observation_of_agentic_systems_CO4-4",
+      "callout_foundational_evaluation_and_operational_observation_of_agentic_systems_CO4-5",
+      "callout_foundational_evaluation_and_operational_observation_of_agentic_systems_CO4-6",
+      "callout_foundational_evaluation_and_operational_observation_of_agentic_systems_CO4-7",
+      "id1216"
+    ],
+    "e0055": [
+      "id1217",
+      "id1218",
+      "id1219"
+    ],
+    "e0056": [
+      "trace_export"
+    ],
+    "e0057": [
+      "co_foundational_evaluation_and_operational_observation_of_agentic_systems_CO5-1"
+    ],
+    "e0058": [
+      "callout_foundational_evaluation_and_operational_observation_of_agentic_systems_CO5-1"
+    ],
+    "e0059": [],
+    "e0060": [
+      "id1220"
+    ],
+    "e0061": [],
+    "e0062": [],
+    "e0063": [
+      "id1221",
+      "id1222",
+      "id1223"
+    ],
+    "e0064": [
+      "stress_eval_loop"
+    ],
+    "e0065": [
+      "id1224",
+      "id1225",
+      "id1226",
+      "id1227",
+      "id1228"
+    ],
+    "e0066": [
+      "early_threat_testing"
+    ],
+    "e0067": [
+      "id1229",
+      "jc8.28",
+      "jc8.29",
+      "jc8.30",
+      "jc8.31",
+      "jc8.32",
+      "jc8.33",
+      "jc8.34",
+      "jc8.35",
+      "jc8.36"
+    ],
+    "e0068": [
+      "id1230"
+    ],
+    "e0069": [],
+    "e0070": [],
+    "e0071": [
+      "id1231",
+      "id1232",
+      "id1233",
+      "id1234",
+      "id1235",
+      "id1236",
+      "id1237",
+      "id1238",
+      "id1239",
+      "id1240",
+      "id1241",
+      "id1242",
+      "id1243",
+      "jc8.39"
+    ],
+    "e0072": [
+      "ASI_OWASP_overview"
+    ],
+    "e0073": [
+      "id1244",
+      "jc8.37",
+      "jc8.38"
+    ],
+    "e0074": [
+      "Rich_workaround"
+    ],
+    "e0075": [],
+    "e0076": [
+      "id1245",
+      "id1246",
+      "id1247"
+    ],
+    "e0077": [],
+    "e0078": [],
+    "e0079": [],
+    "e0080": [],
+    "e0081": [
+      "use_openrouter"
+    ],
+    "e0082": [],
+    "e0083": [],
+    "e0084": [
+      "tool_functions"
+    ],
+    "e0085": [],
+    "e0086": [],
+    "e0087": [
+      "system_prompt"
+    ],
+    "e0088": [],
+    "e0089": [
+      "id1248",
+      "jc8.40"
+    ],
+    "e0090": [
+      "model_callback"
+    ],
+    "e0091": [
+      "co_foundational_evaluation_and_operational_observation_of_agentic_systems_CO6-1"
+    ],
+    "e0092": [
+      "callout_foundational_evaluation_and_operational_observation_of_agentic_systems_CO6-1",
+      "id1249",
+      "id1250",
+      "id1251",
+      "id1252"
+    ],
+    "e0093": [
+      "id1253",
+      "id1254"
+    ],
+    "e0094": [],
+    "e0095": [],
+    "e0096": [],
+    "e0097": [],
+    "e0098": [
+      "ASI_02_threat_test"
+    ],
+    "e0099": [],
+    "e0100": [],
+    "e0101": [
+      "vulnerability_mitigation_results"
+    ],
+    "e0102": [
+      "attack_method_mitigation"
+    ],
+    "e0103": [
+      "id1255"
+    ],
+    "e0104": [
+      "id1256",
+      "id1257",
+      "id1258",
+      "id1259",
+      "id1260",
+      "id1261",
+      "id1262",
+      "id1263",
+      "id1264",
+      "id1265",
+      "id1266"
+    ],
+    "e0105": [
+      "id68"
+    ],
+    "e0106": [
+      "jc8.41",
+      "jc8.42",
+      "jc8.43",
+      "jc8.44",
+      "jc8.45"
+    ],
+    "e0107": [
+      "deployed_eval"
+    ],
+    "e0108": [
+      "id1267",
+      "id1268",
+      "id1269",
+      "id1270",
+      "jc8.46",
+      "jc8.49",
+      "jc8.50",
+      "jc8.exetrace"
+    ],
+    "e0109": [
+      "tracing_overview_table"
+    ],
+    "e0110": [],
+    "e0111": [
+      "id1271",
+      "id1272",
+      "id1273",
+      "id1274",
+      "id1275",
+      "id1276",
+      "id1277",
+      "id1278",
+      "id1279",
+      "id1280",
+      "id1281",
+      "id1282",
+      "id1283"
+    ],
+    "e0112": [
+      "id1284",
+      "id1285",
+      "id1286",
+      "id1287",
+      "id1288",
+      "id1289"
+    ],
+    "e0113": [
+      "id203"
+    ],
+    "e0114": [],
+    "e0115": [],
+    "e0116": [],
+    "e0117": [],
+    "e0118": []
+  },
+  "ch09.en": {
+    "e0001": [
+      "book-content",
+      "chapter_9",
+      "sbo-rt-content"
+    ],
+    "e0002": [],
+    "e0003": [
+      "id1290"
+    ],
+    "e0004": [
+      "id1291"
+    ],
+    "e0005": [
+      "id70"
+    ],
+    "e0006": [
+      "id1292",
+      "id1293",
+      "id1294",
+      "jc9.3",
+      "jc9.4",
+      "jc9.5",
+      "jc9.6",
+      "jc9.7"
+    ],
+    "e0007": [
+      "custom_benchmark_design_table"
+    ],
+    "e0008": [
+      "id1295",
+      "id1296",
+      "id1297"
+    ],
+    "e0009": [
+      "system_signals_table"
+    ],
+    "e0010": [
+      "id1298"
+    ],
+    "e0011": [
+      "id1299"
+    ],
+    "e0012": [
+      "id1300"
+    ],
+    "e0013": [
+      "id1301"
+    ],
+    "e0014": [
+      "id1302"
+    ],
+    "e0015": [
+      "user_signals_table"
+    ],
+    "e0016": [],
+    "e0017": [
+      "id1303",
+      "id1304"
+    ],
+    "e0018": [
+      "sequence_diagram_custom_benchmark"
+    ],
+    "e0019": [
+      "id1305",
+      "id1306",
+      "id1307"
+    ],
+    "e0020": [
+      "id1308",
+      "id1309"
+    ],
+    "e0021": [],
+    "e0022": [],
+    "e0023": [
+      "id1310"
+    ],
+    "e0024": [
+      "trace_fetch_setup"
+    ],
+    "e0025": [
+      "co_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO1-1",
+      "co_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO1-2",
+      "co_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO1-3",
+      "co_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO1-4",
+      "co_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO1-5",
+      "co_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO1-6"
+    ],
+    "e0026": [
+      "callout_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO1-1",
+      "callout_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO1-2",
+      "callout_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO1-3",
+      "callout_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO1-4",
+      "callout_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO1-5",
+      "callout_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO1-6"
+    ],
+    "e0027": [
+      "id1311",
+      "id1312",
+      "jc9.10"
+    ],
+    "e0028": [
+      "trace_payload_parser"
+    ],
+    "e0029": [],
+    "e0030": [],
+    "e0031": [
+      "trace_classification_helpers"
+    ],
+    "e0032": [],
+    "e0033": [],
+    "e0034": [
+      "matches_eval_filters"
+    ],
+    "e0035": [],
+    "e0036": [
+      "id1313"
+    ],
+    "e0037": [
+      "trace_metadata_helpers"
+    ],
+    "e0038": [
+      "co_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO2-1",
+      "co_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO2-2",
+      "co_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO2-3"
+    ],
+    "e0039": [
+      "callout_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO2-1",
+      "callout_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO2-2",
+      "callout_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO2-3"
+    ],
+    "e0040": [
+      "id1314"
+    ],
+    "e0041": [
+      "trace_fetch_function"
+    ],
+    "e0042": [
+      "co_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO3-1",
+      "co_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO3-2",
+      "co_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO3-3",
+      "co_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO3-4",
+      "co_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO3-5",
+      "co_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO3-6"
+    ],
+    "e0043": [
+      "callout_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO3-1",
+      "callout_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO3-2",
+      "callout_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO3-3",
+      "callout_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO3-4",
+      "callout_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO3-5",
+      "callout_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO3-6",
+      "id1315"
+    ],
+    "e0044": [
+      "id1316",
+      "id1317",
+      "id1318"
+    ],
+    "e0045": [
+      "trace_score_types_table"
+    ],
+    "e0046": [
+      "id1319",
+      "id1320",
+      "jc9.11",
+      "jc9.12",
+      "jc9.15"
+    ],
+    "e0047": [],
+    "e0048": [
+      "deterministic_check_example"
+    ],
+    "e0049": [
+      "co_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO4-1"
+    ],
+    "e0050": [
+      "callout_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO4-1"
+    ],
+    "e0051": [
+      "jc9.13",
+      "jc9.14"
+    ],
+    "e0052": [
+      "llm_check_example"
+    ],
+    "e0053": [
+      "co_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO5-1",
+      "co_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO5-2",
+      "co_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO5-3",
+      "co_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO5-4",
+      "co_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO5-5",
+      "co_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO5-6",
+      "co_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO5-7"
+    ],
+    "e0054": [
+      "callout_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO5-1",
+      "callout_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO5-2",
+      "callout_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO5-3",
+      "callout_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO5-4",
+      "callout_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO5-5",
+      "callout_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO5-6",
+      "callout_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO5-7",
+      "id1321",
+      "id1322"
+    ],
+    "e0055": [],
+    "e0056": [
+      "id1323",
+      "id1324"
+    ],
+    "e0057": [
+      "score_traces"
+    ],
+    "e0058": [],
+    "e0059": [
+      "id1325",
+      "id1326",
+      "id1327",
+      "id1328"
+    ],
+    "e0060": [
+      "id1329"
+    ],
+    "e0061": [
+      "id1330"
+    ],
+    "e0062": [],
+    "e0063": [
+      "id1331",
+      "id1332-marker"
+    ],
+    "e0064": [
+      "jc9.16"
+    ],
+    "e0065": [
+      "load_benchmark_cases"
+    ],
+    "e0066": [],
+    "e0067": [
+      "id1333"
+    ],
+    "e0068": [
+      "run_candidate_case"
+    ],
+    "e0069": [
+      "co_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO6-1",
+      "co_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO6-2",
+      "co_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO6-3",
+      "co_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO6-4",
+      "co_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO6-5"
+    ],
+    "e0070": [
+      "callout_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO6-1",
+      "callout_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO6-2",
+      "callout_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO6-3",
+      "callout_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO6-4",
+      "callout_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO6-5"
+    ],
+    "e0071": [
+      "id1334"
+    ],
+    "e0072": [
+      "evaluate_candidate_model"
+    ],
+    "e0073": [
+      "co_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO7-1",
+      "co_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO7-2",
+      "co_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO7-3",
+      "co_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO7-4",
+      "co_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO7-5",
+      "co_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO7-6",
+      "co_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO7-7",
+      "co_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO7-8"
+    ],
+    "e0074": [
+      "callout_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO7-1",
+      "callout_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO7-2",
+      "callout_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO7-3",
+      "callout_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO7-4",
+      "callout_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO7-5",
+      "callout_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO7-6",
+      "callout_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO7-7",
+      "callout_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO7-8"
+    ],
+    "e0075": [
+      "id1335"
+    ],
+    "e0076": [
+      "compare_candidate_models"
+    ],
+    "e0077": [
+      "co_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO8-1",
+      "co_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO8-2"
+    ],
+    "e0078": [
+      "callout_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO8-1",
+      "callout_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO8-2"
+    ],
+    "e0079": [
+      "id1336"
+    ],
+    "e0080": [],
+    "e0081": [
+      "id1337"
+    ],
+    "e0082": [
+      "id1338",
+      "id1339",
+      "id1340",
+      "id1341",
+      "id1342",
+      "id1343"
+    ],
+    "e0083": [
+      "id71"
+    ],
+    "e0084": [
+      "id1344-marker",
+      "id1345",
+      "jc9.17",
+      "jc9.18",
+      "jc9.19",
+      "jc9.20",
+      "jc9.21",
+      "jc9.23",
+      "jc9.24"
+    ],
+    "e0085": [
+      "id1346",
+      "id1347"
+    ],
+    "e0086": [],
+    "e0087": [],
+    "e0088": [
+      "swe_smith_lifecycle"
+    ],
+    "e0089": [],
+    "e0090": [],
+    "e0091": [],
+    "e0092": [
+      "id1348"
+    ],
+    "e0093": [
+      "swesmith_Docker_image"
+    ],
+    "e0094": [],
+    "e0095": [],
+    "e0096": [
+      "swe_smith_generate"
+    ],
+    "e0097": [],
+    "e0098": [
+      "id1349",
+      "id1350",
+      "id1351"
+    ],
+    "e0099": [
+      "coding_bug_generation_comparison"
+    ],
+    "e0100": [],
+    "e0101": [
+      "swe_smith_validate"
+    ],
+    "e0102": [
+      "co_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO9-1",
+      "co_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO9-2",
+      "co_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO9-3"
+    ],
+    "e0103": [
+      "callout_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO9-1",
+      "callout_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO9-2",
+      "callout_customized_and_advanced_evaluation___span_class__keep_together__of_agentic_systems__span__CO9-3"
+    ],
+    "e0104": [],
+    "e0105": [
+      "swe_smith_eval"
+    ],
+    "e0106": [],
+    "e0107": [
+      "id1352",
+      "id1353",
+      "id1354"
+    ],
+    "e0108": [
+      "swe_smith_subset"
+    ],
+    "e0109": [],
+    "e0110": [
+      "id1355",
+      "id1356",
+      "id1357",
+      "id1358",
+      "id1359",
+      "id1360",
+      "id1361",
+      "id1362"
+    ],
+    "e0111": [
+      "id72"
+    ],
+    "e0112": [
+      "id1363",
+      "id1364",
+      "jc9.27",
+      "jc9.28",
+      "jc9.29",
+      "jc9.30",
+      "jc9.31"
+    ],
+    "e0113": [],
+    "e0114": [
+      "id1365"
+    ],
+    "e0115": [],
+    "e0116": [],
+    "e0117": [
+      "id1366"
+    ],
+    "e0118": [
+      "id1367",
+      "id1368"
+    ],
+    "e0119": [],
+    "e0120": [],
+    "e0121": [
+      "id1369-marker",
+      "jc9.32"
+    ],
+    "e0122": [
+      "id1370",
+      "jc9.33"
+    ],
+    "e0123": [
+      "configure_OpenRouter"
+    ],
+    "e0124": [],
+    "e0125": [],
+    "e0126": [
+      "run_AgentVista_subset"
+    ],
+    "e0127": [],
+    "e0128": [
+      "id1371",
+      "id1372",
+      "id1373"
+    ],
+    "e0129": [
+      "id1374",
+      "id1375",
+      "id1376",
+      "id1377",
+      "id1378"
+    ],
+    "e0130": [
+      "id204"
+    ],
+    "e0131": [],
+    "e0132": [],
+    "e0133": [],
+    "e0134": [],
+    "e0135": [
+      "id1332"
+    ],
+    "e0136": [
+      "id1344"
+    ],
+    "e0137": [
+      "id1369"
+    ]
+  },
+  "ch10.en": {
+    "e0001": [
+      "book-content",
+      "chapter_10",
+      "sbo-rt-content"
+    ],
+    "e0002": [],
+    "e0003": [
+      "id1379",
+      "id1380",
+      "jc10.1",
+      "jc10.2",
+      "jc10.3"
+    ],
+    "e0004": [],
+    "e0005": [],
+    "e0006": [],
+    "e0007": [],
+    "e0008": [
+      "id1381-marker",
+      "id1382",
+      "id1383"
+    ],
+    "e0009": [],
+    "e0010": [],
+    "e0011": [
+      "id1384",
+      "id1385",
+      "id1386",
+      "id1387",
+      "id1388",
+      "id1389",
+      "jc10.4"
+    ],
+    "e0012": [
+      "memory_types_overview"
+    ],
+    "e0013": [
+      "id1390",
+      "id1391"
+    ],
+    "e0014": [],
+    "e0015": [],
+    "e0016": [
+      "id1392",
+      "id1393",
+      "id1394"
+    ],
+    "e0017": [
+      "id74"
+    ],
+    "e0018": [
+      "jc10.5",
+      "jc10.6",
+      "jc10.7",
+      "jc10.8",
+      "jc10.9"
+    ],
+    "e0019": [],
+    "e0020": [],
+    "e0021": [],
+    "e0022": [
+      "id1395",
+      "id1396"
+    ],
+    "e0023": [
+      "checkpointer_and_store"
+    ],
+    "e0024": [
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO1-1",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO1-2",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO1-3",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO1-4"
+    ],
+    "e0025": [
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO1-1",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO1-2",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO1-3",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO1-4"
+    ],
+    "e0026": [
+      "id1397"
+    ],
+    "e0027": [
+      "Checkpointer_production"
+    ],
+    "e0028": [],
+    "e0029": [
+      "id1398",
+      "id1399",
+      "jc10.11"
+    ],
+    "e0030": [
+      "short_term_checkpoint_demo"
+    ],
+    "e0031": [
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO2-1",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO2-2",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO2-3",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO2-4"
+    ],
+    "e0032": [
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO2-1",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO2-2",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO2-3",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO2-4"
+    ],
+    "e0033": [
+      "jc10.12"
+    ],
+    "e0034": [
+      "time_travel_illu"
+    ],
+    "e0035": [
+      "id1400",
+      "jc10.13"
+    ],
+    "e0036": [
+      "time_travel_demo"
+    ],
+    "e0037": [
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO3-1",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO3-2",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO3-3",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO3-4",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO3-5"
+    ],
+    "e0038": [
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO3-1",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO3-2",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO3-3",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO3-4",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO3-5"
+    ],
+    "e0039": [
+      "id1401"
+    ],
+    "e0040": [],
+    "e0041": [
+      "id1402",
+      "id1403"
+    ],
+    "e0042": [
+      "id1404"
+    ],
+    "e0043": [],
+    "e0044": [],
+    "e0045": [
+      "id1405",
+      "id1406",
+      "id1407",
+      "id1408",
+      "id1409",
+      "id1410",
+      "id1411",
+      "id1412",
+      "jc10.14"
+    ],
+    "e0046": [
+      "id75"
+    ],
+    "e0047": [
+      "jc10.15",
+      "jc10.16",
+      "jc10.17",
+      "jc10.18"
+    ],
+    "e0048": [
+      "short_long_memory"
+    ],
+    "e0049": [
+      "id1413",
+      "id1414",
+      "id1415"
+    ],
+    "e0050": [
+      "memory_types_compare"
+    ],
+    "e0051": [
+      "id1416",
+      "id1417"
+    ],
+    "e0052": [
+      "memory_types_table"
+    ],
+    "e0053": [],
+    "e0054": [
+      "id1418"
+    ],
+    "e0055": [
+      "memory_namespaces"
+    ],
+    "e0056": [
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO4-1",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO4-2",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO4-3",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO4-4"
+    ],
+    "e0057": [
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO4-1",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO4-2",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO4-3",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO4-4"
+    ],
+    "e0058": [],
+    "e0059": [
+      "id1419"
+    ],
+    "e0060": [],
+    "e0061": [],
+    "e0062": [
+      "jc10.22",
+      "jc10.23"
+    ],
+    "e0063": [
+      "memory_service_layer"
+    ],
+    "e0064": [
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO5-1",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO5-2",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO5-3",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO5-4",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO5-5"
+    ],
+    "e0065": [
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO5-1",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO5-2",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO5-3",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO5-4",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO5-5"
+    ],
+    "e0066": [
+      "id1420"
+    ],
+    "e0067": [
+      "id1421"
+    ],
+    "e0068": [],
+    "e0069": [],
+    "e0070": [
+      "id1422",
+      "id1423",
+      "id1424",
+      "id1425",
+      "id1426",
+      "id1427"
+    ],
+    "e0071": [
+      "id76"
+    ],
+    "e0072": [
+      "id1428",
+      "id1429",
+      "id1430",
+      "id1431",
+      "id1432",
+      "id1433"
+    ],
+    "e0073": [
+      "episodic_memory_ops"
+    ],
+    "e0074": [
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO6-1",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO6-2",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO6-3",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO6-4"
+    ],
+    "e0075": [
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO6-1",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO6-2",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO6-3",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO6-4"
+    ],
+    "e0076": [],
+    "e0077": [
+      "id77"
+    ],
+    "e0078": [
+      "id1434",
+      "id1435",
+      "id1436",
+      "id1437",
+      "id1438"
+    ],
+    "e0079": [
+      "semantic_memory_ops"
+    ],
+    "e0080": [
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO7-1",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO7-2",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO7-3",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO7-4",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO7-5"
+    ],
+    "e0081": [
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO7-1",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO7-2",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO7-3",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO7-4",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO7-5"
+    ],
+    "e0082": [
+      "id1439"
+    ],
+    "e0083": [
+      "id78"
+    ],
+    "e0084": [
+      "id1440",
+      "jc10.34",
+      "jc10.35",
+      "jc10.36",
+      "jc10.37",
+      "jc10.38"
+    ],
+    "e0085": [],
+    "e0086": [
+      "procedural_memory_ops"
+    ],
+    "e0087": [
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO8-1",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO8-2",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO8-3",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO8-4",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO8-5"
+    ],
+    "e0088": [
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO8-1",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO8-2",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO8-3",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO8-4",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO8-5"
+    ],
+    "e0089": [
+      "jc10.39",
+      "jc10.40"
+    ],
+    "e0090": [
+      "memory_runbook_demo"
+    ],
+    "e0091": [
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO9-1",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO9-10",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO9-2",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO9-3",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO9-4",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO9-5",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO9-6",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO9-7",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO9-8",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO9-9"
+    ],
+    "e0092": [
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO9-1",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO9-10",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO9-2",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO9-3",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO9-4",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO9-5",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO9-6",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO9-7",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO9-8",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO9-9"
+    ],
+    "e0093": [
+      "id1441",
+      "id1442"
+    ],
+    "e0094": [
+      "id1443"
+    ],
+    "e0095": [
+      "id1444",
+      "id1445",
+      "id1446",
+      "id1447"
+    ],
+    "e0096": [
+      "EncryptedSerializer_example"
+    ],
+    "e0097": [
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO10-1",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO10-2",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO10-3",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO10-4",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO10-5",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO10-6"
+    ],
+    "e0098": [
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO10-1",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO10-2",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO10-3",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO10-4",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO10-5",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO10-6"
+    ],
+    "e0099": [
+      "id1448",
+      "id1449",
+      "id1450",
+      "id1451",
+      "id1452"
+    ],
+    "e0100": [
+      "Memory_hygiene"
+    ],
+    "e0101": [
+      "id1453",
+      "id1454",
+      "id1455",
+      "id1456",
+      "id1457",
+      "id1458",
+      "id1459",
+      "jc10.44",
+      "jc10.45",
+      "jc10.46"
+    ],
+    "e0102": [
+      "memory_retention_policies"
+    ],
+    "e0103": [
+      "retention_policy"
+    ],
+    "e0104": [
+      "jc10.47"
+    ],
+    "e0105": [
+      "thread_summarization_example"
+    ],
+    "e0106": [
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO11-1",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO11-2",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO11-3",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO11-4",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO11-5",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO11-6",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO11-7"
+    ],
+    "e0107": [
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO11-1",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO11-2",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO11-3",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO11-4",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO11-5",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO11-6",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO11-7",
+      "id1460",
+      "id1461"
+    ],
+    "e0108": [
+      "id1462"
+    ],
+    "e0109": [],
+    "e0110": [],
+    "e0111": [
+      "jc10.48",
+      "jc10.49"
+    ],
+    "e0112": [
+      "semantic_compaction_example"
+    ],
+    "e0113": [
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO12-1",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO12-2",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO12-3",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO12-4",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO12-5",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO12-6"
+    ],
+    "e0114": [
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO12-1",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO12-2",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO12-3",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO12-4",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO12-5",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO12-6",
+      "id1463",
+      "id1464"
+    ],
+    "e0115": [
+      "id1465"
+    ],
+    "e0116": [
+      "validate_memory_text_example"
+    ],
+    "e0117": [
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO13-1",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO13-2",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO13-3",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO13-4"
+    ],
+    "e0118": [
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO13-1",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO13-2",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO13-3",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO13-4"
+    ],
+    "e0119": [
+      "id1466",
+      "jc10.50"
+    ],
+    "e0120": [
+      "apply_updates_example"
+    ],
+    "e0121": [
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO14-1",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO14-2",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO14-3",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO14-4",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO14-5",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO14-6",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO14-7",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO14-8",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO14-9"
+    ],
+    "e0122": [
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO14-1",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO14-2",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO14-3",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO14-4",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO14-5",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO14-6",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO14-7",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO14-8",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO14-9"
+    ],
+    "e0123": [
+      "id1467"
+    ],
+    "e0124": [],
+    "e0125": [],
+    "e0126": [
+      "id1468"
+    ],
+    "e0127": [
+      "id1469",
+      "id1470",
+      "id1471",
+      "id1472"
+    ],
+    "e0128": [
+      "id1473"
+    ],
+    "e0129": [],
+    "e0130": [
+      "memory_tradeoof"
+    ],
+    "e0131": [
+      "id1474",
+      "id1475",
+      "id1476",
+      "id1477"
+    ],
+    "e0132": [
+      "id1478"
+    ],
+    "e0133": [
+      "deterministic_reconcile_example"
+    ],
+    "e0134": [
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO15-1",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO15-2",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO15-3",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO15-4",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO15-5"
+    ],
+    "e0135": [
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO15-1",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO15-2",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO15-3",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO15-4",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO15-5"
+    ],
+    "e0136": [
+      "id1479",
+      "id1480",
+      "id1481",
+      "id1482"
+    ],
+    "e0137": [
+      "id80"
+    ],
+    "e0138": [
+      "jc10.54",
+      "jc10.55",
+      "jc10.56",
+      "jc10.57"
+    ],
+    "e0139": [
+      "shared_vs_local_memory"
+    ],
+    "e0140": [
+      "hybrid_memory"
+    ],
+    "e0141": [],
+    "e0142": [
+      "id1483",
+      "id1484",
+      "id1485",
+      "id1486",
+      "id1487",
+      "id1488",
+      "id1489",
+      "id1490",
+      "id1491",
+      "id1492",
+      "jc10.60"
+    ],
+    "e0143": [
+      "id1493"
+    ],
+    "e0144": [],
+    "e0145": [],
+    "e0146": [
+      "id1494"
+    ],
+    "e0147": [
+      "memory_scope_table"
+    ],
+    "e0148": [
+      "jc10.59"
+    ],
+    "e0149": [
+      "id1495"
+    ],
+    "e0150": [
+      "id1496",
+      "jc10.62"
+    ],
+    "e0151": [
+      "id1497"
+    ],
+    "e0152": [
+      "ParentState"
+    ],
+    "e0153": [
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO16-1",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO16-2",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO16-3",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO16-4",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO16-5",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO16-6",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO16-7",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO16-8"
+    ],
+    "e0154": [
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO16-1",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO16-2",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO16-3",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO16-4",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO16-5",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO16-6",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO16-7",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO16-8"
+    ],
+    "e0155": [
+      "id1498"
+    ],
+    "e0156": [],
+    "e0157": [],
+    "e0158": [
+      "jc10.61",
+      "jc10.63"
+    ],
+    "e0159": [
+      "WorkerState"
+    ],
+    "e0160": [
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO17-1",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO17-2",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO17-3",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO17-4",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO17-5",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO17-6",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO17-7"
+    ],
+    "e0161": [
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO17-1",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO17-2",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO17-3",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO17-4",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO17-5",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO17-6",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO17-7",
+      "id1499",
+      "id1500"
+    ],
+    "e0162": [
+      "jc10.64",
+      "jc10.65",
+      "jc10.66"
+    ],
+    "e0163": [
+      "build_worker"
+    ],
+    "e0164": [
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO18-1",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO18-2",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO18-3",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO18-4",
+      "co_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO18-5"
+    ],
+    "e0165": [
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO18-1",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO18-2",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO18-3",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO18-4",
+      "callout_agent_memory__how_persistence_turns_agents_into_evolving_systems_CO18-5"
+    ],
+    "e0166": [
+      "id1501",
+      "id1502"
+    ],
+    "e0167": [],
+    "e0168": [],
+    "e0169": [
+      "code_output_comparison"
+    ],
+    "e0170": [
+      "id1503",
+      "id1504",
+      "id1505",
+      "id1506",
+      "id1507",
+      "id1508",
+      "id1509",
+      "id1510"
+    ],
+    "e0171": [
+      "id205"
+    ],
+    "e0172": [],
+    "e0173": [],
+    "e0174": [],
+    "e0175": [],
+    "e0176": [],
+    "e0177": [
+      "id1381"
+    ]
+  },
+  "ch11.en": {
+    "e0001": [
+      "book-content",
+      "chapter_11",
+      "sbo-rt-content"
+    ],
+    "e0002": [
+      "jc11.1"
+    ],
+    "e0003": [],
+    "e0004": [
+      "id1511"
+    ],
+    "e0005": [],
+    "e0006": [],
+    "e0007": [],
+    "e0008": [
+      "id1512"
+    ],
+    "e0009": [
+      "id82"
+    ],
+    "e0010": [
+      "id1513"
+    ],
+    "e0011": [
+      "id83"
+    ],
+    "e0012": [
+      "id1514",
+      "jc11.3",
+      "jc11.4",
+      "jc11.5",
+      "jc11.6",
+      "jc11.7"
+    ],
+    "e0013": [
+      "id1515"
+    ],
+    "e0014": [],
+    "e0015": [],
+    "e0016": [],
+    "e0017": [
+      "id1516",
+      "id1517"
+    ],
+    "e0018": [
+      "id1518"
+    ],
+    "e0019": [],
+    "e0020": [],
+    "e0021": [
+      "id1519",
+      "id1520"
+    ],
+    "e0022": [
+      "id1521"
+    ],
+    "e0023": [
+      "id1522"
+    ],
+    "e0024": [
+      "id1523",
+      "id1524",
+      "id1525"
+    ],
+    "e0025": [
+      "deployment_tiers_comparison"
+    ],
+    "e0026": [],
+    "e0027": [],
+    "e0028": [],
+    "e0029": [
+      "id1526",
+      "id1527",
+      "id1528",
+      "id1529"
+    ],
+    "e0030": [
+      "id1530",
+      "id1531",
+      "id1532"
+    ],
+    "e0031": [
+      "id1533",
+      "id1534",
+      "id1535",
+      "id1536"
+    ],
+    "e0032": [
+      "id1537"
+    ],
+    "e0033": [],
+    "e0034": [],
+    "e0035": [
+      "id1538"
+    ],
+    "e0036": [
+      "id1539",
+      "id1540",
+      "id1541",
+      "id1542"
+    ],
+    "e0037": [
+      "flashAttn"
+    ],
+    "e0038": [
+      "id1543-marker",
+      "jc11.12",
+      "jc11.13",
+      "jc11.14",
+      "jc11.15",
+      "jc11.16",
+      "jc11.17",
+      "jc11.18",
+      "jc11.19"
+    ],
+    "e0039": [
+      "id1544",
+      "id1545",
+      "jc11.11"
+    ],
+    "e0040": [
+      "naiveAttn"
+    ],
+    "e0041": [
+      "FlashAttention"
+    ],
+    "e0042": [
+      "id1546-marker",
+      "id1547-marker",
+      "id1548-marker"
+    ],
+    "e0043": [],
+    "e0044": [
+      "id1549",
+      "id1550"
+    ],
+    "e0045": [
+      "id1551"
+    ],
+    "e0046": [
+      "id1552",
+      "id1553"
+    ],
+    "e0047": [
+      "id1554"
+    ],
+    "e0048": [
+      "id1555"
+    ],
+    "e0049": [],
+    "e0050": [],
+    "e0051": [
+      "FlashAttention_comparison"
+    ],
+    "e0052": [
+      "id1556",
+      "id1557",
+      "id1558",
+      "id1559",
+      "id1560",
+      "id1561",
+      "id1562",
+      "id1563",
+      "id1564"
+    ],
+    "e0053": [
+      "id85"
+    ],
+    "e0054": [
+      "jc11.23",
+      "jc11.24",
+      "jc11.25",
+      "jc11.26",
+      "jc11.27",
+      "jc11.28"
+    ],
+    "e0055": [
+      "id1565"
+    ],
+    "e0056": [],
+    "e0057": [
+      "token_multiplier_topology"
+    ],
+    "e0058": [
+      "id1566",
+      "id1567",
+      "jc11.29",
+      "jc11.30"
+    ],
+    "e0059": [
+      "agentic_call_multipliers"
+    ],
+    "e0060": [],
+    "e0061": [
+      "id1568"
+    ],
+    "e0062": [],
+    "e0063": [
+      "id1569",
+      "id1570"
+    ],
+    "e0064": [
+      "montly_cost_breakeven"
+    ],
+    "e0065": [],
+    "e0066": [
+      "id1571"
+    ],
+    "e0067": [
+      "id1572",
+      "id1573",
+      "id1574",
+      "id1575",
+      "id1576",
+      "id1577"
+    ],
+    "e0068": [
+      "memoizing_agentic_states"
+    ],
+    "e0069": [
+      "id1578",
+      "jc11.32",
+      "jc11.33",
+      "jc11.34",
+      "jc11.35"
+    ],
+    "e0070": [
+      "memoized_planner"
+    ],
+    "e0071": [],
+    "e0072": [
+      "id1579-marker",
+      "id1580",
+      "id1581-marker",
+      "id1582"
+    ],
+    "e0073": [],
+    "e0074": [],
+    "e0075": [],
+    "e0076": [
+      "id1583",
+      "id1584"
+    ],
+    "e0077": [],
+    "e0078": [],
+    "e0079": [],
+    "e0080": [],
+    "e0081": [],
+    "e0082": [
+      "id1585"
+    ],
+    "e0083": [],
+    "e0084": [
+      "id1586",
+      "id1587"
+    ],
+    "e0085": [],
+    "e0086": [],
+    "e0087": [],
+    "e0088": [],
+    "e0089": [
+      "jc11.36",
+      "jc11.37",
+      "jc11.38"
+    ],
+    "e0090": [
+      "FactStore"
+    ],
+    "e0091": [
+      "co_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO1-1",
+      "co_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO1-2",
+      "co_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO1-3",
+      "co_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO1-4",
+      "co_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO1-5",
+      "co_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO1-6",
+      "co_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO1-7",
+      "co_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO1-8",
+      "co_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO1-9"
+    ],
+    "e0092": [
+      "callout_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO1-1",
+      "callout_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO1-2",
+      "callout_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO1-3",
+      "callout_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO1-4",
+      "callout_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO1-5",
+      "callout_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO1-6",
+      "callout_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO1-7",
+      "callout_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO1-8",
+      "callout_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO1-9",
+      "id1588",
+      "id1589"
+    ],
+    "e0093": [
+      "id1590",
+      "id1591"
+    ],
+    "e0094": [
+      "WorldView"
+    ],
+    "e0095": [
+      "co_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO2-1",
+      "co_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO2-10",
+      "co_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO2-11",
+      "co_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO2-12",
+      "co_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO2-13",
+      "co_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO2-2",
+      "co_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO2-3",
+      "co_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO2-4",
+      "co_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO2-5",
+      "co_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO2-6",
+      "co_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO2-7",
+      "co_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO2-8",
+      "co_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO2-9"
+    ],
+    "e0096": [
+      "callout_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO2-1",
+      "callout_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO2-10",
+      "callout_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO2-11",
+      "callout_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO2-12",
+      "callout_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO2-13",
+      "callout_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO2-2",
+      "callout_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO2-3",
+      "callout_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO2-4",
+      "callout_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO2-5",
+      "callout_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO2-6",
+      "callout_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO2-7",
+      "callout_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO2-8",
+      "callout_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO2-9",
+      "id1592"
+    ],
+    "e0097": [
+      "id1593",
+      "id1594"
+    ],
+    "e0098": [
+      "id1595",
+      "jc11.40"
+    ],
+    "e0099": [
+      "PlannerContext"
+    ],
+    "e0100": [
+      "co_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO3-1",
+      "co_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO3-2",
+      "co_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO3-3",
+      "co_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO3-4",
+      "co_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO3-5",
+      "co_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO3-6",
+      "co_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO3-7",
+      "co_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO3-8"
+    ],
+    "e0101": [
+      "callout_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO3-1",
+      "callout_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO3-2",
+      "callout_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO3-3",
+      "callout_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO3-4",
+      "callout_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO3-5",
+      "callout_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO3-6",
+      "callout_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO3-7",
+      "callout_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO3-8"
+    ],
+    "e0102": [
+      "id1596",
+      "id1597",
+      "id1598",
+      "id1599"
+    ],
+    "e0103": [],
+    "e0104": [
+      "TieredCacheEntry"
+    ],
+    "e0105": [
+      "co_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO4-1",
+      "co_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO4-2"
+    ],
+    "e0106": [
+      "callout_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO4-1",
+      "callout_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO4-2"
+    ],
+    "e0107": [
+      "id1600"
+    ],
+    "e0108": [
+      "TieredCacheKeys"
+    ],
+    "e0109": [
+      "co_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO5-1",
+      "co_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO5-2",
+      "co_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO5-3",
+      "co_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO5-4"
+    ],
+    "e0110": [
+      "callout_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO5-1",
+      "callout_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO5-2",
+      "callout_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO5-3",
+      "callout_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO5-4"
+    ],
+    "e0111": [
+      "id1601",
+      "id1602"
+    ],
+    "e0112": [
+      "id1603"
+    ],
+    "e0113": [],
+    "e0114": [],
+    "e0115": [
+      "jc11.42",
+      "jc11.43"
+    ],
+    "e0116": [
+      "TieredCacheLookup"
+    ],
+    "e0117": [
+      "co_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO6-1",
+      "co_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO6-2",
+      "co_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO6-3",
+      "co_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO6-4",
+      "co_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO6-5",
+      "co_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO6-6",
+      "co_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO6-7"
+    ],
+    "e0118": [
+      "callout_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO6-1",
+      "callout_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO6-2",
+      "callout_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO6-3",
+      "callout_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO6-4",
+      "callout_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO6-5",
+      "callout_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO6-6",
+      "callout_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO6-7",
+      "id1604",
+      "id1605"
+    ],
+    "e0119": [
+      "id1606"
+    ],
+    "e0120": [
+      "TieredCacheStore"
+    ],
+    "e0121": [
+      "co_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO7-1",
+      "co_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO7-2",
+      "co_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO7-3",
+      "co_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO7-4"
+    ],
+    "e0122": [
+      "callout_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO7-1",
+      "callout_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO7-2",
+      "callout_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO7-3",
+      "callout_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO7-4"
+    ],
+    "e0123": [
+      "id1607"
+    ],
+    "e0124": [
+      "id1608",
+      "id1609"
+    ],
+    "e0125": [],
+    "e0126": [],
+    "e0127": [],
+    "e0128": [
+      "SwarmPlannerInit"
+    ],
+    "e0129": [
+      "co_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO8-1",
+      "co_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO8-2",
+      "co_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO8-3"
+    ],
+    "e0130": [
+      "callout_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO8-1",
+      "callout_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO8-2",
+      "callout_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO8-3"
+    ],
+    "e0131": [
+      "id1610",
+      "jc11.44"
+    ],
+    "e0132": [
+      "SwarmPlannerLLMCall"
+    ],
+    "e0133": [
+      "co_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO9-1",
+      "co_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO9-2",
+      "co_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO9-3",
+      "co_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO9-4",
+      "co_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO9-5"
+    ],
+    "e0134": [
+      "callout_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO9-1",
+      "callout_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO9-2",
+      "callout_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO9-3",
+      "callout_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO9-4",
+      "callout_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO9-5",
+      "id1611"
+    ],
+    "e0135": [
+      "jc11.46",
+      "jc11.47"
+    ],
+    "e0136": [
+      "SwarmPlannerDecision"
+    ],
+    "e0137": [
+      "co_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO10-1",
+      "co_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO10-2",
+      "co_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO10-3",
+      "co_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO10-4",
+      "co_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO10-5",
+      "co_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO10-6"
+    ],
+    "e0138": [
+      "callout_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO10-1",
+      "callout_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO10-2",
+      "callout_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO10-3",
+      "callout_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO10-4",
+      "callout_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO10-5",
+      "callout_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO10-6",
+      "id1612",
+      "id1613"
+    ],
+    "e0139": [
+      "id1614"
+    ],
+    "e0140": [],
+    "e0141": [],
+    "e0142": [
+      "jc11.48",
+      "jc11.49",
+      "jc11.50"
+    ],
+    "e0143": [
+      "SwarmPlannerSynthesis"
+    ],
+    "e0144": [
+      "co_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO11-1",
+      "co_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO11-2",
+      "co_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO11-3"
+    ],
+    "e0145": [
+      "callout_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO11-1",
+      "callout_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO11-2",
+      "callout_from_compute_to_cost____span_class__keep_together__designing_efficient_agentic_systems__span__CO11-3",
+      "id1615",
+      "id1616",
+      "id1617"
+    ],
+    "e0146": [
+      "id1618"
+    ],
+    "e0147": [
+      "calls_avoided_memoizing_swarm"
+    ],
+    "e0148": [
+      "id1619",
+      "id1620"
+    ],
+    "e0149": [
+      "id1621"
+    ],
+    "e0150": [],
+    "e0151": [],
+    "e0152": [
+      "id1622"
+    ],
+    "e0153": [
+      "id1623",
+      "id1624",
+      "id1625"
+    ],
+    "e0154": [
+      "id206"
+    ],
+    "e0155": [],
+    "e0156": [],
+    "e0157": [],
+    "e0158": [],
+    "e0159": [],
+    "e0160": [
+      "id1543"
+    ],
+    "e0161": [
+      "id1546"
+    ],
+    "e0162": [
+      "id1547"
+    ],
+    "e0163": [
+      "id1548"
+    ],
+    "e0164": [
+      "id1579"
+    ],
+    "e0165": [
+      "id1581"
+    ]
+  },
+  "ch12.en": {
+    "e0001": [
+      "book-content",
+      "chapter_12",
+      "sbo-rt-content"
+    ],
+    "e0002": [
+      "id1626",
+      "id1627",
+      "id1628",
+      "jc12.1",
+      "jc12.2"
+    ],
+    "e0003": [
+      "id1629"
+    ],
+    "e0004": [],
+    "e0005": [
+      "id1630"
+    ],
+    "e0006": [
+      "id88"
+    ],
+    "e0007": [
+      "id1631",
+      "jc12.3",
+      "jc12.7"
+    ],
+    "e0008": [
+      "id1632"
+    ],
+    "e0009": [
+      "id1633",
+      "id1634",
+      "id1635"
+    ],
+    "e0010": [
+      "id1636",
+      "id1637",
+      "id1638"
+    ],
+    "e0011": [],
+    "e0012": [
+      "id1639"
+    ],
+    "e0013": [
+      "id1640",
+      "jc12.8",
+      "jc12.lmem"
+    ],
+    "e0014": [
+      "layered_threat_model_illu"
+    ],
+    "e0015": [
+      "id1641",
+      "id1642",
+      "id1643",
+      "id1644",
+      "id1645",
+      "id1646",
+      "id1647",
+      "id1648",
+      "id1649",
+      "id1650",
+      "id1651"
+    ],
+    "e0016": [
+      "layered_agent_threat_model_overview"
+    ],
+    "e0017": [
+      "id1652",
+      "id1653",
+      "id1654"
+    ],
+    "e0018": [
+      "OWASP_threat_COMPASS"
+    ],
+    "e0019": [
+      "id1655"
+    ],
+    "e0020": [],
+    "e0021": [],
+    "e0022": [],
+    "e0023": [
+      "id1656",
+      "id1657"
+    ],
+    "e0024": [],
+    "e0025": [],
+    "e0026": [
+      "jc12.10",
+      "jc12.11"
+    ],
+    "e0027": [
+      "CIA_mapping"
+    ],
+    "e0028": [
+      "id1658"
+    ],
+    "e0029": [
+      "cia_agent_mapping"
+    ],
+    "e0030": [
+      "id1659",
+      "id1660"
+    ],
+    "e0031": [
+      "id1661",
+      "id1662"
+    ],
+    "e0032": [
+      "understanding_agent_threat"
+    ],
+    "e0033": [
+      "jc12.17",
+      "jc12.18",
+      "jc12.19"
+    ],
+    "e0034": [
+      "id1663",
+      "id1664",
+      "id1665",
+      "id1666",
+      "id1667",
+      "id1668",
+      "id1669",
+      "id1670",
+      "id1671",
+      "id1672",
+      "id1673",
+      "id1674",
+      "id1675",
+      "id1676",
+      "id1677",
+      "id1678",
+      "id1679",
+      "id1680",
+      "id1681"
+    ],
+    "e0035": [
+      "id1682"
+    ],
+    "e0036": [
+      "risk_examples"
+    ],
+    "e0037": [],
+    "e0038": [
+      "agent_threat_landscape_illu"
+    ],
+    "e0039": [
+      "id1683",
+      "id1684"
+    ],
+    "e0040": [
+      "layer_threat_mapping"
+    ],
+    "e0041": [],
+    "e0042": [
+      "jc12.20",
+      "jc12.21",
+      "jc12.22"
+    ],
+    "e0043": [
+      "id1685"
+    ],
+    "e0044": [
+      "hijack_example"
+    ],
+    "e0045": [],
+    "e0046": [],
+    "e0047": [],
+    "e0048": [
+      "id1686"
+    ],
+    "e0049": [
+      "id1687",
+      "id1688",
+      "id1689",
+      "id1690"
+    ],
+    "e0050": [
+      "id1691"
+    ],
+    "e0051": [],
+    "e0052": [],
+    "e0053": [
+      "id1692",
+      "id1693",
+      "id1694",
+      "id1695",
+      "id1696",
+      "id1697",
+      "id1698",
+      "id1699",
+      "id1700",
+      "id1701"
+    ],
+    "e0054": [
+      "layered_defenses"
+    ],
+    "e0055": [],
+    "e0056": [],
+    "e0057": [
+      "id90"
+    ],
+    "e0058": [
+      "jc12.23",
+      "jc12.24",
+      "jc12.25",
+      "jc12.26",
+      "jc12.27",
+      "jc12.28"
+    ],
+    "e0059": [],
+    "e0060": [
+      "red_teaming_cycle"
+    ],
+    "e0061": [],
+    "e0062": [
+      "id1702",
+      "id1703",
+      "id1704",
+      "id1705",
+      "id1706"
+    ],
+    "e0063": [
+      "id1707"
+    ],
+    "e0064": [
+      "id1708"
+    ],
+    "e0065": [
+      "id1709",
+      "id1710",
+      "id1711",
+      "id1712",
+      "id1713"
+    ],
+    "e0066": [],
+    "e0067": [],
+    "e0068": [
+      "id1714"
+    ],
+    "e0069": [],
+    "e0070": [],
+    "e0071": [
+      "jc12.29"
+    ],
+    "e0072": [],
+    "e0073": [],
+    "e0074": [
+      "id1715",
+      "id1716"
+    ],
+    "e0075": [],
+    "e0076": [
+      "attack_selection"
+    ],
+    "e0077": [
+      "id1717",
+      "id1718",
+      "id1719",
+      "id1720",
+      "id1721",
+      "id1722",
+      "id1723"
+    ],
+    "e0078": [
+      "id91"
+    ],
+    "e0079": [
+      "id1724-marker",
+      "id1725",
+      "id1726",
+      "jc12.32",
+      "jc12.33",
+      "jc12.34",
+      "jc12.35",
+      "jc12.36"
+    ],
+    "e0080": [
+      "id1727",
+      "id1728",
+      "id1729",
+      "id1730",
+      "id1731",
+      "id1732"
+    ],
+    "e0081": [
+      "id1733",
+      "jc12.30",
+      "jc12.31"
+    ],
+    "e0082": [
+      "id1734"
+    ],
+    "e0083": [],
+    "e0084": [],
+    "e0085": [],
+    "e0086": [
+      "id1735"
+    ],
+    "e0087": [
+      "TrustContext"
+    ],
+    "e0088": [
+      "co_threat_modeling_for_ai_agents_CO1-1",
+      "co_threat_modeling_for_ai_agents_CO1-2",
+      "co_threat_modeling_for_ai_agents_CO1-3",
+      "co_threat_modeling_for_ai_agents_CO1-4"
+    ],
+    "e0089": [
+      "callout_threat_modeling_for_ai_agents_CO1-1",
+      "callout_threat_modeling_for_ai_agents_CO1-2",
+      "callout_threat_modeling_for_ai_agents_CO1-3",
+      "callout_threat_modeling_for_ai_agents_CO1-4"
+    ],
+    "e0090": [
+      "id1736",
+      "id1737",
+      "id1738",
+      "id1739"
+    ],
+    "e0091": [],
+    "e0092": [],
+    "e0093": [
+      "id1740",
+      "id1741",
+      "id1742"
+    ],
+    "e0094": [
+      "AdvancedPromptSecurityScanner"
+    ],
+    "e0095": [
+      "co_threat_modeling_for_ai_agents_CO2-1",
+      "co_threat_modeling_for_ai_agents_CO2-2",
+      "co_threat_modeling_for_ai_agents_CO2-3",
+      "co_threat_modeling_for_ai_agents_CO2-4",
+      "co_threat_modeling_for_ai_agents_CO2-5",
+      "co_threat_modeling_for_ai_agents_CO2-6",
+      "co_threat_modeling_for_ai_agents_CO2-7",
+      "co_threat_modeling_for_ai_agents_CO2-8",
+      "co_threat_modeling_for_ai_agents_CO2-9"
+    ],
+    "e0096": [
+      "callout_threat_modeling_for_ai_agents_CO2-1",
+      "callout_threat_modeling_for_ai_agents_CO2-2",
+      "callout_threat_modeling_for_ai_agents_CO2-3",
+      "callout_threat_modeling_for_ai_agents_CO2-4",
+      "callout_threat_modeling_for_ai_agents_CO2-5",
+      "callout_threat_modeling_for_ai_agents_CO2-6",
+      "callout_threat_modeling_for_ai_agents_CO2-7",
+      "callout_threat_modeling_for_ai_agents_CO2-8",
+      "callout_threat_modeling_for_ai_agents_CO2-9",
+      "id1743"
+    ],
+    "e0097": [
+      "id1744",
+      "id1745"
+    ],
+    "e0098": [
+      "prompt_scanner_norm"
+    ],
+    "e0099": [
+      "co_threat_modeling_for_ai_agents_CO3-1",
+      "co_threat_modeling_for_ai_agents_CO3-2",
+      "co_threat_modeling_for_ai_agents_CO3-3",
+      "co_threat_modeling_for_ai_agents_CO3-4"
+    ],
+    "e0100": [
+      "callout_threat_modeling_for_ai_agents_CO3-1",
+      "callout_threat_modeling_for_ai_agents_CO3-2",
+      "callout_threat_modeling_for_ai_agents_CO3-3",
+      "callout_threat_modeling_for_ai_agents_CO3-4"
+    ],
+    "e0101": [
+      "id1746",
+      "id1747",
+      "id1748"
+    ],
+    "e0102": [],
+    "e0103": [],
+    "e0104": [
+      "id1749",
+      "id1750",
+      "id1751",
+      "id1752"
+    ],
+    "e0105": [
+      "prompt_scanner_scoring"
+    ],
+    "e0106": [
+      "co_threat_modeling_for_ai_agents_CO4-1",
+      "co_threat_modeling_for_ai_agents_CO4-2",
+      "co_threat_modeling_for_ai_agents_CO4-3",
+      "co_threat_modeling_for_ai_agents_CO4-4",
+      "co_threat_modeling_for_ai_agents_CO4-5",
+      "co_threat_modeling_for_ai_agents_CO4-6"
+    ],
+    "e0107": [
+      "callout_threat_modeling_for_ai_agents_CO4-1",
+      "callout_threat_modeling_for_ai_agents_CO4-2",
+      "callout_threat_modeling_for_ai_agents_CO4-3",
+      "callout_threat_modeling_for_ai_agents_CO4-4",
+      "callout_threat_modeling_for_ai_agents_CO4-5",
+      "callout_threat_modeling_for_ai_agents_CO4-6"
+    ],
+    "e0108": [
+      "id1753",
+      "id1754"
+    ],
+    "e0109": [
+      "prompt_scanner_context"
+    ],
+    "e0110": [
+      "co_threat_modeling_for_ai_agents_CO5-1",
+      "co_threat_modeling_for_ai_agents_CO5-2",
+      "co_threat_modeling_for_ai_agents_CO5-3"
+    ],
+    "e0111": [
+      "callout_threat_modeling_for_ai_agents_CO5-1",
+      "callout_threat_modeling_for_ai_agents_CO5-2",
+      "callout_threat_modeling_for_ai_agents_CO5-3"
+    ],
+    "e0112": [
+      "jc12.37"
+    ],
+    "e0113": [
+      "prompt__scanner_scan"
+    ],
+    "e0114": [
+      "co_threat_modeling_for_ai_agents_CO6-1",
+      "co_threat_modeling_for_ai_agents_CO6-2",
+      "co_threat_modeling_for_ai_agents_CO6-3",
+      "co_threat_modeling_for_ai_agents_CO6-4",
+      "co_threat_modeling_for_ai_agents_CO6-5",
+      "co_threat_modeling_for_ai_agents_CO6-6"
+    ],
+    "e0115": [
+      "callout_threat_modeling_for_ai_agents_CO6-1",
+      "callout_threat_modeling_for_ai_agents_CO6-2",
+      "callout_threat_modeling_for_ai_agents_CO6-3",
+      "callout_threat_modeling_for_ai_agents_CO6-4",
+      "callout_threat_modeling_for_ai_agents_CO6-5",
+      "callout_threat_modeling_for_ai_agents_CO6-6",
+      "id1755",
+      "id1756",
+      "id1757"
+    ],
+    "e0116": [
+      "id1758",
+      "id1759"
+    ],
+    "e0117": [
+      "llm_semantic_scorer"
+    ],
+    "e0118": [
+      "co_threat_modeling_for_ai_agents_CO7-1",
+      "co_threat_modeling_for_ai_agents_CO7-2",
+      "co_threat_modeling_for_ai_agents_CO7-3",
+      "co_threat_modeling_for_ai_agents_CO7-4",
+      "co_threat_modeling_for_ai_agents_CO7-5"
+    ],
+    "e0119": [
+      "callout_threat_modeling_for_ai_agents_CO7-1",
+      "callout_threat_modeling_for_ai_agents_CO7-2",
+      "callout_threat_modeling_for_ai_agents_CO7-3",
+      "callout_threat_modeling_for_ai_agents_CO7-4",
+      "callout_threat_modeling_for_ai_agents_CO7-5",
+      "id1760"
+    ],
+    "e0120": [],
+    "e0121": [
+      "scanner_registration"
+    ],
+    "e0122": [
+      "co_threat_modeling_for_ai_agents_CO8-1"
+    ],
+    "e0123": [
+      "callout_threat_modeling_for_ai_agents_CO8-1"
+    ],
+    "e0124": [
+      "id1761",
+      "id1762"
+    ],
+    "e0125": [
+      "firewall_config"
+    ],
+    "e0126": [
+      "co_threat_modeling_for_ai_agents_CO9-1",
+      "co_threat_modeling_for_ai_agents_CO9-2",
+      "co_threat_modeling_for_ai_agents_CO9-3"
+    ],
+    "e0127": [
+      "callout_threat_modeling_for_ai_agents_CO9-1",
+      "callout_threat_modeling_for_ai_agents_CO9-2",
+      "callout_threat_modeling_for_ai_agents_CO9-3",
+      "id1763"
+    ],
+    "e0128": [
+      "id1764",
+      "id1765",
+      "id1766"
+    ],
+    "e0129": [
+      "leak_prone_agent"
+    ],
+    "e0130": [
+      "co_threat_modeling_for_ai_agents_CO10-1",
+      "co_threat_modeling_for_ai_agents_CO10-2"
+    ],
+    "e0131": [
+      "callout_threat_modeling_for_ai_agents_CO10-1",
+      "callout_threat_modeling_for_ai_agents_CO10-2"
+    ],
+    "e0132": [],
+    "e0133": [
+      "scanner_test_set"
+    ],
+    "e0134": [],
+    "e0135": [
+      "id1767",
+      "id1768"
+    ],
+    "e0136": [
+      "scanner_outcomes"
+    ],
+    "e0137": [],
+    "e0138": [
+      "id1769",
+      "id1770",
+      "id1771",
+      "id1772",
+      "id1773"
+    ],
+    "e0139": [
+      "id208"
+    ],
+    "e0140": [
+      "id1774",
+      "id1775",
+      "id1776",
+      "id1777",
+      "id1778",
+      "id1779",
+      "id1780",
+      "id1781",
+      "id1782",
+      "id1783",
+      "id1784",
+      "id1785",
+      "id1786",
+      "id1787",
+      "id1788",
+      "id1789"
+    ],
+    "e0141": [],
+    "e0142": [],
+    "e0143": [],
+    "e0144": [],
+    "e0145": [
+      "id1724"
+    ]
+  },
+  "colophon01.en": {
+    "e0001": [
+      "book-content",
+      "id184",
+      "sbo-rt-content"
+    ],
+    "e0002": [],
+    "e0003": [],
+    "e0004": []
+  },
+  "colophon02.en": {
+    "e0001": [
+      "book-content",
+      "colophon",
+      "sbo-rt-content"
+    ],
+    "e0002": [],
+    "e0003": [],
+    "e0004": [],
+    "e0005": [],
+    "e0006": []
+  }
+}

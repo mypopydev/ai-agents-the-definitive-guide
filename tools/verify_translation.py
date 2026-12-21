@@ -67,14 +67,37 @@ def main() -> int:
             Counter(re.findall(r"(?m)^(#{1,4}) ", en))
             == Counter(re.findall(r"(?m)^(#{1,4}) ", cn))
         )
+        # 中文版跨章链接由 .html 改为 .md，卷首/卷末多一层 ../；比较时归一。
+        norm_link = lambda u: u.replace("../", "").replace(".html#", ".md#")
         checks["链接目标"] = (
-            sorted(re.findall(r"\]\(([^)]+)\)", en))
-            == sorted(re.findall(r"\]\(([^)]+)\)", cn))
+            sorted(norm_link(u) for u in re.findall(r"\]\(([^)]+)\)", en))
+            == sorted(norm_link(u) for u in re.findall(r"\]\(([^)]+)\)", cn))
         )
         rows_en = len(re.findall(r"(?m)^\| ", en))
         rows_cn = len(re.findall(r"(?m)^\| ", cn))
         checks["表格行数"] = rows_en == rows_cn
         checks["中文正文"] = bool(re.search(r"[\u4e00-\u9fff]", cn)) and len(cn) > 100
+
+        # 内部片段链接必须能在目标文件找到 <a id="..."></a> 锚点。
+        all_anchors = {
+            (e2["target_path"], a)
+            for e2 in baseline["entries"]
+            for a in re.findall(r'<a id="([^"]+)"></a>',
+                                (ROOT / e2["target_path"]).read_text(encoding="utf-8"))
+        }
+        unresolved = []
+        for u in re.findall(r"\]\(([^)]*#[^)]+)\)", cn):
+            if u.startswith("http"):
+                continue
+            rel, frag = u.split("#", 1)
+            if rel.endswith(".md"):
+                target = ((ROOT / e["target_path"]).parent / rel).resolve()
+                rel_path = target.relative_to(ROOT).as_posix()
+            else:
+                rel_path = e["target_path"]
+            if (rel_path, frag) not in all_anchors:
+                unresolved.append(u)
+        checks["内部链接命中"] = not unresolved
 
         for key, ok in checks.items():
             passed[key] += int(ok)

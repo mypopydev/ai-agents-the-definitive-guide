@@ -50,12 +50,20 @@ class Converter:
         self.headings: list[str] = []
         self.anchors: list[str] = []
         self.idx: list[str] = []
+        self.pending_ids: set[str] = set()
+        self.block_ids: dict[int, list[str]] = {}
 
     def emit(self, body: str, *, anchor_id: str | None = None) -> None:
         self.n += 1
         suffix = f" id={anchor_id}" if anchor_id else ""
         marker = f"<!--e{self.n:04d}{suffix}-->"
         self.anchors.append(marker)
+        # 容器 div/section 的原生 id 也要落到紧随其后的块上，供索引回填使用。
+        ids = set(self.pending_ids)
+        if anchor_id:
+            ids.add(anchor_id)
+        self.block_ids[self.n] = sorted(ids)
+        self.pending_ids.clear()
         self.blocks.append(marker + "\n" + body.rstrip() + "\n")
 
     def inline(self, el: ET.Element) -> str:
@@ -99,6 +107,13 @@ class Converter:
             out.append(child.tail or "")
         return "".join(out)
 
+    def collect(self, el: ET.Element) -> None:
+        """收集特殊分支直接处理的子树内的原生 id，避免 figure/table/ul 等内部锚点丢失。"""
+        for node in el.iter():
+            ident = node.get("id")
+            if ident:
+                self.pending_ids.add(ident)
+
     def para(self, el: ET.Element, prefix: str = "") -> str:
         body = norm(self.inline(el)).strip()
         if prefix and body:
@@ -112,6 +127,8 @@ class Converter:
         if t == "a" and attr(el, "data-type") == "indexterm":
             return
         ident = attr(el, "id")
+        if ident:
+            self.pending_ids.add(ident)
         dtype = attr(el, "data-type") or attr(el, EPUB + "type")
         cls = attr(el, "class")
 
@@ -139,12 +156,14 @@ class Converter:
             return
 
         if t == "p":
+            self.collect(el)
             body = self.para(el)
             if body:
                 self.emit(body, anchor_id=ident)
             return
 
         if t in ("ul", "ol"):
+            self.collect(el)
             items = []
             for i, li in enumerate(el.findall(f"{XHTML}li"), 1):
                 marker = "- " if t == "ul" else f"{i}. "
@@ -162,6 +181,7 @@ class Converter:
             return
 
         if t == "dl":
+            self.collect(el)
             parts = []
             cur = None
             for child in el:
@@ -181,6 +201,7 @@ class Converter:
             return
 
         if t == "pre":
+            self.collect(el)
             lang = attr(el, "data-code-language")
             # 空白与换行可能位于 <code> 的 tail 中，必须用完整 itertext 才是逐字代码。
             # <a class="co"><img src="assets/N.png"/></a> 无文字，是代码编号图元。
@@ -191,6 +212,7 @@ class Converter:
             return
 
         if t == "table":
+            self.collect(el)
             caption = el.find(f"{XHTML}caption")
             rows = []
             if caption is not None:
@@ -208,6 +230,7 @@ class Converter:
             return
 
         if t == "figure":
+            self.collect(el)
             img = el.find(f".//{XHTML}img")
             cap = el.find(f".//{XHTML}h6")
             parts = []
@@ -222,10 +245,12 @@ class Converter:
             return
 
         if t == "blockquote":
+            self.collect(el)
             self.emit("> " + norm(self.inline(el)), anchor_id=ident)
             return
 
         if t == "div" and dtype in ASIDES:
+            self.collect(el)
             self.emit(f"> **[{dtype.upper()}]**", anchor_id=ident)
             for child in el:
                 ct = tag(child)
@@ -255,6 +280,7 @@ def main() -> None:
     entries = [e for e in manifest["entries"] if e["disposition"] == "translate"]
     assert [e["order"] for e in entries] == [2, 3, *range(5, 19), 20, 21]
     summary = []
+    block_ids: dict[str, dict[str, list[str]]] = {}
     for e in entries:
         src = EN / e["source_path"]
         doc = ET.fromstring(src.read_bytes())
@@ -264,6 +290,7 @@ def main() -> None:
         out = EN / (src.stem + ".en.md")
         text = "\n".join(c.blocks)
         out.write_text(text, encoding="utf-8")
+        block_ids[out.stem] = {f"e{k:04d}": v for k, v in c.block_ids.items()}
         summary.append({
             "order": e["order"],
             "source_path": e["source_path"],
@@ -280,6 +307,9 @@ def main() -> None:
     (EN / "baseline.json").write_text(
         json.dumps({"source_sha256": manifest["source"]["sha256"],
                     "entries": summary}, ensure_ascii=False, indent=2) + "\n",
+        encoding="utf-8")
+    (EN / "block_ids.json").write_text(
+        json.dumps(block_ids, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8")
 
 
