@@ -1,0 +1,203 @@
+{
+  "source_sha256": "c7c4157a39bcff76e1a63da3ccadfe39b3883005f35b7308b1902dc15532d029",
+  "entries": [
+    {
+      "order": 2,
+      "source_path": "OEBPS/dedication01.html",
+      "en_md": "review/en/dedication01.en.md",
+      "target_path": "cn-book/front/praise.md",
+      "blocks": 10,
+      "codes": 0,
+      "images": 0,
+      "headings": 1,
+      "index_anchors": 0
+    },
+    {
+      "order": 3,
+      "source_path": "OEBPS/titlepage01.html",
+      "en_md": "review/en/titlepage01.en.md",
+      "target_path": "cn-book/front/titlepage.md",
+      "blocks": 3,
+      "codes": 0,
+      "images": 0,
+      "headings": 1,
+      "index_anchors": 0
+    },
+    {
+      "order": 5,
+      "source_path": "OEBPS/foreword01.html",
+      "en_md": "review/en/foreword01.en.md",
+      "target_path": "cn-book/front/foreword.md",
+      "blocks": 15,
+      "codes": 0,
+      "images": 0,
+      "headings": 1,
+      "index_anchors": 0
+    },
+    {
+      "order": 6,
+      "source_path": "OEBPS/preface01.html",
+      "en_md": "review/en/preface01.en.md",
+      "target_path": "cn-book/front/preface.md",
+      "blocks": 76,
+      "codes": 0,
+      "images": 0,
+      "headings": 10,
+      "index_anchors": 0
+    },
+    {
+      "order": 7,
+      "source_path": "OEBPS/ch01.html",
+      "en_md": "review/en/ch01.en.md",
+      "target_path": "cn-book/ch01.md",
+      "blocks": 151,
+      "codes": 19,
+      "images": 6,
+      "headings": 13,
+      "index_anchors": 146
+    },
+    {
+      "order": 8,
+      "source_path": "OEBPS/ch02.html",
+      "en_md": "review/en/ch02.en.md",
+      "target_path": "cn-book/ch02.md",
+      "blocks": 227,
+      "codes": 38,
+      "images": 8,
+      "headings": 14,
+      "index_anchors": 162
+    },
+    {
+      "order": 9,
+      "source_path": "OEBPS/ch03.html",
+      "en_md": "review/en/ch03.en.md",
+      "target_path": "cn-book/ch03.md",
+      "blocks": 221,
+      "codes": 22,
+      "images": 10,
+      "headings": 17,
+      "index_anchors": 221
+    },
+    {
+      "order": 10,
+      "source_path": "OEBPS/ch04.html",
+      "en_md": "review/en/ch04.en.md",
+      "target_path": "cn-book/ch04.md",
+      "blocks": 145,
+      "codes": 10,
+      "images": 6,
+      "headings": 19,
+      "index_anchors": 158
+    },
+    {
+      "order": 11,
+      "source_path": "OEBPS/ch05.html",
+      "en_md": "review/en/ch05.en.md",
+      "target_path": "cn-book/ch05.md",
+      "blocks": 166,
+      "codes": 22,
+      "images": 5,
+      "headings": 16,
+      "index_anchors": 202
+    },
+    {
+      "order": 12,
+      "source_path": "OEBPS/ch06.html",
+      "en_md": "review/en/ch06.en.md",
+      "target_path": "cn-book/ch06.md",
+      "blocks": 143,
+      "codes": 14,
+      "images": 4,
+      "headings": 14,
+      "index_anchors": 141
+    },
+    {
+      "order": 13,
+      "source_path": "OEBPS/ch07.html",
+      "en_md": "review/en/ch07.en.md",
+      "target_path": "cn-book/ch07.md",
+      "blocks": 177,
+      "codes": 19,
+      "images": 6,
+      "headings": 15,
+      "index_anchors": 190
+    },
+    {
+      "order": 14,
+      "source_path": "OEBPS/ch08.html",
+      "en_md": "review/en/ch08.en.md",
+      "target_path": "cn-book/ch08.md",
+      "blocks": 118,
+      "codes": 11,
+      "images": 6,
+      "headings": 12,
+      "index_anchors": 158
+    },
+    {
+      "order": 15,
+      "source_path": "OEBPS/ch09.html",
+      "en_md": "review/en/ch09.en.md",
+      "target_path": "cn-book/ch09.md",
+      "blocks": 137,
+      "codes": 21,
+      "images": 2,
+      "headings": 9,
+      "index_anchors": 109
+    },
+    {
+      "order": 16,
+      "source_path": "OEBPS/ch10.html",
+      "en_md": "review/en/ch10.en.md",
+      "target_path": "cn-book/ch10.md",
+      "blocks": 177,
+      "codes": 22,
+      "images": 5,
+      "headings": 20,
+      "index_anchors": 173
+    },
+    {
+      "order": 17,
+      "source_path": "OEBPS/ch11.html",
+      "en_md": "review/en/ch11.en.md",
+      "target_path": "cn-book/ch11.md",
+      "blocks": 165,
+      "codes": 11,
+      "images": 6,
+      "headings": 18,
+      "index_anchors": 146
+    },
+    {
+      "order": 18,
+      "source_path": "OEBPS/ch12.html",
+      "en_md": "review/en/ch12.en.md",
+      "target_path": "cn-book/ch12.md",
+      "blocks": 145,
+      "codes": 11,
+      "images": 5,
+      "headings": 17,
+      "index_anchors": 190
+    },
+    {
+      "order": 20,
+      "source_path": "OEBPS/colophon01.html",
+      "en_md": "review/en/colophon01.en.md",
+      "target_path": "cn-book/back/about-the-author.md",
+      "blocks": 4,
+      "codes": 0,
+      "images": 0,
+      "headings": 1,
+      "index_anchors": 0
+    },
+    {
+      "order": 21,
+      "source_path": "OEBPS/colophon02.html",
+      "en_md": "review/en/colophon02.en.md",
+      "target_path": "cn-book/back/colophon.md",
+      "blocks": 6,
+      "codes": 0,
+      "images": 0,
+      "headings": 1,
+      "index_anchors": 0
+    }
+  ]
+}
