@@ -1,0 +1,232 @@
+"""把译文合并为可离线阅读的 HTML 与可复现 PDF。
+
+用法：python3 tools/build_book.py [--target html|pdf|merge|verify]
+默认依次执行 merge、html、pdf、verify。构建产物写入 dist/（.gitignore 忽略）。
+"""
+
+from __future__ import annotations
+
+import json
+import re
+import subprocess
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+DIST = ROOT / "dist"
+TOOLS = ROOT / "tools"
+MANIFEST = json.loads((ROOT / "review/manifest.json").read_text(encoding="utf-8"))
+TITLE = "AI Agents: The Definitive Guide"
+SUBTITLE = "中文版"
+AUTHOR = "Nicole Koenigstein"
+
+COMMENT = re.compile(r"<!--.*?-->", re.S)
+CROSS = re.compile(r"\]\(\.\./ch\d{2}\.md#([^)]+)\)|\]\(ch\d{2}\.md#([^)]+)\)")
+
+# Pandoc 的 LaTeX 模板加载 unicode-math，正文里裸写的 Unicode 数学符号会被
+# 当作 math-active 字符并触发 "Missing $ inserted"；lmroman 又缺这些字形。
+# 只在 PDF 专用源稿（非代码块部分）换成 LaTeX 命令，HTML 源稿保留原字符。
+MATH = {
+    "π": r"\ensuremath{\pi}", "θ": r"\ensuremath{\theta}",
+    "ε": r"\ensuremath{\epsilon}", "τ": r"\ensuremath{\tau}",
+    "β": r"\ensuremath{\beta}", "ϕ": r"\ensuremath{\phi}",
+    "∣": r"\ensuremath{\mid}", "∑": r"\ensuremath{\sum}",
+    "∏": r"\ensuremath{\prod}", "∪": r"\ensuremath{\cup}",
+    "∈": r"\ensuremath{\in}", "↔": r"\ensuremath{\leftrightarrow}",
+    "⊤": r"\ensuremath{\top}", "≤": r"\ensuremath{\leq}",
+    "⊆": r"\ensuremath{\subseteq}", "≥": r"\ensuremath{\geq}",
+    "⇒": r"\ensuremath{\Rightarrow}", "ℓ": r"\ensuremath{\ell}",
+    "ℱ": r"\ensuremath{\mathcal{F}}", "ℒ": r"\ensuremath{\mathcal{L}}",
+    "𝒥": r"\ensuremath{\mathcal{J}}", "𝔻": r"\ensuremath{\mathbb{D}}",
+    "𝔼": r"\ensuremath{\mathbb{E}}", "✓": r"\ensuremath{\checkmark}",
+    "✗": r"\ensuremath{\times}", "\u2060": "",
+}
+FENCE = re.compile(r"(?ms)^(`{3,})\w*\n.*?\n\1$", re.M)
+
+
+def merged_sources() -> list[Path]:
+    out = []
+    for e in MANIFEST["entries"]:
+        if e["disposition"] == "translate":
+            out.append(ROOT / e["target_path"])
+        elif e["disposition"] == "regenerate":
+            out.append(ROOT / e["target_path"])
+    for p in out:
+        assert p.is_file(), f"缺文件 {p}"
+    return out
+
+
+def merge() -> Path:
+    DIST.mkdir(exist_ok=True)
+    parts = []
+    for p in merged_sources():
+        text = p.read_text(encoding="utf-8")
+        text = COMMENT.sub("", text)
+        text = CROSS.sub(lambda m: "](#" + (m.group(1) or m.group(2)) + ")", text)
+        parts.append(text.strip())
+    out = DIST / "book.md"
+    out.write_text("\n\n".join(parts) + "\n", encoding="utf-8")
+    print("合并", len(parts), "个源稿 ->", out.relative_to(ROOT), len(out.read_text(encoding="utf-8")), "字符")
+    return out
+
+
+def break_code(s: str) -> str:
+    """把超长行内代码拆成多段，段间给 LaTeX 一个可断行点。"""
+    pieces = re.split(r"(?<=[_.-])", s)
+    groups, cur = [], ""
+    for p in pieces:
+        if cur and len(cur) + len(p) > 35:
+            groups.append(cur)
+            cur = p
+        else:
+            cur += p
+    if cur:
+        groups.append(cur)
+    return "".join(f"`{g}`" + (r"\allowbreak{}" if i < len(groups) - 1 else "")
+                   for i, g in enumerate(groups))
+
+
+def add_breakpoints(para: str, gap: int = 45) -> str:
+    r"""只在一串 LaTeX 命令之后的安全位置插入 \allowbreak{}，不进命令名或参数。"""
+    out, depth, since, cmd = [], 0, 0, False
+    for i, ch in enumerate(para):
+        out.append(ch)
+        if cmd and not ch.isalpha():
+            cmd = False
+        if ch == "\\":
+            cmd = True
+        if ch == "{":
+            depth += 1
+        elif ch == "}" and depth:
+            depth -= 1
+        if ch.isspace():
+            since = 0
+        else:
+            since += 1
+        nxt = para[i + 1] if i + 1 < len(para) else ""
+        if (depth == 0 and not cmd and since >= gap and ch in "}),=("
+                and nxt and not nxt.isspace() and nxt not in "}\\"):
+            out.append(r"\allowbreak{}")
+            since = 0
+    return "".join(out)
+
+
+def merge_pdf(src: Path) -> Path:
+    text = src.read_text(encoding="utf-8")
+    parts, last, out = [], 0, []
+    for m in FENCE.finditer(text):
+        parts.append((text[last:m.start()], True))
+        parts.append((m.group(0), False))
+        last = m.end()
+    parts.append((text[last:], True))
+    for chunk, editable in parts:
+        if editable:
+            for ch, rep in MATH.items():
+                chunk = chunk.replace(ch, rep)
+            chunk = re.sub(r"`([^`\n]{50,})`", lambda m: break_code(m.group(1)), chunk)
+            paras = []
+            for para in chunk.split("\n\n"):
+                if ("](" not in para and r"\ensuremath" in para
+                        and not re.search(r"\s", para.strip())):
+                    para = add_breakpoints(para)
+                paras.append(para)
+            chunk = "\n\n".join(paras)
+        out.append(chunk)
+    dst = DIST / "book.pdf.md"
+    dst.write_text("".join(out), encoding="utf-8")
+    print("PDF 专用源稿", dst.relative_to(ROOT))
+    return dst
+
+
+def run(cmd: list[str], log: Path) -> None:
+    print("运行", " ".join(cmd[:8]), "…")
+    r = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True)
+    log.write_text(r.stdout + "\n--- stderr ---\n" + r.stderr, encoding="utf-8")
+    if r.returncode != 0:
+        print(r.stdout[-3000:])
+        print(r.stderr[-3000:])
+        raise SystemExit(f"命令失败: {cmd[0]}，日志 {log}")
+    print("  完成，日志", log.relative_to(ROOT))
+
+
+def build_html(src: Path) -> None:
+    run([
+        "pandoc", str(src), "-o", str(DIST / "index.html"),
+        "--standalone", "--embed-resources", "--toc", "--toc-depth=2",
+        "--metadata", f"title={TITLE}", "--metadata", f"subtitle={SUBTITLE}",
+        "--metadata", f"author={AUTHOR}",
+        "--resource-path=.:cn-book",
+    ], DIST / "html-build.log")
+
+
+def build_pdf(src: Path) -> None:
+    run([
+        "pandoc", str(merge_pdf(src)), "-o", str(DIST / "book.pdf"),
+        "--pdf-engine=xelatex", "--toc", "--toc-depth=2",
+        "-H", str(TOOLS / "pdf_header.tex"),
+        "--lua-filter", str(TOOLS / "image_float.lua"),
+        "--lua-filter", str(TOOLS / "anchors.lua"),
+        "-V", "documentclass=ctexbook",
+        "-V", "classoption=fontset=macold",
+        "-V", "CJKmainfont=Songti SC",
+        "-V", "papersize=a4",
+        "-V", "geometry:margin=2.3cm",
+        "-V", "fontsize=11pt",
+        "-V", "linestretch=1.15",
+        "-V", f"title={TITLE}",
+        "-V", f"subtitle={SUBTITLE}",
+        "-V", f"author={AUTHOR}",
+        "-V", "titlepage=true",
+        "-V", "colorlinks=true",
+        "-V", "linkcolor=black",
+        "-V", "toccolor=black",
+        "--syntax-highlighting=tango",
+        "--resource-path=.:cn-book",
+    ], DIST / "pdf-build.log")
+
+
+def verify() -> None:
+    html = (DIST / "index.html").read_text(encoding="utf-8")
+    pdf = DIST / "book.pdf"
+    checks = {}
+    checks["HTML 单文件"] = html.count("<html") == 1
+    checks["HTML 无 CDN/外链脚本"] = not re.search(
+        r'<(?:script|link)[^>]+(?:src|href)="https?://', html)
+    checks["HTML 图片内嵌"] = html.count('src="data:image/png;base64,') == 69
+    checks["HTML 目录"] = 'id="TOC"' in html or 'class="TOC"' in html
+    checks["HTML 锚点"] = html.count('<a id="') >= 2000
+    checks["PDF 存在"] = pdf.is_file() and pdf.stat().st_size > 100000
+
+    info = subprocess.check_output(["pdfinfo", str(pdf)], text=True)
+    pages = int(re.search(r"Pages:\s+(\d+)", info).group(1))
+    checks["PDF 页数合理"] = pages > 100
+    text = subprocess.check_output(["pdftotext", str(pdf), "-"], text=True)
+    checks["PDF 中文可读"] = len(re.findall(r"[\u4e00-\u9fff]", text)) > 100000
+    log = (DIST / "pdf-build.log").read_text(encoding="utf-8")
+    missing = [m for m in re.findall(r"Missing character: There is no .+? \((U\+[0-9A-F]+)\)", log)
+               if m != "U+2060"]
+    checks["PDF 无缺字"] = (not missing and "\ufffd" not in text and "□" not in text)
+    checks["PDF 目录"] = "目录" in text[:20000]
+    checks["PDF 图注"] = len(re.findall(r"图\s*\d+-\d+", text)) >= 60
+    # 用 bbox 量每词右边界，检查超过版心的横向裁切（A4 = 595.28pt）。
+    bbox = subprocess.check_output(["pdftotext", "-bbox", str(pdf), "-"], text=True)
+    xs = [float(v) for v in re.findall(r'xMax="([\d.]+)"', bbox)]
+    checks["PDF 无横向裁切"] = not [x for x in xs if x > 595.28 - 15]
+
+    for k, v in checks.items():
+        print(f"  {'OK  ' if v else 'FAIL'} {k}")
+    print("PDF 页数", pages, "HTML 字节", (DIST / "index.html").stat().st_size,
+          "PDF 字节", pdf.stat().st_size)
+    if not all(checks.values()):
+        raise SystemExit("验收未通过")
+
+
+if __name__ == "__main__":
+    what = sys.argv[1] if len(sys.argv) > 1 else "all"
+    src = merge()
+    if what in ("all", "html"):
+        build_html(src)
+    if what in ("all", "pdf"):
+        build_pdf(src)
+    if what in ("all", "verify"):
+        verify()

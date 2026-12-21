@@ -1,0 +1,6 @@
+% 代码块长行折行，避免 PDF 横向裁切；沿用参考译本的 fvextra 配置。
+% breaksymbolleft/right 必须清空，否则折行处会打印 ↪ 并被复制进代码。
+\usepackage{fvextra}
+\fvset{breaklines=true,breakanywhere=true,breaksymbolleft={},breaksymbolright={},breakindent=1.5em,fontsize=\footnotesize}
+% 未标语言的代码块 pandoc 输出标准 verbatim，也要统一成可折行的 Verbatim。
+\RecustomVerbatimEnvironment{verbatim}{Verbatim}{breaklines=true,breakanywhere=true,breaksymbolleft={},breaksymbolright={},breakindent=1.5em,fontsize=\footnotesize}
