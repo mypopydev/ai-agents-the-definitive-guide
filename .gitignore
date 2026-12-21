@@ -1,0 +1,12 @@
+# 原书 EPUB：仅作校对基准，版权材料不入库
+*.epub
+
+# 英文原文与英文对照底稿：版权材料 / 校对中间产物
+review/en/OEBPS/
+review/en/*.en.md
+
+# Python 与构建产物
+__pycache__/
+*.pyc
+dist/
+*.pdf
