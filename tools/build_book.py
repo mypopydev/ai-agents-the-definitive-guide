@@ -66,15 +66,16 @@ def split_anchor_heading(text: str) -> str:
 
     译稿章首为 `<a id="..."></a>` 行紧接 `# 第 N 章 ...`，无空行时 pandoc 3.15
     会把二者合成一个 Para，使 `#` 成为字面字符而非 Header，目录与 PDF 书签
-    因此只收录索引部分。只改这一种相邻关系；图片行与图注行仍保持无空行，
-    以免破坏 image_float.lua 依赖的合并形态。
+    因此只收录索引部分；锚点行紧接 `> ` 引用行同理，会让 `>` 变成字面文本、
+    引用块不成块（aside 因此漏加框）。只改这两种相邻关系；图片行与图注行
+    仍保持无空行，以免破坏 image_float.lua 依赖的合并形态。
     """
     lines = text.split("\n")
     out = []
     for i, line in enumerate(lines):
         out.append(line)
         if (i + 1 < len(lines) and ANCHOR_LINE.fullmatch(line)
-                and HEADING.match(lines[i + 1])):
+                and (HEADING.match(lines[i + 1]) or lines[i + 1].startswith("> "))):
             out.append("")
     return "\n".join(out)
 
@@ -408,6 +409,9 @@ def verify() -> None:
     warn = re.search(r'<word xMin="[\d.]+" yMin="([\d.]+)"[^>]*>警告</word>', aside_page)
     aside = re.search(r'<word xMin="[\d.]+" yMin="([\d.]+)"[^>]*>敏感操作与数据留存</word>', aside_page)
     checks["警示块成组"] = bool(warn and aside) and float(aside.group(1)) - float(warn.group(1)) <= 30
+    # 锚点行紧贴 `> ` 会让 > 变成字面文本、引用块不成块（aside 因此漏加框）。
+    checks["引用块前锚点独立"] = not re.search(
+        r'(?m)^(?:<a id="[^"]+"></a>[ \t]*)+\n> ', book_md)
 
     for k, v in checks.items():
         print(f"  {'OK  ' if v else 'FAIL'} {k}")
