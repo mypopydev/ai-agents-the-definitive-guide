@@ -235,7 +235,7 @@ def build_pdf(src: Path) -> None:
         "--lua-filter", str(TOOLS / "image_float.lua"),
         "--lua-filter", str(TOOLS / "anchors.lua"),
         "-V", "documentclass=ctexbook",
-        "-V", "classoption=fontset=macold",
+        "-V", "classoption=fontset=macold,openany",
         "-V", "CJKmainfont=Songti SC",
         "-V", "papersize=a4",
         "-V", "geometry:margin=2.3cm",
@@ -307,6 +307,10 @@ def verify() -> None:
     # 62 张表必须真正渲染为表格，而不是竖线纯文本 + em dash 分隔行。
     checks["HTML 真表格"] = html.count("<table") >= 60
     checks["PDF 表格分隔行已消除"] = "—| —|" not in text
+    # book 类 openright 会在每个 \chapter 前插入只有页眉页码的空白左页。
+    page_texts = text.split("\f")[:-1]
+    blankish = sum(1 for p in page_texts if 0 < len(p.strip()) < 50)
+    checks["PDF 无空白左页"] = blankish <= 5
 
     for k, v in checks.items():
         print(f"  {'OK  ' if v else 'FAIL'} {k}")
