@@ -22,6 +22,8 @@ AUTHOR = "Nicole Koenigstein"
 
 COMMENT = re.compile(r"<!--.*?-->", re.S)
 CROSS = re.compile(r"\]\(\.\./ch\d{2}\.md#([^)]+)\)|\]\(ch\d{2}\.md#([^)]+)\)")
+ANCHOR_LINE = re.compile(r'(?:<a\s+id="[^"]+"></a>\s*)+')
+HEADING = re.compile(r"#{1,6}\s")
 
 # Pandoc 的 LaTeX 模板加载 unicode-math，正文里裸写的 Unicode 数学符号会被
 # 当作 math-active 字符并触发 "Missing $ inserted"；lmroman 又缺这些字形。
@@ -56,6 +58,24 @@ def merged_sources() -> list[Path]:
     return out
 
 
+def split_anchor_heading(text: str) -> str:
+    """仅在「锚点行 + 紧随的标题行」之间补一个空行。
+
+    译稿章首为 `<a id="..."></a>` 行紧接 `# 第 N 章 ...`，无空行时 pandoc 3.15
+    会把二者合成一个 Para，使 `#` 成为字面字符而非 Header，目录与 PDF 书签
+    因此只收录索引部分。只改这一种相邻关系；图片行与图注行仍保持无空行，
+    以免破坏 image_float.lua 依赖的合并形态。
+    """
+    lines = text.split("\n")
+    out = []
+    for i, line in enumerate(lines):
+        out.append(line)
+        if (i + 1 < len(lines) and ANCHOR_LINE.fullmatch(line)
+                and HEADING.match(lines[i + 1])):
+            out.append("")
+    return "\n".join(out)
+
+
 def merge() -> Path:
     DIST.mkdir(exist_ok=True)
     parts = []
@@ -63,6 +83,7 @@ def merge() -> Path:
         text = p.read_text(encoding="utf-8")
         text = COMMENT.sub("", text)
         text = CROSS.sub(lambda m: "](#" + (m.group(1) or m.group(2)) + ")", text)
+        text = split_anchor_heading(text)
         parts.append(text.strip())
     out = DIST / "book.md"
     out.write_text("\n\n".join(parts) + "\n", encoding="utf-8")
@@ -236,6 +257,22 @@ def verify() -> None:
         and len(re.findall(r'"section\*\.\d+"', dests)) >= 3600
     )
     checks["PDF 图浮动"] = len(re.findall(r'"figure\.0\.\d+"', dests)) >= 60
+    # 目录/书签必须覆盖 12 章，防止「锚点行吞掉标题」导致目录只剩索引。
+    from pypdf import PdfReader
+
+    def outline_titles(items):
+        for it in items:
+            if isinstance(it, list):
+                yield from outline_titles(it)
+            else:
+                yield str(it.title)
+
+    chapters = set()
+    for title in outline_titles(PdfReader(str(pdf)).outline):
+        m = re.search(r"第\s*(\d+)\s*章", title)
+        if m:
+            chapters.add(int(m.group(1)))
+    checks["PDF 书签按章"] = chapters.issuperset(set(range(1, 13)))
 
     for k, v in checks.items():
         print(f"  {'OK  ' if v else 'FAIL'} {k}")
