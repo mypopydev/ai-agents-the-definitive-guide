@@ -23,9 +23,11 @@ local function is_label(bq)
   return false
 end
 
+-- 原书 div.tip / div[data-type="tip"] 等 aside 整体 font-size:90%，
+-- 用 \small（10pt ≈ 91%）还原；字号局限在 mdframed 环境内，不影响正文。
 local OPEN = '\\begin{mdframed}[linewidth=0.6pt,linecolor=black,'
   .. 'innertopmargin=6pt,innerbottommargin=6pt,'
-  .. 'innerleftmargin=8pt,innerrightmargin=8pt]'
+  .. 'innerleftmargin=8pt,innerrightmargin=8pt]\n\\small'
 local CLOSE = '\\end{mdframed}'
 
 function Blocks(blocks)

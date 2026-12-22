@@ -441,6 +441,11 @@ def verify() -> None:
         r'<word xMin="[\d.]+" yMin="([\d.]+)" xMax="[\d.]+" yMax="([\d.]+)">'
         r'[^<]*架构：单靠大语言模型[^<]*</word>', bbox)
     checks["图注小字号"] = bool(cap) and float(cap.group(2)) - float(cap.group(1)) < 10.4
+    # 旁注/提示框（原书 div.tip 等）整体应比正文小一号（CSS font-size:90%）。
+    aside = re.search(
+        r'<word xMin="[\d.]+" yMin="([\d.]+)" xMax="[\d.]+" yMax="([\d.]+)">'
+        r'[^<]*配置——由较小的模型[^<]*</word>', bbox)
+    checks["旁注框小字号"] = bool(aside) and float(aside.group(2)) - float(aside.group(1)) < 10.2
 
     for k, v in checks.items():
         print(f"  {'OK  ' if v else 'FAIL'} {k}")
