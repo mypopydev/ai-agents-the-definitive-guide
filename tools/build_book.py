@@ -108,6 +108,29 @@ def fix_table_separator(text: str) -> str:
     return "\n".join(out)
 
 
+def merge_callouts(text: str) -> str:
+    """把编号标注行与紧随的缩进说明段落合并为同一段落。
+
+    原书 `<dl class="calloutlist">` 的 `<dt>`（12×12 编号小图）与 `<dd>`（说明）
+    并排；`convert_en.py` 把 `dl` 当容器后，编号被 `fix_callouts.py` 还原成独立
+    的 `**N**` 段落、说明成为另一个缩进段落。这里还原二者的同行关系，不动锚点
+    行与代码块。
+    """
+    lines = text.split("\n")
+    out, i = [], 0
+    while i < len(lines):
+        line = lines[i]
+        if (re.fullmatch(r"\*\*\d+\*\*", line.strip())
+                and i + 2 < len(lines) and lines[i + 1].strip() == ""
+                and lines[i + 2].startswith("  ") and lines[i + 2].strip()):
+            out.append(line.strip() + " " + lines[i + 2].strip())
+            i += 3
+            continue
+        out.append(line)
+        i += 1
+    return "\n".join(out)
+
+
 def remap_headings(text: str) -> str:
     """按原书 EPUB 目录层级重映射合并源稿的标题级别。
 
@@ -162,7 +185,8 @@ def merge() -> Path:
         text = fix_table_separator(split_anchor_heading(text))
         parts.append(text.strip())
     out = DIST / "book.md"
-    out.write_text(remap_headings("\n\n".join(parts) + "\n"), encoding="utf-8")
+    merged = "\n\n".join(parts) + "\n"
+    out.write_text(remap_headings(merge_callouts(merged)), encoding="utf-8")
     print("合并", len(parts), "个源稿 ->", out.relative_to(ROOT), len(out.read_text(encoding="utf-8")), "字符")
     return out
 
@@ -357,7 +381,9 @@ def verify() -> None:
     checks["PDF 表格分隔行已消除"] = "—| —|" not in text
     # book 类 openright 会在每个 \chapter 前插入只有页眉页码的空白左页。
     page_texts = text.split("\f")[:-1]
-    blankish = sum(1 for p in page_texts if 0 < len(p.strip()) < 50)
+    # 含图注的稀疏页是浮动图页，不是只有页眉页码的空白左页。
+    blankish = sum(1 for p in page_texts
+                   if 0 < len(p.strip()) < 50 and not re.search(r"图\s*\d+-\d+", p))
     checks["PDF 无空白左页"] = blankish <= 5
     # 图片有效宽度（px ÷ x-ppi × 72）应接近版心，而不是仅约 30%。
     imgs = subprocess.check_output(["pdfimages", "-list", str(pdf)], text=True)
@@ -367,6 +393,9 @@ def verify() -> None:
         if len(f) > 12 and f[12].isdigit() and float(f[12]) > 0:
             widths.append(float(f[3]) / float(f[12]) * 72)
     checks["PDF 图片占版心"] = bool(widths) and sum(widths) / len(widths) >= 250
+    # 原书 calloutlist 的 dt/dd 并排；不应出现「编号单独成行、说明另起一段」。
+    book_md = (DIST / "book.md").read_text(encoding="utf-8")
+    checks["编号说明同行"] = not re.search(r"(?m)^\*\*\d+\*\*$", book_md)
 
     for k, v in checks.items():
         print(f"  {'OK  ' if v else 'FAIL'} {k}")
