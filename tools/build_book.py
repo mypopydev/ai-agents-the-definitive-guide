@@ -359,6 +359,14 @@ def verify() -> None:
     page_texts = text.split("\f")[:-1]
     blankish = sum(1 for p in page_texts if 0 < len(p.strip()) < 50)
     checks["PDF 无空白左页"] = blankish <= 5
+    # 图片有效宽度（px ÷ x-ppi × 72）应接近版心，而不是仅约 30%。
+    imgs = subprocess.check_output(["pdfimages", "-list", str(pdf)], text=True)
+    widths = []
+    for row in imgs.splitlines()[2:]:
+        f = row.split()
+        if len(f) > 12 and f[12].isdigit() and float(f[12]) > 0:
+            widths.append(float(f[3]) / float(f[12]) * 72)
+    checks["PDF 图片占版心"] = bool(widths) and sum(widths) / len(widths) >= 250
 
     for k, v in checks.items():
         print(f"  {'OK  ' if v else 'FAIL'} {k}")

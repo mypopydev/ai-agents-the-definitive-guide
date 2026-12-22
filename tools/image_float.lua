@@ -101,7 +101,7 @@ function Blocks(blocks)
     end
     if img then
       local tex = '\\begin{figure}[htbp]\n\\centering\n'
-        .. '\\pandocbounded{\\includegraphics[keepaspectratio]{' .. img.src .. '}}\n'
+        .. '\\pandocbounded{\\includegraphics[width=0.8\\linewidth,keepaspectratio]{' .. img.src .. '}}\n'
       if cap ~= '' then
         tex = tex .. '\\caption*{' .. cap .. '}\n'
       end
