@@ -305,6 +305,7 @@ def build_pdf(src: Path) -> None:
         "--lua-filter", str(TOOLS / "image_float.lua"),
         "--lua-filter", str(TOOLS / "example_title.lua"),
         "--lua-filter", str(TOOLS / "aside_box.lua"),
+        "--lua-filter", str(TOOLS / "page_numbering.lua"),
         "--lua-filter", str(TOOLS / "anchors.lua"),
         "-V", "documentclass=ctexbook",
         "-V", "classoption=fontset=macold,openany",
@@ -412,6 +413,13 @@ def verify() -> None:
     # 锚点行紧贴 `> ` 会让 > 变成字面文本、引用块不成块（aside 因此漏加框）。
     checks["引用块前锚点独立"] = not re.search(
         r'(?m)^(?:<a id="[^"]+"></a>[ \t]*)+\n> ', book_md)
+    # 卷首（目录/赞誉/推荐序/前言/致谢）用小写罗马，正文第 1 章起阿拉伯从 1 开始。
+    toc_text = subprocess.check_output(
+        ["pdftotext", "-layout", "-f", "2", "-l", "6", str(pdf), "-"], text=True)
+    ch1 = re.search(r"第 1 章[^\n]*?(\d+)\s*$", toc_text, re.M)
+    front = re.search(r"推荐序[^\n]*?([ivx]+|\d+)\s*$", toc_text, re.M)
+    checks["页码分卷首正文"] = (bool(ch1) and ch1.group(1) == "1"
+                            and bool(front) and bool(re.fullmatch(r"[ivx]+", front.group(1))))
 
     for k, v in checks.items():
         print(f"  {'OK  ' if v else 'FAIL'} {k}")

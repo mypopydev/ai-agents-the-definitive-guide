@@ -17,6 +17,10 @@
 \makeatother
 % 代码块长行折行，避免 PDF 横向裁切；沿用参考译本的 fvextra 配置。
 % breaksymbolleft/right 必须清空，否则折行处会打印 ↪ 并被复制进代码。
+% 卷首（目录、赞誉、推荐序、前言、致谢）用小写罗马数字；
+% 模板 \mainmatter 在目录后就切成阿拉伯，这里改回罗马并接着目录的 vi 之后。
+\let\origmainmatter\mainmatter
+\renewcommand{\mainmatter}{\origmainmatter\pagenumbering{roman}\setcounter{page}{7}}
 % 原书 warning/tip/note aside 在译稿里是连续 BlockQuote，aside_box.lua 合成警示框。
 \usepackage{mdframed}
 \usepackage{fvextra}
