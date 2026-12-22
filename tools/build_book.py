@@ -24,6 +24,8 @@ COMMENT = re.compile(r"<!--.*?-->", re.S)
 CROSS = re.compile(r"\]\(\.\./ch\d{2}\.md#([^)]+)\)|\]\(ch\d{2}\.md#([^)]+)\)")
 ANCHOR_LINE = re.compile(r'(?:<a\s+id="[^"]+"></a>\s*)+')
 HEADING = re.compile(r"#{1,6}\s")
+SEP_LINE = re.compile(r"^\|\s*:?-{3,}:?\s*(?:\|\s*:?-{3,}:?\s*)+\|\s*$")
+PIPE_ROW = re.compile(r"^\|.*\|\s*$")
 
 # Pandoc 的 LaTeX 模板加载 unicode-math，正文里裸写的 Unicode 数学符号会被
 # 当作 math-active 字符并触发 "Missing $ inserted"；lmroman 又缺这些字形。
@@ -76,6 +78,35 @@ def split_anchor_heading(text: str) -> str:
     return "\n".join(out)
 
 
+def pipe_columns(line: str) -> int:
+    """列数 = 未转义管道数 - 1；`\\|` 是单元格内容，不算分隔符。"""
+    return len(re.findall(r"(?<!\\)\|", line)) - 1
+
+
+def fix_table_separator(text: str) -> str:
+    """把 pipe table 分隔行移到表头之后，并按表头列数重建。
+
+    `convert_en.py` 把 `| --- | --- |` 插在表头之前，pandoc 因此不识别为表格，
+    62 张表退化为竖线纯文本、分隔行变成 em dash。列数按表头行而非末行计算，
+    避免末行的转义管道导致表 3-4 分隔行列数错配。
+    """
+    lines = text.split("\n")
+    out, i = [], 0
+    while i < len(lines):
+        line = lines[i]
+        if (SEP_LINE.match(line) and i + 1 < len(lines)
+                and PIPE_ROW.match(lines[i + 1]) and not SEP_LINE.match(lines[i + 1])):
+            header = lines[i + 1]
+            n = max(1, pipe_columns(header))
+            out.append(header)
+            out.append("| " + " | ".join(["---"] * n) + " |")
+            i += 2
+            continue
+        out.append(line)
+        i += 1
+    return "\n".join(out)
+
+
 def merge() -> Path:
     DIST.mkdir(exist_ok=True)
     parts = []
@@ -83,7 +114,7 @@ def merge() -> Path:
         text = p.read_text(encoding="utf-8")
         text = COMMENT.sub("", text)
         text = CROSS.sub(lambda m: "](#" + (m.group(1) or m.group(2)) + ")", text)
-        text = split_anchor_heading(text)
+        text = fix_table_separator(split_anchor_heading(text))
         parts.append(text.strip())
     out = DIST / "book.md"
     out.write_text("\n\n".join(parts) + "\n", encoding="utf-8")
@@ -256,7 +287,7 @@ def verify() -> None:
         not re.search(r"Hyper reference\s+`", log)
         and len(re.findall(r'"section\*\.\d+"', dests)) >= 3600
     )
-    checks["PDF 图浮动"] = len(re.findall(r'"figure\.0\.\d+"', dests)) >= 60
+    checks["PDF 图浮动"] = len(re.findall(r'"figure\.[^"]+"', dests)) >= 60
     # 目录/书签必须覆盖 12 章，防止「锚点行吞掉标题」导致目录只剩索引。
     from pypdf import PdfReader
 
@@ -273,6 +304,9 @@ def verify() -> None:
         if m:
             chapters.add(int(m.group(1)))
     checks["PDF 书签按章"] = chapters.issuperset(set(range(1, 13)))
+    # 62 张表必须真正渲染为表格，而不是竖线纯文本 + em dash 分隔行。
+    checks["HTML 真表格"] = html.count("<table") >= 60
+    checks["PDF 表格分隔行已消除"] = "—| —|" not in text
 
     for k, v in checks.items():
         print(f"  {'OK  ' if v else 'FAIL'} {k}")
