@@ -86,6 +86,22 @@ def break_code(s: str) -> str:
                    for i, g in enumerate(groups))
 
 
+def break_long_code(chunk: str) -> str:
+    r"""只给真正的长行内代码 token 加断行点。
+
+    旧写法 `([^`\n]{50,})` 从任意反引号起配 ≥50 字符：短代码不匹配时，
+    闭合反引号与下一个开启反引号之间的散文（含 ](#...) 链接 frag）会被误当
+    代码拆段并插入 `\allowbreak{}`。改为成对扫描反引号，且跳过含空白、
+    ]( 链接语法或 < HTML 标签的散文 token。
+    """
+    def repl(m: re.Match[str]) -> str:
+        s = m.group(1)
+        if len(s) >= 50 and not re.search(r"\s|]\(|<", s):
+            return break_code(s)
+        return m.group(0)
+    return re.sub(r"`([^`\n]+)`", repl, chunk)
+
+
 def add_breakpoints(para: str, gap: int = 45) -> str:
     r"""只在一串 LaTeX 命令之后的安全位置插入 \allowbreak{}，不进命令名或参数。"""
     out, depth, since, cmd = [], 0, 0, False
@@ -123,7 +139,7 @@ def merge_pdf(src: Path) -> Path:
         if editable:
             for ch, rep in MATH.items():
                 chunk = chunk.replace(ch, rep)
-            chunk = re.sub(r"`([^`\n]{50,})`", lambda m: break_code(m.group(1)), chunk)
+            chunk = break_long_code(chunk)
             paras = []
             for para in chunk.split("\n\n"):
                 if ("](" not in para and r"\ensuremath" in para
@@ -212,6 +228,14 @@ def verify() -> None:
     bbox = subprocess.check_output(["pdftotext", "-bbox", str(pdf), "-"], text=True)
     xs = [float(v) for v in re.findall(r'xMax="([\d.]+)"', bbox)]
     checks["PDF 无横向裁切"] = not [x for x in xs if x > 595.28 - 15]
+    # anchors.lua 生效后 \phantomsection\label 生成 section*.N 目标；image_float.lua
+    # 生效后 figure 生成 figure.0.N 目标。两项同时覆盖阶段 4 的 PDF 跳转验收盲区。
+    dests = subprocess.check_output(["pdfinfo", "-dests", str(pdf)], text=True)
+    checks["PDF 内部跳转"] = (
+        not re.search(r"Hyper reference\s+`", log)
+        and len(re.findall(r'"section\*\.\d+"', dests)) >= 3600
+    )
+    checks["PDF 图浮动"] = len(re.findall(r'"figure\.0\.\d+"', dests)) >= 60
 
     for k, v in checks.items():
         print(f"  {'OK  ' if v else 'FAIL'} {k}")

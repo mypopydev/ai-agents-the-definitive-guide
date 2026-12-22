@@ -1,3 +1,20 @@
+% image_float.lua 把 Image 节点替换为 RawBlock 后，pandoc 3.15 不再按 AST
+% 注入 \pandocbounded 定义，而 filter 输出的 figure 仍使用该宏；这里提供等价
+% 降级定义（pandoc 已定义时 \providecommand 不覆盖），保留图片按版心缩放行为。
+\makeatletter
+% pandoc 同时也不再注入 graphicx（该包由 Image 节点触发），故一并补齐。
+\@ifpackageloaded{graphicx}{}{\usepackage{graphicx}}
+\@ifundefined{pandoc@box}{\newsavebox\pandoc@box}{}
+\providecommand{\pandocbounded}[1]{% scales image to fit in text height/width
+  \sbox\pandoc@box{#1}%
+  \Gscale@div\@tempa{\textheight}{\dimexpr\ht\pandoc@box+\dp\pandoc@box\relax}%
+  \Gscale@div\@tempb{\linewidth}{\wd\pandoc@box}%
+  \ifdim\@tempb\p@<\@tempa\p@\let\@tempa\@tempb\fi%
+  \ifdim\@tempa\p@<\p@\scalebox{\@tempa}{\usebox\pandoc@box}%
+  \else\usebox{\pandoc@box}%
+  \fi%
+}
+\makeatother
 % 代码块长行折行，避免 PDF 横向裁切；沿用参考译本的 fvextra 配置。
 % breaksymbolleft/right 必须清空，否则折行处会打印 ↪ 并被复制进代码。
 \usepackage{fvextra}
