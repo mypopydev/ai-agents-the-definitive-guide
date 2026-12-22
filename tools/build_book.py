@@ -303,6 +303,7 @@ def build_pdf(src: Path) -> None:
         "-H", str(TOOLS / "pdf_header.tex"),
         "--lua-filter", str(TOOLS / "image_float.lua"),
         "--lua-filter", str(TOOLS / "example_title.lua"),
+        "--lua-filter", str(TOOLS / "aside_box.lua"),
         "--lua-filter", str(TOOLS / "anchors.lua"),
         "-V", "documentclass=ctexbook",
         "-V", "classoption=fontset=macold,openany",
@@ -402,6 +403,11 @@ def verify() -> None:
         r'<word xMin="[\d.]+" yMin="([\d.]+)" xMax="[\d.]+" yMax="([\d.]+)">'
         r'用内存检查点编译并配置一个</word>', bbox)
     checks["示例题签小字号"] = bool(caption) and float(caption.group(2)) - float(caption.group(1)) <= 9.9
+    # aside 三段被拆成独立 quote 环境后标签与小标题间距过大；成框后应收紧。
+    aside_page = next((p for p in bbox.split("<page ") if "敏感操作与数据留存" in p), "")
+    warn = re.search(r'<word xMin="[\d.]+" yMin="([\d.]+)"[^>]*>警告</word>', aside_page)
+    aside = re.search(r'<word xMin="[\d.]+" yMin="([\d.]+)"[^>]*>敏感操作与数据留存</word>', aside_page)
+    checks["警示块成组"] = bool(warn and aside) and float(aside.group(1)) - float(warn.group(1)) <= 30
 
     for k, v in checks.items():
         print(f"  {'OK  ' if v else 'FAIL'} {k}")
