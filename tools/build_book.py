@@ -16,6 +16,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DIST = ROOT / "dist"
 TOOLS = ROOT / "tools"
 MANIFEST = json.loads((ROOT / "review/manifest.json").read_text(encoding="utf-8"))
+TOC_LEVELS = json.loads((ROOT / "review/en/toc_levels.json").read_text(encoding="utf-8"))["levels"]
 TITLE = "AI Agents: The Definitive Guide"
 SUBTITLE = "中文版"
 AUTHOR = "Nicole Koenigstein"
@@ -107,6 +108,50 @@ def fix_table_separator(text: str) -> str:
     return "\n".join(out)
 
 
+def remap_headings(text: str) -> str:
+    """按原书 EPUB 目录层级重映射合并源稿的标题级别。
+
+    `convert_en.py` 把原书 `<h1>`（章标题与章内 sect1 同标签）一律转成 `#`、
+    `<h2>` 转成 `##`；层级实际由 `toc01.html` 的 `<ol>` 嵌套表达。这里据
+    `review/en/toc_levels.json` 把顶层项设为 `#`、sect1 设为 `##`、sect2 设为
+    `###`，其余标题整体降一级以保持相对层级；代码块内的行不动。
+    """
+    lines = text.split("\n")
+    fenced = set()
+    for m in FENCE.finditer(text):
+        start = text[:m.start()].count("\n")
+        for i in range(start, start + m.group(0).count("\n") + 1):
+            fenced.add(i)
+    anchors = {}
+    for i, line in enumerate(lines):
+        if i in fenced:
+            continue
+        for m in re.finditer(r'<a id="([^"]+)"></a>', line):
+            anchors.setdefault(m.group(1), i)
+    target = {}
+    for frag, lv in TOC_LEVELS.items():
+        i = anchors.get(frag)
+        if i is None:
+            continue
+        for j in range(i, min(len(lines), i + 8)):
+            if j not in fenced and re.match(r"^#{1,6}\s", lines[j]):
+                target[j] = lv
+                break
+    out = []
+    for i, line in enumerate(lines):
+        if i in fenced:
+            out.append(line)
+            continue
+        m = re.match(r"^(#{1,6})(\s+.*)$", line)
+        if m:
+            lv = target.get(i, min(6, len(m.group(1)) + 1))
+            if line.startswith("# 索引"):  # 中文索引 regenerate 后未保留 id183 锚点
+                lv = 1
+            line = "#" * lv + m.group(2)
+        out.append(line)
+    return "\n".join(out)
+
+
 def merge() -> Path:
     DIST.mkdir(exist_ok=True)
     parts = []
@@ -117,7 +162,7 @@ def merge() -> Path:
         text = fix_table_separator(split_anchor_heading(text))
         parts.append(text.strip())
     out = DIST / "book.md"
-    out.write_text("\n\n".join(parts) + "\n", encoding="utf-8")
+    out.write_text(remap_headings("\n\n".join(parts) + "\n"), encoding="utf-8")
     print("合并", len(parts), "个源稿 ->", out.relative_to(ROOT), len(out.read_text(encoding="utf-8")), "字符")
     return out
 
@@ -220,7 +265,7 @@ def run(cmd: list[str], log: Path) -> None:
 def build_html(src: Path) -> None:
     run([
         "pandoc", str(src), "-o", str(DIST / "index.html"),
-        "--standalone", "--embed-resources", "--toc", "--toc-depth=2",
+        "--standalone", "--embed-resources", "--toc", "--toc-depth=3",
         "--metadata", f"title={TITLE}", "--metadata", f"subtitle={SUBTITLE}",
         "--metadata", f"author={AUTHOR}",
         "--resource-path=.:cn-book",
@@ -230,7 +275,7 @@ def build_html(src: Path) -> None:
 def build_pdf(src: Path) -> None:
     run([
         "pandoc", str(merge_pdf(src)), "-o", str(DIST / "book.pdf"),
-        "--pdf-engine=xelatex", "--toc", "--toc-depth=2",
+        "--pdf-engine=xelatex", "--toc", "--toc-depth=3",
         "-H", str(TOOLS / "pdf_header.tex"),
         "--lua-filter", str(TOOLS / "image_float.lua"),
         "--lua-filter", str(TOOLS / "anchors.lua"),
@@ -291,19 +336,22 @@ def verify() -> None:
     # 目录/书签必须覆盖 12 章，防止「锚点行吞掉标题」导致目录只剩索引。
     from pypdf import PdfReader
 
-    def outline_titles(items):
+    def outline_walk(items, d=0):
         for it in items:
             if isinstance(it, list):
-                yield from outline_titles(it)
+                yield from outline_walk(it, d + 1)
             else:
-                yield str(it.title)
+                yield d, str(it.title)
 
-    chapters = set()
-    for title in outline_titles(PdfReader(str(pdf)).outline):
+    chapters, depths = set(), {}
+    for d, title in outline_walk(PdfReader(str(pdf)).outline):
+        depths[d] = depths.get(d, 0) + 1
         m = re.search(r"第\s*(\d+)\s*章", title)
         if m:
             chapters.add(int(m.group(1)))
     checks["PDF 书签按章"] = chapters.issuperset(set(range(1, 13)))
+    # 原书目录为 3 级（顶层 16 / sect1 58 / sect2 42），章不应与节并列。
+    checks["PDF 目录按章分层"] = depths.get(0, 0) <= 20 and depths.get(2, 0) >= 30
     # 62 张表必须真正渲染为表格，而不是竖线纯文本 + em dash 分隔行。
     checks["HTML 真表格"] = html.count("<table") >= 60
     checks["PDF 表格分隔行已消除"] = "—| —|" not in text
