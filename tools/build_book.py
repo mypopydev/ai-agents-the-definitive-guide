@@ -302,6 +302,7 @@ def build_pdf(src: Path) -> None:
         "--pdf-engine=xelatex", "--toc", "--toc-depth=3",
         "-H", str(TOOLS / "pdf_header.tex"),
         "--lua-filter", str(TOOLS / "image_float.lua"),
+        "--lua-filter", str(TOOLS / "example_title.lua"),
         "--lua-filter", str(TOOLS / "anchors.lua"),
         "-V", "documentclass=ctexbook",
         "-V", "classoption=fontset=macold,openany",
@@ -396,6 +397,11 @@ def verify() -> None:
     # 原书 calloutlist 的 dt/dd 并排；不应出现「编号单独成行、说明另起一段」。
     book_md = (DIST / "book.md").read_text(encoding="utf-8")
     checks["编号说明同行"] = not re.search(r"(?m)^\*\*\d+\*\*$", book_md)
+    # 示例/表题签应比正文小一档（\small 约 10pt，正文 11pt）。
+    caption = re.search(
+        r'<word xMin="[\d.]+" yMin="([\d.]+)" xMax="[\d.]+" yMax="([\d.]+)">'
+        r'用内存检查点编译并配置一个</word>', bbox)
+    checks["示例题签小字号"] = bool(caption) and float(caption.group(2)) - float(caption.group(1)) <= 9.9
 
     for k, v in checks.items():
         print(f"  {'OK  ' if v else 'FAIL'} {k}")
