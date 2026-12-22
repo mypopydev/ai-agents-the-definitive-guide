@@ -25,6 +25,10 @@
 \usepackage{mdframed}
 % 索引部分双栏排版（index_columns.lua 只在索引区间启用）。
 \usepackage{multicol}
+% 表格前 \FloatBarrier + \needspace（table_needspace.lua），清掉待处理浮动图并给
+% longtable 留足空间，避免表格剩余行或后续正文排到纸面之外。
+\usepackage{placeins}
+\usepackage{needspace}
 % 图注与表标题用更小字号的楷体（字号由 Lua 过滤器给出）。
 \setCJKfamilyfont{zhkai}{STKaiti}
 \newcommand{\kaiti}{\CJKfamily{zhkai}}

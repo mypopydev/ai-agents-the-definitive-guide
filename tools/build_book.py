@@ -308,6 +308,7 @@ def build_pdf(src: Path) -> None:
         "--lua-filter", str(TOOLS / "page_numbering.lua"),
         "--lua-filter", str(TOOLS / "footnotes.lua"),
         "--lua-filter", str(TOOLS / "index_columns.lua"),
+        "--lua-filter", str(TOOLS / "table_needspace.lua"),
         "--lua-filter", str(TOOLS / "anchors.lua"),
         "-V", "documentclass=ctexbook",
         "-V", "classoption=fontset=macold,openany",
@@ -446,6 +447,13 @@ def verify() -> None:
         r'<word xMin="[\d.]+" yMin="([\d.]+)" xMax="[\d.]+" yMax="([\d.]+)">'
         r'[^<]*配置——由较小的模型[^<]*</word>', bbox)
     checks["旁注框小字号"] = bool(aside) and float(aside.group(2)) - float(aside.group(1)) < 10.2
+    # 纵向纸面外文本（组 3 G3-01）：pdftohtml 坐标为 px，纸高 841.89pt × 1.4998。
+    xml = subprocess.check_output(
+        ["pdftohtml", "-xml", "-i", "-stdout", str(pdf)], text=True,
+        stderr=subprocess.DEVNULL)
+    paper_px = 841.89 * 1.4998
+    off_page = sum(1 for v in re.findall(r'<text[^>]*top="([\d.]+)"', xml) if float(v) > paper_px)
+    checks["PDF 无纸面外文本"] = off_page == 0
 
     for k, v in checks.items():
         print(f"  {'OK  ' if v else 'FAIL'} {k}")
