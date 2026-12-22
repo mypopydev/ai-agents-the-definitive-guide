@@ -306,6 +306,8 @@ def build_pdf(src: Path) -> None:
         "--lua-filter", str(TOOLS / "example_title.lua"),
         "--lua-filter", str(TOOLS / "aside_box.lua"),
         "--lua-filter", str(TOOLS / "page_numbering.lua"),
+        "--lua-filter", str(TOOLS / "footnotes.lua"),
+        "--lua-filter", str(TOOLS / "index_columns.lua"),
         "--lua-filter", str(TOOLS / "anchors.lua"),
         "-V", "documentclass=ctexbook",
         "-V", "classoption=fontset=macold,openany",
@@ -420,6 +422,18 @@ def verify() -> None:
     front = re.search(r"推荐序[^\n]*?([ivx]+|\d+)\s*$", toc_text, re.M)
     checks["页码分卷首正文"] = (bool(ch1) and ch1.group(1) == "1"
                             and bool(front) and bool(re.fullmatch(r"[ivx]+", front.group(1))))
+    # 章末脚注编号应成为可点回正文的上标回链（全书 29 处）。
+    go_to = 0
+    for page in PdfReader(str(pdf)).pages:
+        for a in (page.get("/Annots") or []):
+            o = a.get_object()
+            act = o.get("/A")
+            if act and act.get("/S") == "/GoTo":
+                go_to += 1
+    checks["章末脚注上标回链"] = go_to >= 2650
+    # 索引部分应为双栏：同一行并排出现两个词条项目符号。
+    layout = subprocess.check_output(["pdftotext", "-layout", str(pdf), "-"], text=True)
+    checks["索引双栏"] = sum(1 for l in layout.splitlines() if l.count("•") >= 2) >= 20
 
     for k, v in checks.items():
         print(f"  {'OK  ' if v else 'FAIL'} {k}")

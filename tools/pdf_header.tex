@@ -23,6 +23,8 @@
 \renewcommand{\mainmatter}{\origmainmatter\pagenumbering{roman}\setcounter{page}{7}}
 % 原书 warning/tip/note aside 在译稿里是连续 BlockQuote，aside_box.lua 合成警示框。
 \usepackage{mdframed}
+% 索引部分双栏排版（index_columns.lua 只在索引区间启用）。
+\usepackage{multicol}
 \usepackage{fvextra}
 \fvset{breaklines=true,breakanywhere=true,breaksymbolleft={},breaksymbolright={},breakindent=1.5em,fontsize=\footnotesize}
 % 未标语言的代码块 pandoc 输出标准 verbatim，也要统一成可折行的 Verbatim。
