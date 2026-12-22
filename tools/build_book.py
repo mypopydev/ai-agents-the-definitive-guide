@@ -434,6 +434,13 @@ def verify() -> None:
     # 索引部分应为双栏：同一行并排出现两个词条项目符号。
     layout = subprocess.check_output(["pdftotext", "-layout", str(pdf), "-"], text=True)
     checks["索引双栏"] = sum(1 for l in layout.splitlines() if l.count("•") >= 2) >= 20
+    # 图注与表标题应为更小字号的楷体（原书体例的中文实现）。
+    fonts = subprocess.check_output(["pdffonts", str(pdf)], text=True)
+    checks["图注表题楷体"] = "Kaiti" in fonts
+    cap = re.search(
+        r'<word xMin="[\d.]+" yMin="([\d.]+)" xMax="[\d.]+" yMax="([\d.]+)">'
+        r'[^<]*架构：单靠大语言模型[^<]*</word>', bbox)
+    checks["图注小字号"] = bool(cap) and float(cap.group(2)) - float(cap.group(1)) < 10.4
 
     for k, v in checks.items():
         print(f"  {'OK  ' if v else 'FAIL'} {k}")

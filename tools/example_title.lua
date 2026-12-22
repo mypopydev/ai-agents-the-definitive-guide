@@ -51,17 +51,26 @@ function Blocks(blocks)
       end
       if idx then
         local label = pandoc.utils.stringify(b.content[idx].content)
-        if label:match('^示例%s*%d+%-%d+') or label:match('^表%s*%d+%-%d+') then
+        local is_example = label:match('^示例%s*%d+%-%d+') ~= nil
+        local is_table = label:match('^表%s*%d+%-%d+') ~= nil
+        if is_example or is_table then
           local pre = pandoc.List()
           for i = 1, idx - 1 do
             if b.content[i].t == 'RawInline' then pre:insert(b.content[i]) end
           end
           if #pre > 0 then out:insert(pandoc.Plain(pre)) end
-          local body = '\\textbf{' .. inlines_to_latex(b.content[idx].content) .. '}'
+          local inner = inlines_to_latex(b.content[idx].content)
           local rest = pandoc.List()
           for i = idx + 1, #b.content do rest:insert(b.content[i]) end
-          if #rest > 0 then body = body .. inlines_to_latex(rest) end
-          out:insert(pandoc.RawBlock('latex', '\\noindent{\\small ' .. body .. '}\\par'))
+          if #rest > 0 then inner = inner .. inlines_to_latex(rest) end
+          if is_table then
+            -- 原书表题左对齐；中文版用更小字号楷体区别于正文。
+            out:insert(pandoc.RawBlock('latex',
+              '\\noindent{\\small\\kaiti ' .. inner .. '}\\par'))
+          else
+            out:insert(pandoc.RawBlock('latex',
+              '\\noindent{\\small \\textbf{' .. inner .. '}}\\par'))
+          end
           handled = true
         end
       end

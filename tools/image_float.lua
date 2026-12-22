@@ -103,7 +103,9 @@ function Blocks(blocks)
       local tex = '\\begin{figure}[htbp]\n\\centering\n'
         .. '\\pandocbounded{\\includegraphics[width=0.8\\linewidth,keepaspectratio]{' .. img.src .. '}}\n'
       if cap ~= '' then
-        tex = tex .. '\\caption*{' .. cap .. '}\n'
+        -- 图注原为整行 \textbf{}；改为更小字号楷体（\kaiti 见 pdf_header.tex）。
+        local cap_text = cap:gsub('^\\textbf%{(.*)%}$', '%1')
+        tex = tex .. '\\caption*{\\small\\kaiti ' .. cap_text .. '}\n'
       end
       tex = tex .. '\\end{figure}'
       out:insert(pandoc.RawBlock('latex', tex))
