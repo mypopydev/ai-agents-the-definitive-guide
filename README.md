@@ -1,0 +1,64 @@
+# AI Agents: The Definitive Guide 中文翻译工程
+
+英文书 EPUB 的中文翻译、校对与离线产物构建工程。**不发布**：本仓库是本地私有的校对/构建工程，不是面向读者发布的译本或代码库。
+
+## 定位与口径
+
+- 基准：原书 EPUB（sha256 `c7c4157a…`）、`review/manifest.json` 21 项清单（18 `translate` / 2 `preserve` / 1 `regenerate`）、18 份英文底稿（2086 块锚点）、19 份中文源稿、84 张 PNG。
+- **版权材料不入库、构建产物可重建**（见 `.gitignore`）：原书 `*.epub`、`review/en/OEBPS/`、`review/en/*.en.md`、`review/en/index_entries.json`、`dist/`、`*.pdf` 均被忽略；中文源稿、检查记录、构建脚本与基线数据入库。
+- 当前状态：阶段 0–5 全部通过，其后的十四批构建链修复已登记；`build_book.py verify` 31 项验收全绿，四步回归通过，产物 `dist/book.pdf` 303 页。
+- 文档入口是 `review/终检报告.md` 与 `review/检查台账.md`，而非面向外部的"项目介绍"；本文件只补一个导航入口，不替代上述两份结论文档。
+
+## 目录结构
+
+| 路径 | 内容 |
+|---|---|
+| `cn-book/` | 19 份中文源稿：卷首 4、正文 `ch01.md`–`ch12.md`、卷末 3（含重建索引） |
+| `assets/` | 84 张 PNG（69 正式图、13 编号图元、封面、页脚装饰） |
+| `review/manifest.json` | 21 项原文清单与 `translate`/`preserve`/`regenerate` 规则 |
+| `review/en/` | 英文底稿与基线数据：`baseline.json`（2086 块 / 220 代码块 / 69 图）、`block_ids.json`、`toc_levels.json`（116 项层级）、`footnotes.json`（29 条回链）、`index_entries_zh.json`（1237 条中文词条） |
+| `review/findings/` | 37 份检查报告（阶段 1–4 的 32 份 + 复核 00–04 的 5 份） |
+| `review/检查台账.md` | 阶段状态、阻断项 B1–B7、回归顺序 |
+| `review/终检报告.md` | 交付物清单、六阶段结论、十四批修复、遗留项闭合状态 |
+| `review/阶段0-守卫自审.md` | 守卫覆盖与盲区自审 |
+| `docs/术语表.md` | 5 节：已定译法、归一裁定、成对译法、体例约定、待定项裁定 |
+| `tools/` | 18 个文件：构建、三套守卫、13 负例、8 个 Lua 过滤器、`pdf_header.tex` |
+| `dist/` | 构建产物（不入库）：`book.md`、`book.pdf.md`、`index.html`、`book.pdf`、`html-build.log`、`pdf-build.log` |
+
+## 构建
+
+```bash
+python3 tools/build_book.py [all|html|pdf|merge|verify]
+```
+
+默认依次执行 `merge` → HTML → PDF → `verify`。`merge` 合并 19 份源稿并做锚点/标题层级/表格/链接的构建链处理；PDF 经 `pandoc + xelatex` 与 8 个 Lua 过滤器，最终跑 `verify()` 的 31 项验收。产物写入 `dist/`（被 `.gitignore` 忽略）。
+
+各脚本用途与用法见其文件头 docstring，例如 `tools/negative_tests.py <副本根>` 在 `cp -R` 建立的副本上注入 13 个负例并恢复现场，不修改真实项目。
+
+## 检查与回归
+
+**回归顺序（每批修订后，固定四步）**：
+
+1. `python3 tools/check_content.py --publish`
+2. `python3 tools/verify_translation.py`
+3. `python3 tools/build_book.py all`
+4. `python3 tools/negative_tests.py <副本根>`
+
+与上一轮基线对照，区分**复现项**与**新增项**；检查器崩溃或关键指标未测时不得放行。
+
+**修订流程**：沿用 TDD——先补一项会失败的验收，再实现，再全量重建，最后跑上述四步回归。意见分档 **阻断 / 重要 / 轻微**；证据等级 **A**（原始 XHTML / 底稿 / LaTeX 中间产物 / 最小实验）、**B**（产物量测 / 页面抽检）。检查报告写作范式见 `review/findings/阶段4-表专项核对.md`（口径与数量／多层核对结果／逐条分级／裁定与交接）。
+
+## 文档索引
+
+- 总说明与交付物清单：`review/终检报告.md`
+- 阶段状态与回归顺序：`review/检查台账.md`
+- 复核基线与遗留项台账：`review/findings/复核-00-基线与遗留项清单.md`
+- 三组复核结论与修订批次建议：`review/findings/复核-04-汇总与裁定建议.md`
+- 原文清单规则：`review/manifest.json`
+- 术语与体例：`docs/术语表.md`
+
+## 协作口径
+
+- 版权材料与 `dist/` 产物不入库；产物可由 `tools/build_book.py` 复现。
+- 提交按合适粒度（实现与文档分开）；推送远端需明确要求。
+- 检查阶段只读边界：不发布，不改动译稿、底稿、构建脚本与台账，结论先登记为 findings 与汇总，是否修订、如何修订另行裁定。
