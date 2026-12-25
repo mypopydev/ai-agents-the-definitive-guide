@@ -1,6 +1,8 @@
 -- 把原书 <aside data-type="warning|tip|note"> 转换出的连续 BlockQuote 组
--- 合并为一个 mdframed 框：原先每个 `> ` 各生成一个 quote 环境、上下带 \topsep，
+-- 合并为 mdframed 框：原先每个 `> ` 各生成一个 quote 环境、上下带 \topsep，
 -- 标签/小标题/正文三段被拆散且与下文拉开距离。
+-- 以标签块为界切分：连续的多个 aside（如前言排版约定的 tip/note/warning）应
+-- 各成独立框，与原书每个 div[data-type] 各自带 border 一致。
 -- 仅挂 PDF 链；内部块原样交给 pandoc 渲染，锚点 RawInline 交由 anchors.lua 处理。
 -- 用法：pandoc --lua-filter=tools/aside_box.lua（仅对 LaTeX 输出生效）
 
@@ -39,6 +41,11 @@ function Blocks(blocks)
       out:insert(pandoc.RawBlock('latex', OPEN))
       local j = i
       while j <= #blocks and blocks[j].t == 'BlockQuote' do
+        if j > i and is_label(blocks[j]) then
+          out:insert(pandoc.RawBlock('latex', CLOSE))
+          out:insert(pandoc.RawBlock('latex', '\\vspace{8pt}'))
+          out:insert(pandoc.RawBlock('latex', OPEN))
+        end
         for _, inner in ipairs(blocks[j].content) do
           if inner.t == 'Header' then
             -- 框内小标题不应带 \subsection 间距，也不该进目录/书签。

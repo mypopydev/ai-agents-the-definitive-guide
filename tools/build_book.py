@@ -132,6 +132,28 @@ def merge_callouts(text: str) -> str:
     return "\n".join(out)
 
 
+def dedupe_aside_labels(text: str) -> str:
+    """去掉相邻重复的旁注标签行。
+
+    原书 `<div data-type="tip">` 的 `<h6>Tip</h6>` 已是框内标签；`convert_en.py`
+    又按 dtype 合成一个 `**[TIP]**`，中文把二者都译成「提示」，于是出现两行
+    `> **提示**`。仅当相同的标签行之间只隔空行时删掉后一行；其余 51 个带
+    `> ### 小标题` 的 aside 与锚点行都不动。
+    """
+    label = re.compile(r"^> \*\*(提示|注|警告|注意|重要|小心)\*\*$")
+    lines = text.split("\n")
+    drop = set()
+    for i, line in enumerate(lines):
+        if not label.match(line):
+            continue
+        j = i + 1
+        while j < len(lines) and not lines[j].strip():
+            j += 1
+        if j < len(lines) and lines[j] == line:
+            drop.add(j)
+    return "\n".join(l for i, l in enumerate(lines) if i not in drop)
+
+
 def remap_headings(text: str) -> str:
     """按原书 EPUB 目录层级重映射合并源稿的标题级别。
 
@@ -187,7 +209,7 @@ def merge() -> Path:
         parts.append(text.strip())
     out = DIST / "book.md"
     merged = "\n\n".join(parts) + "\n"
-    out.write_text(remap_headings(merge_callouts(merged)), encoding="utf-8")
+    out.write_text(remap_headings(merge_callouts(dedupe_aside_labels(merged))), encoding="utf-8")
     print("合并", len(parts), "个源稿 ->", out.relative_to(ROOT), len(out.read_text(encoding="utf-8")), "字符")
     return out
 
@@ -403,6 +425,27 @@ def verify() -> None:
     # 原书 calloutlist 的 dt/dd 并排；不应出现「编号单独成行、说明另起一段」。
     book_md = (DIST / "book.md").read_text(encoding="utf-8")
     checks["编号说明同行"] = not re.search(r"(?m)^\*\*\d+\*\*$", book_md)
+    # 原书 aside 的 <h6> 标签与 convert_en.py 合成的类型标签是同一个东西，
+    # 中文把二者译成同一个词后合并产物不应残留相邻重复标签。
+    aside_label = re.compile(r"^> \*\*(提示|注|警告|注意|重要|小心)\*\*$")
+    dup_labels, prev = 0, None
+    for line in book_md.split("\n"):
+        m = aside_label.match(line)
+        if m:
+            dup_labels += prev == m.group(1)
+            prev = m.group(1)
+        elif line.strip():
+            prev = None
+    checks["旁注标签不重复"] = dup_labels == 0
+    # 前言「本书的排版约定」三个 aside 相邻；每个应各成一个 mdframed 框。
+    aside_probe = ("> **提示**\n\n> 此元素表示提示或建议。\n\n"
+                   "> **注**\n\n> 此元素表示一般性注释。\n\n"
+                   "> **警告**\n\n> 此元素表示警告或注意事项。\n")
+    aside_tex = subprocess.check_output(
+        ["pandoc", "--lua-filter", str(TOOLS / "aside_box.lua"), "-t", "latex", "-"],
+        input=aside_probe, text=True)
+    checks["连续旁注各自成框"] = (aside_tex.count(r"\begin{mdframed}") == 3
+                              and aside_tex.count(r"\vspace{8pt}") == 2)
     # 示例/表题签应比正文小一档（\small 约 10pt，正文 11pt）。
     caption = re.search(
         r'<word xMin="[\d.]+" yMin="([\d.]+)" xMax="[\d.]+" yMax="([\d.]+)">'
