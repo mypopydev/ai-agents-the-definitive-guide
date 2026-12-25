@@ -313,6 +313,7 @@ def build_html(src: Path) -> None:
     run([
         "pandoc", str(src), "-o", str(DIST / "index.html"),
         "--standalone", "--embed-resources", "--toc", "--toc-depth=3",
+        "--lua-filter", str(TOOLS / "index_toc.lua"),
         "--metadata", f"title={TITLE}", "--metadata", f"subtitle={SUBTITLE}",
         "--metadata", f"author={AUTHOR}",
         "--resource-path=.:cn-book",
@@ -329,6 +330,7 @@ def build_pdf(src: Path) -> None:
         "--lua-filter", str(TOOLS / "aside_box.lua"),
         "--lua-filter", str(TOOLS / "page_numbering.lua"),
         "--lua-filter", str(TOOLS / "footnotes.lua"),
+        "--lua-filter", str(TOOLS / "index_toc.lua"),
         "--lua-filter", str(TOOLS / "index_columns.lua"),
         "--lua-filter", str(TOOLS / "table_needspace.lua"),
         "--lua-filter", str(TOOLS / "anchors.lua"),
@@ -396,15 +398,22 @@ def verify() -> None:
             else:
                 yield d, str(it.title)
 
-    chapters, depths = set(), {}
+    chapters, depths, titles = set(), {}, []
     for d, title in outline_walk(PdfReader(str(pdf)).outline):
         depths[d] = depths.get(d, 0) + 1
+        titles.append(title)
         m = re.search(r"第\s*(\d+)\s*章", title)
         if m:
             chapters.add(int(m.group(1)))
     checks["PDF 书签按章"] = chapters.issuperset(set(range(1, 13)))
     # 原书目录为 3 级（顶层 16 / sect1 58 / sect2 42），章不应与节并列。
     checks["PDF 目录按章分层"] = depths.get(0, 0) <= 20 and depths.get(2, 0) >= 30
+    # 原书目录只有一条 "Index"（toc01.html）；ix01.html 的 <h3>A</h3> 是索引
+    # 内部分组标题，不该进书签/目录，但正文分组与双栏应保留。
+    checks["PDF 书签无索引字母"] = not [t for t in titles if re.fullmatch(r"[A-Z]", t)]
+    nav = re.search(r'<nav id="TOC".*?</nav>', html, re.S)
+    checks["HTML 目录无索引字母项"] = not (nav and re.findall(
+        r'<a [^>]*>\s*([A-Z])\s*</a>', nav.group(0)))
     # 62 张表必须真正渲染为表格，而不是竖线纯文本 + em dash 分隔行。
     checks["HTML 真表格"] = html.count("<table") >= 60
     checks["PDF 表格分隔行已消除"] = "—| —|" not in text
@@ -425,6 +434,7 @@ def verify() -> None:
     # 原书 calloutlist 的 dt/dd 并排；不应出现「编号单独成行、说明另起一段」。
     book_md = (DIST / "book.md").read_text(encoding="utf-8")
     checks["编号说明同行"] = not re.search(r"(?m)^\*\*\d+\*\*$", book_md)
+    checks["索引分组标题保留"] = len(re.findall(r"(?m)^#{2,6} [A-Z]$", book_md)) == 24
     # 原书 aside 的 <h6> 标签与 convert_en.py 合成的类型标签是同一个东西，
     # 中文把二者译成同一个词后合并产物不应残留相邻重复标签。
     aside_label = re.compile(r"^> \*\*(提示|注|警告|注意|重要|小心)\*\*$")
@@ -466,6 +476,7 @@ def verify() -> None:
     front = re.search(r"推荐序[^\n]*?([ivx]+|\d+)\s*$", toc_text, re.M)
     checks["页码分卷首正文"] = (bool(ch1) and ch1.group(1) == "1"
                             and bool(front) and bool(re.fullmatch(r"[ivx]+", front.group(1))))
+    checks["PDF 目录无索引字母项"] = not re.findall(r"(?m)^\s{4,}([A-Z])\s+\.\s", toc_text)
     # 章末脚注编号应成为可点回正文的上标回链（全书 29 处）。
     go_to = 0
     for page in PdfReader(str(pdf)).pages:
