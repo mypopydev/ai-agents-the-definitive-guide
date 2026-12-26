@@ -27,6 +27,17 @@ function Blocks(blocks)
           b.classes:insert('unlisted')
           out:insert(b)
         end
+      elseif b.classes:includes('book-sidebar') then
+        if FORMAT:match('html') then
+          -- unlisted Header 会连带隐藏后续子树；正文 HTML 不参与目录建树。
+          out:insert(pandoc.RawBlock('html', pandoc.write(pandoc.Pandoc({b}), 'html')))
+        elseif FORMAT:match('latex') then
+          b.classes:insert('unnumbered')
+          b.classes:insert('unlisted')
+          out:insert(b)
+        else
+          out:insert(b)
+        end
       else
         out:insert(b)
       end

@@ -18,9 +18,18 @@
 % 代码块长行折行，避免 PDF 横向裁切；沿用参考译本的 fvextra 配置。
 % breaksymbolleft/right 必须清空，否则折行处会打印 ↪ 并被复制进代码。
 % 卷首（目录、赞誉、推荐序、前言、致谢）用小写罗马数字；
-% 模板 \mainmatter 在目录后就切成阿拉伯，这里改回罗马并接着目录的 vi 之后。
+% 模板 \mainmatter 强制右页并重置页码；目录长度变化时应任意页衔接并延续罗马页码。
 \let\origmainmatter\mainmatter
-\renewcommand{\mainmatter}{\origmainmatter\pagenumbering{roman}\setcounter{page}{7}}
+\renewcommand{\mainmatter}{%
+  \clearpage
+  \edef\nextfrontpage{\number\value{page}}%
+  \let\savedcleardoublepage\cleardoublepage
+  \let\cleardoublepage\clearpage
+  \origmainmatter
+  \let\cleardoublepage\savedcleardoublepage
+  \pagenumbering{roman}\setcounter{page}{\nextfrontpage}%
+  \markboth{}{}%
+}
 % 原书 warning/tip/note aside 在译稿里是连续 BlockQuote，aside_box.lua 合成警示框。
 \usepackage{mdframed}
 % 索引部分双栏排版（index_columns.lua 只在索引区间启用）。

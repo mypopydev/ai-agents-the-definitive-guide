@@ -6,6 +6,7 @@
 
 from __future__ import annotations
 
+from html.parser import HTMLParser
 import json
 import re
 import subprocess
@@ -183,6 +184,14 @@ def remap_headings(text: str) -> str:
             if j not in fenced and re.match(r"^#{1,6}\s", lines[j]):
                 target[j] = lv
                 break
+    extra = set()
+    for frag in ('id177', 'id178', 'colophon'):
+        i = anchors.get(frag)
+        if i is not None:
+            for j in range(i, min(len(lines), i + 8)):
+                if j not in fenced and re.match(r'^#{1,6}\s', lines[j]):
+                    extra.add(j)
+                    break
     out = []
     for i, line in enumerate(lines):
         if i in fenced:
@@ -191,9 +200,13 @@ def remap_headings(text: str) -> str:
         m = re.match(r"^(#{1,6})(\s+.*)$", line)
         if m:
             lv = target.get(i, min(6, len(m.group(1)) + 1))
-            if line.startswith("# 索引"):  # 中文索引 regenerate 后未保留 id183 锚点
+            is_index = line == '# 索引'
+            if is_index:  # 中文索引 regenerate 后未保留 id183 锚点
                 lv = 1
             line = "#" * lv + m.group(2)
+            if (lv <= 3 and i not in target and i not in extra and not is_index
+                    and not re.fullmatch(r'#{1,6} [A-Z]', line)):
+                line += ' {.book-sidebar}'
         out.append(line)
     return "\n".join(out)
 
@@ -353,6 +366,156 @@ def build_pdf(src: Path) -> None:
     ], DIST / "pdf-build.log")
 
 
+def inline_text(inlines: list[dict]) -> str:
+    parts = []
+    for item in inlines:
+        kind, value = item['t'], item.get('c')
+        if kind == 'Str':
+            parts.append(value)
+        elif kind in ('Space', 'SoftBreak', 'LineBreak'):
+            parts.append(' ')
+        elif kind in ('Code', 'Math'):
+            parts.append(value[1])
+        elif kind in ('Link', 'Image', 'Span'):
+            parts.append(inline_text(value[1]))
+        elif kind in ('Strong', 'Emph', 'Strikeout', 'SmallCaps', 'Superscript', 'Subscript'):
+            parts.append(inline_text(value))
+        elif kind == 'Quoted':
+            parts.append(('“' if value[0]['t'] == 'DoubleQuote' else '‘')
+                         + inline_text(value[1])
+                         + ('”' if value[0]['t'] == 'DoubleQuote' else '’'))
+    return ''.join(parts)
+
+
+def expected_toc(markdown: str, levels: dict | None = None) -> tuple[list, list]:
+    """按原始 frag 身份与层级生成目录，侧栏不参与父级栈。"""
+    levels = TOC_LEVELS if levels is None else levels
+    blocks = json.loads(subprocess.check_output(
+        ['pandoc', '-f', 'markdown', '-t', 'json'], input=markdown, text=True))['blocks']
+    entries, sidebars, pending, seen, seen_extras = [], [], [], [], []
+    extras = {'id177', 'id178', 'colophon'}
+    for block in blocks:
+        kind, value = block['t'], block.get('c')
+        if kind == 'Header':
+            level, attr, inlines = value
+            title = inline_text(inlines)
+            native = next((i for i in pending if i in levels), None)
+            if title == '索引':
+                native = 'id183'
+            extra = next((i for i in pending if i in extras), None)
+            node = {'id': attr[0], 'title': title, 'level': level}
+            if native or extra:
+                node['level'] = levels.get(native, level)
+                entries.append(node)
+                if native in levels:
+                    seen.append(native)
+                if extra:
+                    seen_extras.append(extra)
+            elif level <= 3 and not re.fullmatch('[A-Z]', title):
+                sidebars.append(node)
+            pending = []
+        elif kind in ('Para', 'Plain') and not inline_text(value).strip():
+            pending.extend(frag for item in value if item['t'] == 'RawInline'
+                           for frag in re.findall(r'<a id="([^"]+)">', item['c'][1]))
+        elif kind == 'RawBlock' and value[0] == 'html':
+            pending.extend(re.findall(r'<a id="([^"]+)">', value[1]))
+        else:
+            pending = []
+    if seen != list(levels) or len(seen_extras) != 3 or set(seen_extras) != extras:
+        raise ValueError('目录原始锚点或额外入口缺失、重复或顺序不符')
+    stack = []
+    for i, node in enumerate(entries):
+        while stack and entries[stack[-1]]['level'] >= node['level']:
+            stack.pop()
+        node['parent'] = stack[-1] if stack else None
+        node['depth'] = len(stack) + 1
+        stack.append(i)
+    return entries, sidebars
+
+
+class TocHTML(HTMLParser):
+    """同时读取目录的真实父节点与正文标题，避免同名标题覆盖目录身份。"""
+
+    def __init__(self):
+        super().__init__()
+        self.toc, self.headings = [], {}
+        self.in_toc, self.depth, self.stack = False, 0, []
+        self.link, self.heading = None, None
+        self.data = []
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag == 'nav' and attrs.get('id') == 'TOC':
+            self.in_toc = True
+        elif self.in_toc and tag in ('ul', 'ol'):
+            self.depth += 1
+        elif self.in_toc and tag == 'a':
+            self.link = attrs.get('href', '').removeprefix('#')
+            self.data = []
+        elif not self.in_toc and re.fullmatch('h[1-6]', tag):
+            self.heading = (attrs.get('id'), int(tag[1]))
+            self.data = []
+
+    def handle_data(self, data):
+        if self.link is not None or self.heading is not None:
+            self.data.append(data)
+
+    def handle_endtag(self, tag):
+        if self.in_toc and tag == 'a' and self.link is not None:
+            while self.stack and self.toc[self.stack[-1]]['depth'] >= self.depth:
+                self.stack.pop()
+            node = {'id': self.link, 'title': ' '.join(''.join(self.data).split()),
+                    'depth': self.depth, 'parent': self.stack[-1] if self.stack else None}
+            self.stack.append(len(self.toc))
+            self.toc.append(node)
+            self.link = None
+        elif self.in_toc and tag in ('ul', 'ol'):
+            self.depth -= 1
+        elif tag == 'nav':
+            self.in_toc = False
+        elif self.heading is not None and tag == 'h' + str(self.heading[1]):
+            self.headings[self.heading[0]] = (self.heading[1], ' '.join(''.join(self.data).split()))
+            self.heading = None
+
+
+def same_toc_tree(expected: list, actual: list, *, compare_ids: bool = True) -> bool:
+    if len(expected) != len(actual):
+        return False
+    for want, got in zip(expected, actual):
+        if (compare_ids and want['id'] != got['id']
+                or re.sub(r'\s+', '', want['title']) != re.sub(r'\s+', '', got['title'])
+                or want['depth'] != got['depth'] or want['parent'] != got['parent']):
+            return False
+    if not compare_ids:
+        pages = [node['page'] for node in actual]
+        if pages != sorted(pages) or any(page < 0 for page in pages):
+            return False
+        for node in actual:
+            if ('target_text' in node and re.sub(r'\s+', '', node['title']).casefold()
+                    not in re.sub(r'\s+', '', node['target_text']).casefold()):
+                return False
+    return True
+
+
+def pdf_toc(reader, page_texts: list | None = None) -> list:
+    nodes = []
+
+    def walk(items, depth=1, parent=None):
+        last = None
+        for item in items:
+            if isinstance(item, list):
+                walk(item, depth + 1, last)
+            else:
+                last = len(nodes)
+                page = reader.get_destination_page_number(item)
+                node = {'title': str(item.title), 'depth': depth, 'parent': parent, 'page': page}
+                if page_texts is not None:
+                    node['target_text'] = page_texts[page] if 0 <= page < len(page_texts) else ''
+                nodes.append(node)
+    walk(reader.outline)
+    return nodes
+
+
 def verify() -> None:
     html = (DIST / "index.html").read_text(encoding="utf-8")
     pdf = DIST / "book.pdf"
@@ -508,6 +671,20 @@ def verify() -> None:
     paper_px = 841.89 * 1.4998
     off_page = sum(1 for v in re.findall(r'<text[^>]*top="([\d.]+)"', xml) if float(v) > paper_px)
     checks["PDF 无纸面外文本"] = off_page == 0
+
+    expected, sidebars = expected_toc(book_md)
+    parsed = TocHTML()
+    parsed.feed(html)
+    outline = pdf_toc(PdfReader(str(pdf)), page_texts)
+    checks["HTML 目录父子结构"] = len(expected) == 119 and same_toc_tree(expected, parsed.toc)
+    checks["PDF 书签父子结构"] = (
+        len(expected) == 119 and same_toc_tree(expected, outline, compare_ids=False)
+        and all(0 <= node['page'] < pages for node in outline))
+    checks["HTML 侧栏标题保留"] = len(sidebars) == 25 and all(
+        parsed.headings.get(node['id']) == (node['level'], node['title']) for node in sidebars)
+    compact = re.sub(r'\s+', '', text)
+    checks["PDF 侧栏标题保留"] = len(sidebars) == 25 and all(
+        re.sub(r'\s+', '', node['title']) in compact for node in sidebars)
 
     for k, v in checks.items():
         print(f"  {'OK  ' if v else 'FAIL'} {k}")
