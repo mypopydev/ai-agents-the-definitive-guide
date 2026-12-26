@@ -6,7 +6,7 @@
 
 - 基准：原书 EPUB（sha256 `c7c4157a…`）、`review/manifest.json` 21 项清单（18 `translate` / 2 `preserve` / 1 `regenerate`）、18 份英文底稿（2086 块锚点）、19 份中文源稿、84 张 PNG。
 - **版权材料不入库、构建产物可重建**（见 `.gitignore`）：原书 `*.epub`、`review/en/OEBPS/`、`review/en/*.en.md`、`review/en/index_entries.json`、`dist/`、`*.pdf` 均被忽略；中文源稿、检查记录、构建脚本与基线数据入库。
-- 当前状态：阶段 0–5 全部通过，其后的十六批构建链修复已登记；复核2组 0–4 全书复核及 C1/C3、七项裁定修订已落地；`build_book.py verify` 37 项验收全绿，四步回归通过，产物 `dist/book.pdf` 304 页；已创建并推送附注 tag `v1.0.0` 与对应 GitHub Release（附 `book.pdf`）。
+- 当前本地产物：阶段 0–5、十六批构建链修复、复核2 C1/C3 与七项裁定修订之后，已修复目录父子结构：原书116项 + 赞誉/书名页/版本说明3项，共119项目录与书签，25侧栏只保留正文。`build_book.py verify` 41 项验收通过，独立目录测试17项及四步回归通过；`dist/book.pdf` 303 页。本轮未提交、推送或发布；已发布的 `v1.0.0` 附件仍为旧304页版本，tag与Release未更新。
 - 文档入口是 `review/终检报告.md` 与 `review/检查台账.md`，而非面向外部的"项目介绍"；本文件只补一个导航入口，不替代上述两份结论文档。
 
 ## 目录结构
@@ -22,7 +22,7 @@
 | `review/终检报告.md` | 交付物清单、六阶段结论、十六批修复、遗留项闭合状态、版本发布记录 |
 | `review/阶段0-守卫自审.md` | 守卫覆盖与盲区自审 |
 | `docs/术语表.md` | 5 节：已定译法、归一裁定、成对译法、体例约定、待定项裁定 |
-| `tools/` | 19 个文件：构建、三套守卫、13 负例、9 个 Lua 过滤器、`pdf_header.tex` |
+| `tools/` | 19 个文件：构建、三套守卫、13 负例、9 个 Lua 过滤器、`pdf_header.tex`、`test_book_toc.py` 独立目录回归测试 |
 | `dist/` | 构建产物（不入库）：`book.md`、`book.pdf.md`、`index.html`、`book.pdf`、`html-build.log`、`pdf-build.log` |
 
 ## 构建
@@ -31,11 +31,13 @@
 python3 tools/build_book.py [all|html|pdf|merge|verify]
 ```
 
-默认依次执行 `merge` → HTML → PDF → `verify`。`merge` 合并 19 份源稿并做锚点/标题层级/表格/链接的构建链处理；PDF 经 `pandoc + xelatex` 与 9 个 Lua 过滤器，最终跑 `verify()` 的 37 项验收。产物写入 `dist/`（被 `.gitignore` 忽略）。
+默认依次执行 `merge` → HTML → PDF → `verify`。`merge` 合并 19 份源稿并做锚点/标题层级/表格/链接的构建链处理；PDF 经 `pandoc + xelatex` 与 9 个 Lua 过滤器，最终跑 `verify()` 的 41 项验收（含HTML/PDF目录父子结构及侧栏标题保留）。产物写入 `dist/`（被 `.gitignore` 忽略）。
 
 各脚本用途与用法见其文件头 docstring，例如 `tools/negative_tests.py <副本根>` 在 `cp -R` 建立的副本上注入 13 个负例并恢复现场，不修改真实项目。
 
 ## 检查与回归
+
+**独立目录测试**：`python3 -B -m unittest discover -s tools -p 'test_*.py' -v`（17项，实际调用Pandoc和XeLaTeX；覆盖侧栏后三级节点、同名书签、负例及任意目录长度的卷首页码）。
 
 **回归顺序（每批修订后，固定四步）**：
 
